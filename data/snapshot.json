@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0x5ca43f67a55acc6a54c9c25795ad80fbeb5117da366bbf38abb57423c195b52a",
+    "title": "🏛️ [sdCRV-Governance] Make the UnifiedOwnerProxy 0xeDA010c47aeF0574fe98D02B0de3648f81Daf149 the\nadmin of the twocrypto-ng factory, in place of AmmOwnerProxy\n0xeDA0108D5bB8cdE2ba4A59E22F3Ed5d211C77187; the DAO and the emergency DAO stay the same.\nPermit RPFController 0x05F0C4...",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x5ca43f67a55acc6a54c9c25795ad80fbeb5117da366bbf38abb57423c195b52a",
+    "published_at": "2026-11-28T10:23:35Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1535-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
+  },
+  {
+    "id": "snapshot_0x94a5bad96c53f6e0ae933477496e09ce8b5e18b4ce36c8b7881f23715e58f815",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1535",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x94a5bad96c53f6e0ae933477496e09ce8b5e18b4ce36c8b7881f23715e58f815",
+    "published_at": "2026-11-28T10:17:04Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1535.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1535-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
+  },
+  {
     "id": "snapshot_0xacd827c2429f3bd77e60d89a2ab6424af70b40c25f12f566c942b02056cffee2",
     "title": "🏛️ [GCC] 【Cohort 4】关于捐赠 SafeReceipt 的提案",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x872ee53e230e4d60150874f6a18eb9e50ab8f58604515bc645dea15ec1a59975",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x5af84f88a68a0bb496e0aed043095fd01ff93087a1b10dd54f8ad92c59e16d3e",
@@ -48,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0xb2a295634dc8f2203d8f48f83c8567a4ae17c07a9a367dda1f73edddd3616292",
@@ -65,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0xc4e76ee5c6fb9ee9bd39ae3715584ecceade49d0f3b3f59be2a6283644b85d42",
@@ -82,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x3a48e308aa8e6ed71d572b7bb637cc54806e94df79d4e88d7ab2c8483149e08a",
@@ -99,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x121ad6ed32b82eac7a60e2b6fcef033cc503d770718e928dffc72f6df34a6ba2",
@@ -116,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x932a53072a86f04bec5304a1c5e2acb559f0ebcdf42ba6e6805e096036cbffca",
@@ -133,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x08da744c521da46003ddf2a11ede375ca3d145bdbe49b073b25fc45570a32223",
@@ -150,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x1e0c1646801ac040801a532249a7a5b53a24eed8bce4ca62da6dacb2fa5c18b4",
@@ -167,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0xce6e9844e68047910ab2c2d1d4e0946917c524215143abb7c72c6286e49f330f",
@@ -184,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x4b0b71042434b3f5b8715be4b4a98765f9b25b86855cc38856740a8f1df79659",
@@ -201,7 +235,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
+  },
+  {
+    "id": "snapshot_0x91fc9f1a5515e8277cf37eb5d7152c64e1ef1d1d44288308a364bcef4230d827",
+    "title": "🏛️ [Horizon] HIP-1: Buy and Burn Treasury Share",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/horizonwin.eth/proposal/0x91fc9f1a5515e8277cf37eb5d7152c64e1ef1d1d44288308a364bcef4230d827",
+    "published_at": "2026-11-28T16:51:05Z",
+    "engagement": 3,
+    "summary": "## Summary\n\nBuy and Burn uses protocol revenue to purchase HORIZON on the open market. A portion of each purchase is allocated to the treasury. This p...",
+    "tags": [
+      "governance",
+      "horizonwin.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x077bfc92edd2f03a0cf070a0e331c586e4a9d2c848d4f6ca523cda496b42c11c",
@@ -218,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x3614a1799d3030f82453abc507476153628c2c407684f13d60219df5e13cd11e",
@@ -235,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x5af096b01a8703c292569e564a17e800c54315b0b2ce1900e6c01ca0d506ef72",
@@ -252,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0xc80d4263aef265ebbcc67a774fa756d3e9d3f035c73051fab0a5bee8133903df",
@@ -269,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   },
   {
     "id": "snapshot_0x916e8d2a89fd45e23fd6f2e8f32f84362a37e45482aa5d4807bcc5e90a4b51a1",
@@ -286,57 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
-  },
-  {
-    "id": "snapshot_0xbb27d57f03759035c305a479580c30500d4d3a1c983d675044ce600a1081b28f",
-    "title": "🏛️ [sdCRV-Governance] Add a gauge for the following FXSwap pool on Ethereum mainnet: fynd-pilot wethusdc",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xbb27d57f03759035c305a479580c30500d4d3a1c983d675044ce600a1081b28f",
-    "published_at": "2026-11-26T14:42:50Z",
-    "engagement": 2,
-    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1534-OWNERSHIP",
-    "tags": [
-      "governance",
-      "sdcrv-gov.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
-  },
-  {
-    "id": "snapshot_0xabcc04d620a21e763d4d2a77681aeaf3d16ebfe71cbde875e713c919e447854f",
-    "title": "🏛️ [Decentraland] Add the location 97,56 to the Points of Interest",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/snapshot.dcl.eth/proposal/0xabcc04d620a21e763d4d2a77681aeaf3d16ebfe71cbde875e713c919e447854f",
-    "published_at": "2026-11-26T10:35:57Z",
-    "engagement": 3,
-    "summary": "> by 0xbe8d65a05da6983a9eef9d0e1a6560d8a4f9dfb6 (BudFox)\n\n## Bull&Bear\n\n![Bull&Bear](https://api.decentraland.org/v1/parcels/97/56/map.png)\n\nShould th...",
-    "tags": [
-      "governance",
-      "snapshot.dcl.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
-  },
-  {
-    "id": "snapshot_0x22ff6d3fd419c71b4c7cb56b8c9d45a935ed903f07b9e7f6e748797560c396e8",
-    "title": "🏛️ [Mira Network] Which model should Mira verify next?",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/miranetwork.eth/proposal/0x22ff6d3fd419c71b4c7cb56b8c9d45a935ed903f07b9e7f6e748797560c396e8",
-    "published_at": "2026-11-26T12:50:52Z",
-    "engagement": 5,
-    "summary": "Mira tests the providers behind AI models and publishes the results on the Sterling verification dashboard. This vote decides which model gets added n...",
-    "tags": [
-      "governance",
-      "miranetwork.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-28T10:02:15.070012Z"
+    "fetched_at": "2026-11-28T18:44:52.087723Z"
   }
 ]
