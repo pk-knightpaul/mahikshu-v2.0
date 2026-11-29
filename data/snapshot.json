@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0x9045d1baa7cdf5d005e2276025804bd9134c1827759896576e9d704dc9c39943",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1536",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x9045d1baa7cdf5d005e2276025804bd9134c1827759896576e9d704dc9c39943",
+    "published_at": "2026-11-29T23:17:29Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1536.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1536-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
+  },
+  {
+    "id": "snapshot_0xfb676716d483bce1c68893193b07e631cec50672e66860c36a7f0f63be8ac7e8",
+    "title": "🏛️ [sdCRV-Governance] Lower the maximum price_scale step of the YieldBasis crvUSD/WBTC, cbBTC and\ntBTC pools from 60 bp to 30 bp, the step cap of their YBOraclizedPolicy. While price_scale is\nmore than 20% from a pool's own price oracle, the pool overrides the policy's targe...",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xfb676716d483bce1c68893193b07e631cec50672e66860c36a7f0f63be8ac7e8",
+    "published_at": "2026-11-29T22:56:02Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1536-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
+  },
+  {
     "id": "snapshot_0x64230d92f15f614f289a79e6e2dda5cf5788aacab5056b3aa939dff599388732",
     "title": "🏛️ [GCC] 【Cohort 4】关于捐赠 706青年空间 的提案",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xba27672b2255ca254334e6bea2e4648f68e00f99528475cd25b3e644d853fcc3",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xcfb25d6d764e99aa8d7a8aa0e0d04237c9901f0fe2b83d0faed48e595f0c50d3",
@@ -48,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xfa7938d4eb11c07ef53173174e79f5c69a7a79cf17fe27a580c9447e36c615de",
@@ -65,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x6aa9903a1fc2223cabe631a96d0ccb6062dc09c9d10f14e5160fe0406b8d0873",
@@ -82,7 +116,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
+  },
+  {
+    "id": "snapshot_0xc477e52b43154d7cd9fa799e2af87d3fce389172a3da1a21126e8dd926587b66",
+    "title": "🏛️ [Aave DAO] [ARFC] Collateral Factor Update for Coinbase Tokenized Equities on Base",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aavedao.eth/proposal/0xc477e52b43154d7cd9fa799e2af87d3fce389172a3da1a21126e8dd926587b66",
+    "published_at": "2026-11-29T18:51:39Z",
+    "engagement": 3,
+    "summary": "## Summary\n\nThis ARFC proposes to update the collateral factors of the Coinbase tokenized equities on the Aave V4 Equities Hub on Base to the latest m...",
+    "tags": [
+      "governance",
+      "aavedao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x5ca43f67a55acc6a54c9c25795ad80fbeb5117da366bbf38abb57423c195b52a",
@@ -99,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x94a5bad96c53f6e0ae933477496e09ce8b5e18b4ce36c8b7881f23715e58f815",
@@ -116,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xacd827c2429f3bd77e60d89a2ab6424af70b40c25f12f566c942b02056cffee2",
@@ -133,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x872ee53e230e4d60150874f6a18eb9e50ab8f58604515bc645dea15ec1a59975",
@@ -150,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x5af84f88a68a0bb496e0aed043095fd01ff93087a1b10dd54f8ad92c59e16d3e",
@@ -167,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xb2a295634dc8f2203d8f48f83c8567a4ae17c07a9a367dda1f73edddd3616292",
@@ -184,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0xc4e76ee5c6fb9ee9bd39ae3715584ecceade49d0f3b3f59be2a6283644b85d42",
@@ -201,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x3a48e308aa8e6ed71d572b7bb637cc54806e94df79d4e88d7ab2c8483149e08a",
@@ -218,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x121ad6ed32b82eac7a60e2b6fcef033cc503d770718e928dffc72f6df34a6ba2",
@@ -235,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x932a53072a86f04bec5304a1c5e2acb559f0ebcdf42ba6e6805e096036cbffca",
@@ -252,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x08da744c521da46003ddf2a11ede375ca3d145bdbe49b073b25fc45570a32223",
@@ -269,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   },
   {
     "id": "snapshot_0x1e0c1646801ac040801a532249a7a5b53a24eed8bce4ca62da6dacb2fa5c18b4",
@@ -286,57 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
-  },
-  {
-    "id": "snapshot_0xce6e9844e68047910ab2c2d1d4e0946917c524215143abb7c72c6286e49f330f",
-    "title": "🏛️ [League of Lils] 1003: Three-Dimensional Products Library",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/leagueoflils.eth/proposal/0xce6e9844e68047910ab2c2d1d4e0946917c524215143abb7c72c6286e49f330f",
-    "published_at": "2026-11-27T20:48:28Z",
-    "engagement": 3,
-    "summary": "**View proposal:** https://lilnouns.wtf/vote/nouns/1003",
-    "tags": [
-      "governance",
-      "leagueoflils.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
-  },
-  {
-    "id": "snapshot_0x4b0b71042434b3f5b8715be4b4a98765f9b25b86855cc38856740a8f1df79659",
-    "title": "🏛️ [Decentraland] Add a dedicated Backpack Wearable Category to Decentraland Avatars",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/snapshot.dcl.eth/proposal/0x4b0b71042434b3f5b8715be4b4a98765f9b25b86855cc38856740a8f1df79659",
-    "published_at": "2026-11-27T20:27:22Z",
-    "engagement": 3,
-    "summary": "> by 0xd6eff8f07caf3443a1178407d3de4129149d6ef6 (Canessa)\n\n## Linked Draft Proposal\n[Add a dedicated Backpack Wearable Category to Decentraland Avatar...",
-    "tags": [
-      "governance",
-      "snapshot.dcl.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
-  },
-  {
-    "id": "snapshot_0x91fc9f1a5515e8277cf37eb5d7152c64e1ef1d1d44288308a364bcef4230d827",
-    "title": "🏛️ [Horizon] HIP-1: Buy and Burn Treasury Share",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/horizonwin.eth/proposal/0x91fc9f1a5515e8277cf37eb5d7152c64e1ef1d1d44288308a364bcef4230d827",
-    "published_at": "2026-11-28T16:51:05Z",
-    "engagement": 3,
-    "summary": "## Summary\n\nBuy and Burn uses protocol revenue to purchase HORIZON on the open market. A portion of each purchase is allocated to the treasury. This p...",
-    "tags": [
-      "governance",
-      "horizonwin.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-11-29T17:34:39.668142Z"
+    "fetched_at": "2026-11-29T23:53:24.149299Z"
   }
 ]
