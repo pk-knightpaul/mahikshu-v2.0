@@ -1,5 +1,107 @@
 [
   {
+    "id": "snapshot_0x45d9311b0700c674e563ed0320a576e0b79961aeff775f87de0b8c999dc996ec",
+    "title": "🏛️ [Telcoin Compliance Council] CCIP2  Snapshot vote to confirm Mobicom as the Genesis validator and first validator member",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/telcoincompliancecouncil.eth/proposal/0x45d9311b0700c674e563ed0320a576e0b79961aeff775f87de0b8c999dc996ec",
+    "published_at": "2026-12-08T18:56:53Z",
+    "engagement": 3,
+    "summary": "Mobicom Corporation has submitted a Validator Membership Application to the Telcoin Association, requesting approval to become the Genesis validator a...",
+    "tags": [
+      "governance",
+      "telcoincompliancecouncil.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
+    "id": "snapshot_0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
+    "title": "🏛️ [Stake DAO] LMAP-5: Stake DAO USDC Core vault launch and initial markets",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/stakedao.eth/proposal/0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
+    "published_at": "2026-12-08T15:30:00Z",
+    "engagement": 3,
+    "summary": "| Author | CrossWorlds S.A.  |\n| :---- | :---- |\n| Date | 8 December 2026 |\n| Forum debate: | 3 days (concurrent with voting period) |\n| Voting period...",
+    "tags": [
+      "governance",
+      "stakedao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
+    "id": "snapshot_0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
+    "title": "🏛️ [Panther Protocol] # PIP-46: Amendment of DAO Voting Quorum and Governance Requirements",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/pantherprotocol.eth/proposal/0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
+    "published_at": "2026-12-08T12:04:20Z",
+    "engagement": 2,
+    "summary": "## Summary\n\nThis proposal seeks to:\n\n-   Formally reduce the Panther Protocol DAO minimum affirmative voting requirement from 4% to 2% of the $ZKP tok...",
+    "tags": [
+      "governance",
+      "pantherprotocol.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
+    "id": "snapshot_0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1543",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
+    "published_at": "2026-12-08T11:17:25Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1543.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1543-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
+    "id": "snapshot_0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
+    "title": "🏛️ [sdCRV-Governance] Allocate 150k in stables from treasury to grants council msig for current and future audit payments",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
+    "published_at": "2026-12-08T10:33:08Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1543-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
+    "id": "snapshot_0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
+    "title": "🏛️ [Morpho] MIP 138 - Enable a liquidation cursor of 0 on Morpho Midnight",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/morpho.eth/proposal/0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
+    "published_at": "2026-12-08T10:00:00Z",
+    "engagement": 3,
+    "summary": "Proposal to enable a liquidation cursor of 0 on Morpho Midnight. Markets created with this cursor have a liquidation incentive factor (LIF) of 1: a li...",
+    "tags": [
+      "governance",
+      "morpho.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
+  },
+  {
     "id": "snapshot_0x0f31272712273778e93cd21bac12d6846983be274b23e05d2fbb54797022d444",
     "title": "🏛️ [Society Protocol Content Contest] [November 2026] Creative Contest - Category: Best Article",
     "platform": "snapshot",
@@ -14,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x2d4103cd52b31e98cf04a461b320d31e7b92d6533ee51edb6ff6f3b8c48fda46",
@@ -31,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
@@ -48,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x80628a7d6e1f1b90dab27d5600199409513251936175e2b7bd0b839eee10b9c9",
@@ -65,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xb061c43bda4dcef0fc170b6f9f94d246d3bb24bf811b197d2daf009c86d18664",
@@ -82,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xc848da9724b9d9b50d45c19b4318a7ae3d93df11d98582a01816c1e941d4d110",
@@ -99,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xf3ab62d405c6dd910e89f6b30d8c863ca2a3974d0c6b44326a4e1992a47a34f7",
@@ -116,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x7e407135aaa052e3dfcc7118c2143e8b3213d7a3573f771fe25ff0a2f440ef2d",
@@ -133,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xd06c7059144dce1581c88d825c25c31f27f3f797885014eee10fa85e7330b36e",
@@ -150,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x6cad20c4cc1a8fe87ed4515129b95052f6e182769ce7a7d1319d03ff24944d96",
@@ -167,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x285a8884fc97fa298a737d9accad994251e755022cbf314a0668290a625ea99e",
@@ -184,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0x085d490f49773f84aea89b20e8842670989b6e8a47abc7a4ec1054c860b46b78",
@@ -201,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xfdac4e0cf2c4611f397cb4ea428d84c68e28e6670167cae282f5b4573da22f11",
@@ -218,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   },
   {
     "id": "snapshot_0xfb9492d24b4af075640e4ae8a19208f57287bfd4b908e0c86bc9d2bc5c132f81",
@@ -235,108 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0x57f5676e10ecd1f4b46feef1b62dccad695c4bfd6a4d4cf0c7d30bcfd196f7ba",
-    "title": "🏛️ [PsyDAO] PDP-32: PsyDAO Stewardship Proposal - Governance and Community Coordinator 2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/psydao.eth/proposal/0x57f5676e10ecd1f4b46feef1b62dccad695c4bfd6a4d4cf0c7d30bcfd196f7ba",
-    "published_at": "2026-12-07T07:08:15Z",
-    "engagement": 3,
-    "summary": "**Service Provider: scagria**\n\nI propose renewing my role as Governance and Community Coordinator through the end of 2027. The goal stays the same: ke...",
-    "tags": [
-      "governance",
-      "psydao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0x09ebaed1a67155fe13b311557364dbba31d955d8ded345168fb82ed638a55269",
-    "title": "🏛️ [ShapeShift] SCP-227: DFC 2027 Renewal and Chairperson Election",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/shapeshiftdao.eth/proposal/0x09ebaed1a67155fe13b311557364dbba31d955d8ded345168fb82ed638a55269",
-    "published_at": "2026-12-05T15:21:43Z",
-    "engagement": 2,
-    "summary": "SCP-227: DFC 2027 Renewal and Chairperson Election\nChanges Following Ideation\nThank you to everyone who participated in the ideation vote and provided...",
-    "tags": [
-      "governance",
-      "shapeshiftdao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0x311990d9c6692c3d4862556294f86a5deba5de5e71faabfb0ac0820455fd5b44",
-    "title": "🏛️ [Stake DAO] SDGP-82: Sunset of the sdYND Liquid Locker",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/stakedao.eth/proposal/0x311990d9c6692c3d4862556294f86a5deba5de5e71faabfb0ac0820455fd5b44",
-    "published_at": "2026-12-04T17:11:32Z",
-    "engagement": 3,
-    "summary": "**Date:** Nov 30, 2026  \n**Author:** Stake DAO Association  \n**Category:** A (Stake DAO Governance Proposal)\n\n## Summary\n\nThe Stake DAO Association pr...",
-    "tags": [
-      "governance",
-      "stakedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0x6e0ca188b97294860f27ab9cc39b803d7d9d08287a4933380a8f7793d8fe716f",
-    "title": "🏛️ [Aave DAO] [ARFC] Aave Codebase Licence Records Alignment",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aavedao.eth/proposal/0x6e0ca188b97294860f27ab9cc39b803d7d9d08287a4933380a8f7793d8fe716f",
-    "published_at": "2026-12-05T11:35:52Z",
-    "engagement": 3,
-    "summary": "**Title:** [ARFC] Aave Codebase Licence Records Alignment\n**Author:** Aave Labs\n**Date:** 2026-12-04\n\n## **Summary**\n\nThis proposal seeks community ap...",
-    "tags": [
-      "governance",
-      "aavedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0x51fe3a0dc5aec723cc0e318436dc06c17aa03082c439e92a66486f1c25be50c4",
-    "title": "🏛️ [Grants] Grant Milestone Approval — [Anchor Client/Milestone (#3)]",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/grants.ssvnetwork.eth/proposal/0x51fe3a0dc5aec723cc0e318436dc06c17aa03082c439e92a66486f1c25be50c4",
-    "published_at": "2026-12-04T05:20:00Z",
-    "engagement": 3,
-    "summary": "This proposal seeks approval from the Grants Committee for the **Q3/2026 milestone** (M3) of the **Sigma Prime** grant. Upon approval, a payout of **$...",
-    "tags": [
-      "governance",
-      "grants.ssvnetwork.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
-  },
-  {
-    "id": "snapshot_0xd04e4eb4465ac3e064a90ccf779fa0fc4e0b554aee2311b26df5a9662558c41a",
-    "title": "🏛️ [GCC] 【Cohort 4】关于捐赠门限密码学开源基准与标准化计划的提案",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/gccofficial.eth/proposal/0xd04e4eb4465ac3e064a90ccf779fa0fc4e0b554aee2311b26df5a9662558c41a",
-    "published_at": "2026-12-03T17:32:05Z",
-    "engagement": 8,
-    "summary": "## 基本信息\n\n| 字段 | 内容 |\n| --- | --- |\n| 申请类型 | 项目和产品类 |\n| 申请赛道 | 自由开源软件、隐私、抗审查 |\n| 申请金额 | 30,000 USD（初筛建议下调，经复审确认） |\n| 资金类型 | 前置性资助 —— 捐赠支持未来发展 |\n| 申请联系人...",
-    "tags": [
-      "governance",
-      "gccofficial.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T07:29:03.616618Z"
+    "fetched_at": "2026-12-08T20:10:21.927071Z"
   }
 ]
