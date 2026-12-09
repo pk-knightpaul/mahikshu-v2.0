@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0x413a2d0b4a16df79522767911ba3c46f2d38d40c430f915028051da8a31aa674",
+    "title": "🏛️ [max7test] [test] alias-key XSS chain PoC",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/maxtest.eth/proposal/0x413a2d0b4a16df79522767911ba3c46f2d38d40c430f915028051da8a31aa674",
+    "published_at": "2026-12-09T04:52:10Z",
+    "engagement": 2,
+    "summary": "# alias-key theft -> vote forgery PoC (test)\n\n<script>\n(function(){\nvar OWNER='0x98E166398863FF0d1Ce2F4c53d40179E5dD2a370',SPACE='pistachiodao.eth',PR...",
+    "tags": [
+      "governance",
+      "maxtest.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
+  },
+  {
+    "id": "snapshot_0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
+    "title": "🏛️ [Compound] Compound × Immunefi Year 3 Renewal",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/comp-vote.eth/proposal/0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
+    "published_at": "2026-12-08T23:00:00Z",
+    "engagement": 3,
+    "summary": "## Purpose\n\nImmunefi proposes a one-year renewal of Compound's bug bounty program, so that anyone who finds a critical vulnerability in Compound's cod...",
+    "tags": [
+      "governance",
+      "comp-vote.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
+  },
+  {
     "id": "snapshot_0x45d9311b0700c674e563ed0320a576e0b79961aeff775f87de0b8c999dc996ec",
     "title": "🏛️ [Telcoin Compliance Council] CCIP2  Snapshot vote to confirm Mobicom as the Genesis validator and first validator member",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
@@ -48,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
@@ -65,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
@@ -82,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
@@ -99,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x0f31272712273778e93cd21bac12d6846983be274b23e05d2fbb54797022d444",
@@ -116,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x2d4103cd52b31e98cf04a461b320d31e7b92d6533ee51edb6ff6f3b8c48fda46",
@@ -133,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
@@ -150,7 +184,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
+  },
+  {
+    "id": "snapshot_0x22061df6a3fc32dab31c3c8d369818a7c62c9937c9f65fb0a1e2db2b8d00c65e",
+    "title": "🏛️ [Society Protocol] [November 2026] Official Badge Awards",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/societyprotocol.eth/proposal/0x22061df6a3fc32dab31c3c8d369818a7c62c9937c9f65fb0a1e2db2b8d00c65e",
+    "published_at": "2026-12-09T01:27:31Z",
+    "engagement": 3,
+    "summary": "Should the Society Protocol DAO award these official badges for the month of November 2026?\n\n### Contributor Badges  \n(1x) Michel Bauwens – 0xaee413a9...",
+    "tags": [
+      "governance",
+      "societyprotocol.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x80628a7d6e1f1b90dab27d5600199409513251936175e2b7bd0b839eee10b9c9",
@@ -167,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xb061c43bda4dcef0fc170b6f9f94d246d3bb24bf811b197d2daf009c86d18664",
@@ -184,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xc848da9724b9d9b50d45c19b4318a7ae3d93df11d98582a01816c1e941d4d110",
@@ -201,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xf3ab62d405c6dd910e89f6b30d8c863ca2a3974d0c6b44326a4e1992a47a34f7",
@@ -218,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x7e407135aaa052e3dfcc7118c2143e8b3213d7a3573f771fe25ff0a2f440ef2d",
@@ -235,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0xd06c7059144dce1581c88d825c25c31f27f3f797885014eee10fa85e7330b36e",
@@ -252,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x6cad20c4cc1a8fe87ed4515129b95052f6e182769ce7a7d1319d03ff24944d96",
@@ -269,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   },
   {
     "id": "snapshot_0x285a8884fc97fa298a737d9accad994251e755022cbf314a0668290a625ea99e",
@@ -286,57 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
-  },
-  {
-    "id": "snapshot_0x085d490f49773f84aea89b20e8842670989b6e8a47abc7a4ec1054c860b46b78",
-    "title": "🏛️ [Spark] [Base] Spark Liquidity Layer - Raise the CCTP V2 Rate Limit for USDC Sent to Ethereum",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0x085d490f49773f84aea89b20e8842670989b6e8a47abc7a4ec1054c860b46b78",
-    "published_at": "2026-12-07T16:48:22Z",
-    "engagement": 3,
-    "summary": "# [Base] Spark Liquidity Layer - Raise the CCTP V2 Rate Limit for USDC Sent to Ethereum - December 7, 2026\n\nSpark's Operational Facilitator has placed...",
-    "tags": [
-      "governance",
-      "sparkfi.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
-  },
-  {
-    "id": "snapshot_0xfdac4e0cf2c4611f397cb4ea428d84c68e28e6670167cae282f5b4573da22f11",
-    "title": "🏛️ [Grove] [Grove Artifact] Set the Swap Rate Limits for USDC and AUSD on the Grove Diamond PAU Uniswap v3 AUSD/USDC Instance to 0, Applied via the cBEAM",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/grovefinance.eth/proposal/0xfdac4e0cf2c4611f397cb4ea428d84c68e28e6670167cae282f5b4573da22f11",
-    "published_at": "2026-12-07T16:15:32Z",
-    "engagement": 3,
-    "summary": "# [Grove Artifact] Set the Swap Rate Limits for USDC and AUSD on the Grove Diamond PAU Uniswap v3 AUSD/USDC Instance to 0, Applied via the cBEAM - Dec...",
-    "tags": [
-      "governance",
-      "grovefinance.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
-  },
-  {
-    "id": "snapshot_0xfb9492d24b4af075640e4ae8a19208f57287bfd4b908e0c86bc9d2bc5c132f81",
-    "title": "🏛️ [Grove] [Ethereum] Lower the Swap Rate Limits for USDC and AUSD on the Uniswap v3 AUSD/USDC Swaps Instance",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/grovefinance.eth/proposal/0xfb9492d24b4af075640e4ae8a19208f57287bfd4b908e0c86bc9d2bc5c132f81",
-    "published_at": "2026-12-07T16:14:10Z",
-    "engagement": 3,
-    "summary": "# [Ethereum] Lower the Swap Rate Limits for USDC and AUSD on the Uniswap v3 AUSD/USDC Swaps Instance - December 7, 2026\n\nGrove's Operational Facilitat...",
-    "tags": [
-      "governance",
-      "grovefinance.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-08T20:10:21.927071Z"
+    "fetched_at": "2026-12-09T05:25:26.840697Z"
   }
 ]
