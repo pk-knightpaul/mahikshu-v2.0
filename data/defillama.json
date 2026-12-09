@@ -1,19 +1,36 @@
 [
   {
     "id": "defillama_yield_66985a81-9c51-46ca-9977-42b4fe7bc6df",
-    "title": "🌾 High Yield: SUSDE — 5.3% APY",
+    "title": "🌾 High Yield: SUSDE — 5.4% APY",
     "platform": "defillama",
     "content_type": "high_yield",
     "url": "https://defillama.com/yields",
-    "published_at": "2026-12-09T05:25:24.669894Z",
+    "published_at": "2026-12-09T20:24:22.719886Z",
     "engagement": 53,
-    "summary": "ethena-usde on Ethereum offers 5.3% APY for SUSDE.",
+    "summary": "ethena-usde on Ethereum offers 5.4% APY for SUSDE.",
     "tags": [
       "yield",
       "ethereum",
       "ethena-usde",
       "defillama"
     ],
-    "fetched_at": "2026-12-09T05:25:24.669894Z"
+    "fetched_at": "2026-12-09T20:24:22.719886Z"
+  },
+  {
+    "id": "defillama_yield_0e7d0722-9054-4907-8593-567b353c0900",
+    "title": "🌾 High Yield: JITOSOL — 5.2% APY",
+    "platform": "defillama",
+    "content_type": "high_yield",
+    "url": "https://defillama.com/yields",
+    "published_at": "2026-12-09T20:24:22.719886Z",
+    "engagement": 52,
+    "summary": "jito-liquid-staking on Solana offers 5.2% APY for JITOSOL.",
+    "tags": [
+      "yield",
+      "solana",
+      "jito-liquid-staking",
+      "defillama"
+    ],
+    "fetched_at": "2026-12-09T20:24:22.719886Z"
   }
 ]
