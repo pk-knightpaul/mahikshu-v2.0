@@ -1,5 +1,124 @@
 [
   {
+    "id": "snapshot_0x02525d8ab67902a0abdf1b71714d1cf1abea4c77923bc519e00a4b42efaea91c",
+    "title": "🏛️ [Plantswap] Proposal to sell Foundation PLANT rewards at a fixed price",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/plantswap.eth/proposal/0x02525d8ab67902a0abdf1b71714d1cf1abea4c77923bc519e00a4b42efaea91c",
+    "published_at": "2026-12-11T20:33:39Z",
+    "engagement": 3,
+    "summary": "We propose selling PLANT from the Foundation’s share of pool rewards directly through the Foundation buy page. Buyers could pay with BUSD, USDT, or US...",
+    "tags": [
+      "governance",
+      "plantswap.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0x39e12a165b54ebc5a5330f40530be025e2ee535cceb7bf4ad7f143c1e41a07b7",
+    "title": "🏛️ [Plantswap] Reallocate CAKE Garden rewards to the PLANT Garden",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/plantswap.eth/proposal/0x39e12a165b54ebc5a5330f40530be025e2ee535cceb7bf4ad7f143c1e41a07b7",
+    "published_at": "2026-12-11T19:55:40Z",
+    "engagement": 3,
+    "summary": "We propose transferring the CAKE Garden’s entire share of PLANT rewards to the PLANT Garden.\n\nGardens are single-asset staking pools. Currently, users...",
+    "tags": [
+      "governance",
+      "plantswap.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0x980ff17b8cf8eafc71153b7be57fbdb44a7c6091dde72fd8ae8221eaa14f4fbb",
+    "title": "🏛️ [Plantswap] Concentrate PLANT farm rewards in the PLANT-BNB pool",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/plantswap.eth/proposal/0x980ff17b8cf8eafc71153b7be57fbdb44a7c6091dde72fd8ae8221eaa14f4fbb",
+    "published_at": "2026-12-11T19:43:32Z",
+    "engagement": 3,
+    "summary": "We propose allocating 100% of PLANT farming rewards to the PLANT-BNB farm and ending reward allocations to PLANT-BUSD, PLANT-USDC, and PLANT-CAKE.\n\nPL...",
+    "tags": [
+      "governance",
+      "plantswap.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0xf58a7936744a9a0efcf8dcade504000d17a9fe874f9653603956514d25fbb740",
+    "title": "🏛️ [Threshold Network] TIP 112: tBTC Signer Set and Security Hardening",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/threshold.eth/proposal/0xf58a7936744a9a0efcf8dcade504000d17a9fe874f9653603956514d25fbb740",
+    "published_at": "2026-12-11T16:00:00Z",
+    "engagement": 3,
+    "summary": "# Summary\n\nThis proposal reduces and hardens tBTC’s signer set. It asks token holders to approve two things:\n\n1.  **A professional signer set** of 10 ...",
+    "tags": [
+      "governance",
+      "threshold.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0x954b58dc392b8c91e9c2dcd7d1f8976c3fd601bbe273c576c5032990f894a71e",
+    "title": "🏛️ [API3 DAO] From DeFi to AI",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/api3.eth/proposal/0x954b58dc392b8c91e9c2dcd7d1f8976c3fd601bbe273c576c5032990f894a71e",
+    "published_at": "2026-12-11T11:52:05Z",
+    "engagement": 3,
+    "summary": "https://crimson-negative-kiwi-638.mypinata.cloud/ipfs/bafybeifllwiwkbq6w26gx4ry77hvw2hum64iiy6v5zk3tpvo5ttxyy2r3y",
+    "tags": [
+      "governance",
+      "api3.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a",
+    "title": "🏛️ [CoW DAO] CIP-97: Migrate TSolver bonding pool",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/cow.eth/proposal/0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a",
+    "published_at": "2026-12-11T10:39:08Z",
+    "engagement": 3,
+    "summary": "# Simple Summary\n\nWe propose to migrate the current TSolver bonding pool (eth:`0x8C77268262Cd0de611e543dfD7E9b496793ACb86`), that was created in trans...",
+    "tags": [
+      "governance",
+      "cow.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
+    "id": "snapshot_0x2d410eeb2d538ec30aaae044dfc78bae0735c3ad5adc86bd32e035371008c0e3",
+    "title": "🏛️ [Decentraland] Add the location -22,25 to the Points of Interest",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/snapshot.dcl.eth/proposal/0x2d410eeb2d538ec30aaae044dfc78bae0735c3ad5adc86bd32e035371008c0e3",
+    "published_at": "2026-12-11T10:30:03Z",
+    "engagement": 3,
+    "summary": "> by 0xaea2d43b9d206be05de7d24b3fa5c28fa05a43e4 (PaxParadise)\n\n## 🔥2x1 Premium Estate Near Center Genesis Plaza\n\n![🔥2x1 Premium Estate Near Center Gen...",
+    "tags": [
+      "governance",
+      "snapshot.dcl.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
+  },
+  {
     "id": "snapshot_0x78aa976aa62352469b059c7519078c9e7fce1a6ce54a5cce8ec0b4d5cd8efb2a",
     "title": "🏛️ [Telcoin Treasury Council] TELIP 20: TEL Conversion Execution Policy and TEL Treasury Diversification & Runway Funding Policy",
     "platform": "snapshot",
@@ -14,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0xebe5c8d3275cb76327f88f4c1182f392011f29c1c5bd86408eccc94fa8912417",
@@ -31,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
@@ -48,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0xba81209ae5297b57de1bc6d0c193636488a8004cabee95d073261058c257b35d",
@@ -65,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x398cd8e70143acd4772afbf8e1c374135682985de746c547bc37b844ab54cdad",
@@ -82,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0xe81c8913d20a3d54e8e5b1dc993219328812855de30305fd5a503cc050932a31",
@@ -99,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x7f0333819e3eb395f7deba19962f92feb2613fd747531ec7ad55fcebe510d599",
@@ -116,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x57831a727e50cf8f850e25b7c8fe6077a6c51de32a2d8b8741f4d41fd57f0edb",
@@ -133,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x31fea768419d979f494dab64f9bf0d3790018484ad81cb9eba50d2aa117d3454",
@@ -150,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
@@ -167,92 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
-    "title": "🏛️ [Stake DAO] LMAP-5: Stake DAO USDC Core vault launch and initial markets",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/stakedao.eth/proposal/0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
-    "published_at": "2026-12-08T15:30:00Z",
-    "engagement": 3,
-    "summary": "| Author | CrossWorlds S.A.  |\n| :---- | :---- |\n| Date | 8 December 2026 |\n| Forum debate: | 3 days (concurrent with voting period) |\n| Voting period...",
-    "tags": [
-      "governance",
-      "stakedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
-    "title": "🏛️ [Panther Protocol] # PIP-46: Amendment of DAO Voting Quorum and Governance Requirements",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/pantherprotocol.eth/proposal/0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
-    "published_at": "2026-12-08T12:04:20Z",
-    "engagement": 2,
-    "summary": "## Summary\n\nThis proposal seeks to:\n\n-   Formally reduce the Panther Protocol DAO minimum affirmative voting requirement from 4% to 2% of the $ZKP tok...",
-    "tags": [
-      "governance",
-      "pantherprotocol.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
-    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1543",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/veclev.eth/proposal/0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
-    "published_at": "2026-12-08T11:17:25Z",
-    "engagement": 2,
-    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1543.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1543-ownership\nConvex vote: ...",
-    "tags": [
-      "governance",
-      "veclev.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
-    "title": "🏛️ [sdCRV-Governance] Allocate 150k in stables from treasury to grants council msig for current and future audit payments",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
-    "published_at": "2026-12-08T10:33:08Z",
-    "engagement": 2,
-    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1543-OWNERSHIP",
-    "tags": [
-      "governance",
-      "sdcrv-gov.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
-    "title": "🏛️ [Morpho] MIP 138 - Enable a liquidation cursor of 0 on Morpho Midnight",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/morpho.eth/proposal/0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
-    "published_at": "2026-12-08T10:00:00Z",
-    "engagement": 3,
-    "summary": "Proposal to enable a liquidation cursor of 0 on Morpho Midnight. Markets created with this cursor have a liquidation incentive factor (LIF) of 1: a li...",
-    "tags": [
-      "governance",
-      "morpho.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x0f31272712273778e93cd21bac12d6846983be274b23e05d2fbb54797022d444",
@@ -269,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x2d4103cd52b31e98cf04a461b320d31e7b92d6533ee51edb6ff6f3b8c48fda46",
@@ -286,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   },
   {
     "id": "snapshot_0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
@@ -303,40 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0x22061df6a3fc32dab31c3c8d369818a7c62c9937c9f65fb0a1e2db2b8d00c65e",
-    "title": "🏛️ [Society Protocol] [November 2026] Official Badge Awards",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/societyprotocol.eth/proposal/0x22061df6a3fc32dab31c3c8d369818a7c62c9937c9f65fb0a1e2db2b8d00c65e",
-    "published_at": "2026-12-09T01:27:31Z",
-    "engagement": 3,
-    "summary": "Should the Society Protocol DAO award these official badges for the month of November 2026?\n\n### Contributor Badges  \n(1x) Michel Bauwens – 0xaee413a9...",
-    "tags": [
-      "governance",
-      "societyprotocol.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
-  },
-  {
-    "id": "snapshot_0xf7cd43be7448058a98c7cf2ec4f42ba5cd7aac84c68548d1e50c9028ef305d02",
-    "title": "🏛️ [Aave DAO] [ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Tempo OUSD Instance",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aavedao.eth/proposal/0xf7cd43be7448058a98c7cf2ec4f42ba5cd7aac84c68548d1e50c9028ef305d02",
-    "published_at": "2026-12-08T11:11:49Z",
-    "engagement": 3,
-    "summary": "**Title:** [ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Tempo OUSD Instance\n**Author:** Sentora\n**Date:** 2026-12-04\n\n## **Summary**\n\nThi...",
-    "tags": [
-      "governance",
-      "aavedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T03:10:10.547283Z"
+    "fetched_at": "2026-12-11T20:38:13.441724Z"
   }
 ]
