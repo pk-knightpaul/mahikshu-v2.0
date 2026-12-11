@@ -1,5 +1,73 @@
 [
   {
+    "id": "snapshot_0x78aa976aa62352469b059c7519078c9e7fce1a6ce54a5cce8ec0b4d5cd8efb2a",
+    "title": "🏛️ [Telcoin Treasury Council] TELIP 20: TEL Conversion Execution Policy and TEL Treasury Diversification & Runway Funding Policy",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/telcointreasurycouncil.eth/proposal/0x78aa976aa62352469b059c7519078c9e7fce1a6ce54a5cce8ec0b4d5cd8efb2a",
+    "published_at": "2026-12-10T19:12:07Z",
+    "engagement": 3,
+    "summary": "## Summary:\n\n  \nThe **TEL Conversion Execution Policy and TEL Treasury Diversification Policy** are two documents form a framework for converting part...",
+    "tags": [
+      "governance",
+      "telcointreasurycouncil.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
+  },
+  {
+    "id": "snapshot_0xebe5c8d3275cb76327f88f4c1182f392011f29c1c5bd86408eccc94fa8912417",
+    "title": "🏛️ [Telcoin Compliance Council] CCIP3: Returning TEL Sent Directly to TEL Contract Addresses",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/telcoincompliancecouncil.eth/proposal/0xebe5c8d3275cb76327f88f4c1182f392011f29c1c5bd86408eccc94fa8912417",
+    "published_at": "2026-12-10T17:48:50Z",
+    "engagement": 3,
+    "summary": "**Abstract**\n\nSince the TEL upgrade opened on 24 September 2026, some holders have sent TEL straight to the TEL contract addresses by ordinary transfe...",
+    "tags": [
+      "governance",
+      "telcoincompliancecouncil.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
+  },
+  {
+    "id": "snapshot_0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
+    "title": "🏛️ [CoW DAO] CIP-96: Migrate Rizzolver bonding pool",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/cow.eth/proposal/0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
+    "published_at": "2026-12-10T15:46:22Z",
+    "engagement": 3,
+    "summary": "## Simple Summary\n\n\n\nRizzolver has lost access to the address that vouches solvers for its bonding pool. We are moving to a new bonding pool and a new...",
+    "tags": [
+      "governance",
+      "cow.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
+  },
+  {
+    "id": "snapshot_0xba81209ae5297b57de1bc6d0c193636488a8004cabee95d073261058c257b35d",
+    "title": "🏛️ [Stake DAO] LMAP-6: Add stakedao-PYcrvUSD / frxUSD (91.5% LLTV) to the Stake DAO frxUSD High Yield vault",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/stakedao.eth/proposal/0xba81209ae5297b57de1bc6d0c193636488a8004cabee95d073261058c257b35d",
+    "published_at": "2026-12-10T11:30:30Z",
+    "engagement": 3,
+    "summary": "| | |\n| :--- | :--- |\n| **Author** | Crossworlds S.A. |\n| **Date** | December 10, 2026 |\n| **Forum debate** | 3 days concurrent with the voting period...",
+    "tags": [
+      "governance",
+      "stakedao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
+  },
+  {
     "id": "snapshot_0x398cd8e70143acd4772afbf8e1c374135682985de746c547bc37b844ab54cdad",
     "title": "🏛️ [Telcoin Compliance Council] CCIP2  Snapshot vote to confirm Mobicom as the Genesis validator and first validator member",
     "platform": "snapshot",
@@ -14,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0xe81c8913d20a3d54e8e5b1dc993219328812855de30305fd5a503cc050932a31",
@@ -31,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x7f0333819e3eb395f7deba19962f92feb2613fd747531ec7ad55fcebe510d599",
@@ -48,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x57831a727e50cf8f850e25b7c8fe6077a6c51de32a2d8b8741f4d41fd57f0edb",
@@ -65,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x31fea768419d979f494dab64f9bf0d3790018484ad81cb9eba50d2aa117d3454",
@@ -82,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
@@ -99,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x80fafa34b388e8c587792df34c5ff838cbe76ac5bfc76b1ea1ca672efaf551cc",
@@ -116,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x3a69a8dbffe9ecce298ced15b3fed36bca1f3d591d10a725b3581a8ec80e0d4b",
@@ -133,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x923c4653e3cf0f9cb5e722d98c6c3be72b4d35165f2b2c67b867cd436de86233",
@@ -150,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0xd9fb291272a7362b8285658af2664b12fc3c749b68aa5b148184a8d5a5713128",
@@ -167,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0xf376387bd2d625731ed554424a8089c37d65337d7cd8825791ea0feb170c6f5f",
@@ -184,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x0f31272712273778e93cd21bac12d6846983be274b23e05d2fbb54797022d444",
@@ -201,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x2d4103cd52b31e98cf04a461b320d31e7b92d6533ee51edb6ff6f3b8c48fda46",
@@ -218,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
@@ -235,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
     "id": "snapshot_0x22061df6a3fc32dab31c3c8d369818a7c62c9937c9f65fb0a1e2db2b8d00c65e",
@@ -252,91 +320,23 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   },
   {
-    "id": "snapshot_0x80628a7d6e1f1b90dab27d5600199409513251936175e2b7bd0b839eee10b9c9",
-    "title": "🏛️ [Spark] [X Layer] Spark Blue Chip USDC Morpho Vault - Onboard spUSDG Market",
+    "id": "snapshot_0xf7cd43be7448058a98c7cf2ec4f42ba5cd7aac84c68548d1e50c9028ef305d02",
+    "title": "🏛️ [Aave DAO] [ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Tempo OUSD Instance",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0x80628a7d6e1f1b90dab27d5600199409513251936175e2b7bd0b839eee10b9c9",
-    "published_at": "2026-12-07T17:04:01Z",
+    "url": "https://snapshot.org/#/aavedao.eth/proposal/0xf7cd43be7448058a98c7cf2ec4f42ba5cd7aac84c68548d1e50c9028ef305d02",
+    "published_at": "2026-12-08T11:11:49Z",
     "engagement": 3,
-    "summary": "# [X Layer] Spark Blue Chip USDC Morpho Vault - Onboard spUSDG Market - December 7, 2026\n\nSpark's Operational Facilitator has placed a proposal into t...",
+    "summary": "**Title:** [ARFC] Sentora Externally Curated Hub & Spoke on Aave V4: Tempo OUSD Instance\n**Author:** Sentora\n**Date:** 2026-12-04\n\n## **Summary**\n\nThi...",
     "tags": [
       "governance",
-      "sparkfi.eth",
+      "aavedao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
-  },
-  {
-    "id": "snapshot_0xb061c43bda4dcef0fc170b6f9f94d246d3bb24bf811b197d2daf009c86d18664",
-    "title": "🏛️ [Spark] SAEP-27: Update SubProxy Management to Fund stSPK Staking Rewards from SPK Buybacks",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0xb061c43bda4dcef0fc170b6f9f94d246d3bb24bf811b197d2daf009c86d18664",
-    "published_at": "2026-12-07T17:02:03Z",
-    "engagement": 3,
-    "summary": "# SAEP-27: Update SubProxy Management to Fund stSPK Staking Rewards from SPK Buybacks - December 7, 2026\n\nSpark's Operational Facilitator has placed a...",
-    "tags": [
-      "governance",
-      "sparkfi.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
-  },
-  {
-    "id": "snapshot_0xc848da9724b9d9b50d45c19b4318a7ae3d93df11d98582a01816c1e941d4d110",
-    "title": "🏛️ [Spark] [X Layer] Spark Savings - Let spUSDT Deposit into the Spark Blue Chip USDT0 Morpho Vault",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0xc848da9724b9d9b50d45c19b4318a7ae3d93df11d98582a01816c1e941d4d110",
-    "published_at": "2026-12-07T17:00:13Z",
-    "engagement": 3,
-    "summary": "# [X Layer] Spark Savings - Let spUSDT Deposit into the Spark Blue Chip USDT0 Morpho Vault - December 7, 2026\n\nSpark's Operational Facilitator has pla...",
-    "tags": [
-      "governance",
-      "sparkfi.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
-  },
-  {
-    "id": "snapshot_0xf3ab62d405c6dd910e89f6b30d8c863ca2a3974d0c6b44326a4e1992a47a34f7",
-    "title": "🏛️ [Spark] [Ethereum] Spark Treasury - Burn the SPK Bought Back with Spark Revenue",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0xf3ab62d405c6dd910e89f6b30d8c863ca2a3974d0c6b44326a4e1992a47a34f7",
-    "published_at": "2026-12-07T16:57:09Z",
-    "engagement": 3,
-    "summary": "# [Ethereum] Spark Treasury - Burn the SPK Bought Back with Spark Revenue - December 7, 2026\n\nSpark's Operational Facilitator has placed a proposal in...",
-    "tags": [
-      "governance",
-      "sparkfi.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
-  },
-  {
-    "id": "snapshot_0x7e407135aaa052e3dfcc7118c2143e8b3213d7a3573f771fe25ff0a2f440ef2d",
-    "title": "🏛️ [Spark] [Ethereum] Spark Savings - Move Spark Savings USDC (spUSDC) from the Spark Liquidity Layer to the Existing spUSDC Diamond PAU, Backed by sUSDC",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0x7e407135aaa052e3dfcc7118c2143e8b3213d7a3573f771fe25ff0a2f440ef2d",
-    "published_at": "2026-12-07T16:55:04Z",
-    "engagement": 3,
-    "summary": "# [Ethereum] Spark Savings - Move Spark Savings USDC (spUSDC) from the Spark Liquidity Layer to the Existing spUSDC Diamond PAU, Backed by sUSDC - Dec...",
-    "tags": [
-      "governance",
-      "sparkfi.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-10T09:17:48.038575Z"
+    "fetched_at": "2026-12-11T03:10:10.547283Z"
   }
 ]
