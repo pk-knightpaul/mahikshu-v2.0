@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0x7cc38d8c4cc41ab6d5474d5567f20d7f9bc7893c89de13bb83f71fcaf541b511",
+    "title": "🏛️ [sdCRV-Governance] No title",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x7cc38d8c4cc41ab6d5474d5567f20d7f9bc7893c89de13bb83f71fcaf541b511",
+    "published_at": "2026-12-12T05:18:47Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1544-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
+  },
+  {
+    "id": "snapshot_0xe2fe8c3197a1cd42165a6d44e8cc7edb8630d589cd93e5170b02c8e106c5cfa9",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1544",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0xe2fe8c3197a1cd42165a6d44e8cc7edb8630d589cd93e5170b02c8e106c5cfa9",
+    "published_at": "2026-12-12T05:17:21Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1544.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1544-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
+  },
+  {
     "id": "snapshot_0x02525d8ab67902a0abdf1b71714d1cf1abea4c77923bc519e00a4b42efaea91c",
     "title": "🏛️ [Plantswap] Proposal to sell Foundation PLANT rewards at a fixed price",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x39e12a165b54ebc5a5330f40530be025e2ee535cceb7bf4ad7f143c1e41a07b7",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x980ff17b8cf8eafc71153b7be57fbdb44a7c6091dde72fd8ae8221eaa14f4fbb",
@@ -48,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0xf58a7936744a9a0efcf8dcade504000d17a9fe874f9653603956514d25fbb740",
@@ -65,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x954b58dc392b8c91e9c2dcd7d1f8976c3fd601bbe273c576c5032990f894a71e",
@@ -82,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0xa2df1f16b2d6a4c314040c6fba56b29987e4fc97e2d23792d9c4507f1446447a",
@@ -99,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x2d410eeb2d538ec30aaae044dfc78bae0735c3ad5adc86bd32e035371008c0e3",
@@ -116,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x78aa976aa62352469b059c7519078c9e7fce1a6ce54a5cce8ec0b4d5cd8efb2a",
@@ -133,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0xebe5c8d3275cb76327f88f4c1182f392011f29c1c5bd86408eccc94fa8912417",
@@ -150,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x7ab5611c408150d5b6334e1403087ba58f8ede03ab4b6097a54921278c1d66b0",
@@ -167,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0xba81209ae5297b57de1bc6d0c193636488a8004cabee95d073261058c257b35d",
@@ -184,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x398cd8e70143acd4772afbf8e1c374135682985de746c547bc37b844ab54cdad",
@@ -201,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0xe81c8913d20a3d54e8e5b1dc993219328812855de30305fd5a503cc050932a31",
@@ -218,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x7f0333819e3eb395f7deba19962f92feb2613fd747531ec7ad55fcebe510d599",
@@ -235,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x57831a727e50cf8f850e25b7c8fe6077a6c51de32a2d8b8741f4d41fd57f0edb",
@@ -252,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x31fea768419d979f494dab64f9bf0d3790018484ad81cb9eba50d2aa117d3454",
@@ -269,24 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
-  },
-  {
-    "id": "snapshot_0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
-    "title": "🏛️ [Compound] Compound × Immunefi Year 3 Renewal",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/comp-vote.eth/proposal/0x9b60b1d09181c65f474a42e4b88cbdab40f6bfb874dde511da73da5db182f9d3",
-    "published_at": "2026-12-08T23:00:00Z",
-    "engagement": 3,
-    "summary": "## Purpose\n\nImmunefi proposes a one-year renewal of Compound's bug bounty program, so that anyone who finds a critical vulnerability in Compound's cod...",
-    "tags": [
-      "governance",
-      "comp-vote.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x0f31272712273778e93cd21bac12d6846983be274b23e05d2fbb54797022d444",
@@ -303,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   },
   {
     "id": "snapshot_0x2d4103cd52b31e98cf04a461b320d31e7b92d6533ee51edb6ff6f3b8c48fda46",
@@ -320,23 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
-  },
-  {
-    "id": "snapshot_0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
-    "title": "🏛️ [Society Protocol Content Contest] [November 2026] Creative Contest - Category: SP for Dummies",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/contest.societyprotocol.eth/proposal/0x41985d046e35b38101de9b1ed2507e4dd9a5c5d1521e6427c0ebfff872f2b9e1",
-    "published_at": "2026-12-08T04:49:02Z",
-    "engagement": 24,
-    "summary": "This is the first category to evaluate. It's a single choice vote and the choices will follow this list. Links to their articles can be found on the G...",
-    "tags": [
-      "governance",
-      "contest.societyprotocol.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-11T20:38:13.441724Z"
+    "fetched_at": "2026-12-12T10:55:29.080879Z"
   }
 ]
