@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0xc924280205fad1ac910887ef1dc086ed8675c59e3370d886d72d49a035352dbd",
+    "title": "🏛️ [AladdinDAO] [Curve] Ownership DAO Vote ID: 1546",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0xc924280205fad1ac910887ef1dc086ed8675c59e3370d886d72d49a035352dbd",
+    "published_at": "2026-12-16T12:22:22Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve ownership DAO vote 1546.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1546-ownership\nConvex vote: https://www.convexfi...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
+  },
+  {
+    "id": "snapshot_0x5215356679c0bd5ee2dfd0722b5887ad2b02bf9cc6275c493fae6c3fbda356db",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1546",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x5215356679c0bd5ee2dfd0722b5887ad2b02bf9cc6275c493fae6c3fbda356db",
+    "published_at": "2026-12-16T12:17:11Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1546.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1546-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
+  },
+  {
     "id": "snapshot_0x3b5020daac391bb980f16ed82ad05b8eeda8deb2605c38c667cd9de7eef3fa8a",
     "title": "🏛️ [PikuDAO] Proposal 53 -  Deploy 20,000 USDC from Piku Finance Treasury to the Morini CarryTradeUSDTRYLeverage Vault",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xe8498eecae7f97b66e98fd76901dadbdc5a238e6e271e2f5f68efd2a9977969e",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448d7b31b459ae5e234c",
@@ -48,7 +82,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
+  },
+  {
+    "id": "snapshot_0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
+    "title": "🏛️ [Mira Network] What should Sterling build next?",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/miranetwork.eth/proposal/0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
+    "published_at": "2026-12-16T12:32:05Z",
+    "engagement": 3,
+    "summary": "## Summary\nMIRA holders decide what Sterling builds next. The feature with the most votes is the next one the team ships.\n\n## Why we're doing this\nMir...",
+    "tags": [
+      "governance",
+      "miranetwork.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x487c522ec321f9c8ce9934602327322e934a9799043cddd76a9eaa2e2ba73e08",
@@ -65,7 +116,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
+  },
+  {
+    "id": "snapshot_0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
+    "title": "🏛️ [Aave DAO] [ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aavedao.eth/proposal/0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
+    "published_at": "2026-12-16T19:45:41Z",
+    "engagement": 3,
+    "summary": "title: [ARFC] Launch USDC GSM on Aave V4 Ethereum Core Hub\nauthor: @TokenLogic\ncreated: 2026-12-11\n\n---\n\n# Summary\n\nThis ARFC proposes launching a new...",
+    "tags": [
+      "governance",
+      "aavedao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xa54c4b0c0e915083002d949a9b1084f69674ccde67879f3d8069b514447516f5",
@@ -82,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x19a12ee0563fb4e38635b472170d183c1ddcef0224fa273d4f2cc7d0015da6e8",
@@ -99,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x2eb6df3a76a86d06fb6f9fa1aa06455aa48ddc469579ccbf19865187b89ca2a5",
@@ -116,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xf136f86b02e0e92a61718035b51a8c7f5f1f0f9a95f239a5d215f50dbcbd63a1",
@@ -133,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x05248efcfc107aba0d21e072e7edb9e516d1ac36b23839dc8342a5292269131c",
@@ -150,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xf486cc53d485c5f868c63a1bcf0b1b7f328256eed48229ad357fe8f3c2ca67f1",
@@ -167,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
@@ -184,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
@@ -201,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x9fbab1aa2746e4df48678cfb22d51715fb1fa287d1dfe5658e6a57a4e707947e",
@@ -218,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0x0e9aeb84487520eec76cb176b9b2b1fade3951a8940e790ba7b8ca3c2338e1e5",
@@ -235,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xce9f67d0506c1899ed1ed8d2f6690604087b001e9d574587b06635764aff7329",
@@ -252,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   },
   {
     "id": "snapshot_0xe0c1b5dd56b60e670a5ce726f25a33d21e3a7590e28b24e54ca364af3783390c",
@@ -269,74 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
-  },
-  {
-    "id": "snapshot_0x6c2af881fc079d490a5bcb3bc0224ba625c5473ba6639548e1241a8930afd078",
-    "title": "🏛️ [Telcoin Compliance Council] CCIP4 Approve Deutsche Telekom MMS GmbH (Germany) as validator on the Telcoin Network",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/telcoincompliancecouncil.eth/proposal/0x6c2af881fc079d490a5bcb3bc0224ba625c5473ba6639548e1241a8930afd078",
-    "published_at": "2026-12-14T13:22:07Z",
-    "engagement": 3,
-    "summary": "Deutsche Telekom MMS GmbH has submitted a Validator Membership Application to the Telcoin Association. This proposal asks the Compliance Council to re...",
-    "tags": [
-      "governance",
-      "telcoincompliancecouncil.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
-  },
-  {
-    "id": "snapshot_0x9215adea3bc9b2a153b9a092550ac52e4c1d1dbb479e2308928d8b8e39ac9a62",
-    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1545",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/veclev.eth/proposal/0x9215adea3bc9b2a153b9a092550ac52e4c1d1dbb479e2308928d8b8e39ac9a62",
-    "published_at": "2026-12-14T13:17:20Z",
-    "engagement": 2,
-    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1545.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1545-ownership\nConvex vote: ...",
-    "tags": [
-      "governance",
-      "veclev.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
-  },
-  {
-    "id": "snapshot_0x4d1c86c65be31be6932ebbb78630e11d585db68094d25add861e4c514d3ca35a",
-    "title": "🏛️ [sdCRV-Governance] Add a gauge for the following pool: fxUSD/crvUSD gauge",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x4d1c86c65be31be6932ebbb78630e11d585db68094d25add861e4c514d3ca35a",
-    "published_at": "2026-12-14T12:51:29Z",
-    "engagement": 2,
-    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1545-OWNERSHIP",
-    "tags": [
-      "governance",
-      "sdcrv-gov.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
-  },
-  {
-    "id": "snapshot_0xa0727e6b220c54bab581f3c7b5bf1ffe129d53e8f760b19463b0b147b35e3951",
-    "title": "🏛️ [dOrg] Approve dOrg Treasury Floor?",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/dorg.eth/proposal/0xa0727e6b220c54bab581f3c7b5bf1ffe129d53e8f760b19463b0b147b35e3951",
-    "published_at": "2026-12-14T02:37:42Z",
-    "engagement": 3,
-    "summary": "",
-    "tags": [
-      "governance",
-      "dorg.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T12:14:07.195597Z"
+    "fetched_at": "2026-12-16T21:36:21.059803Z"
   }
 ]
