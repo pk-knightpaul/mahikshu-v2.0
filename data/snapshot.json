@@ -1,5 +1,73 @@
 [
   {
+    "id": "snapshot_0x3b5020daac391bb980f16ed82ad05b8eeda8deb2605c38c667cd9de7eef3fa8a",
+    "title": "🏛️ [PikuDAO] Proposal 53 -  Deploy 20,000 USDC from Piku Finance Treasury to the Morini CarryTradeUSDTRYLeverage Vault",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/pikudao.eth/proposal/0x3b5020daac391bb980f16ed82ad05b8eeda8deb2605c38c667cd9de7eef3fa8a",
+    "published_at": "2026-12-16T12:02:28Z",
+    "engagement": 3,
+    "summary": "### Summary\n\nWe propose allocating an additional **20,000 USDC from the Piku Finance Treasury** to the **Morini CarryTradeUSDTRYLeverage Vault**, incr...",
+    "tags": [
+      "governance",
+      "pikudao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
+  },
+  {
+    "id": "snapshot_0xe8498eecae7f97b66e98fd76901dadbdc5a238e6e271e2f5f68efd2a9977969e",
+    "title": "🏛️ [Concentrator] [sdCRV] [Housekeeping] The old xgov agents nominate the DAO agent of each chain as dao of the owner proxy.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0xe8498eecae7f97b66e98fd76901dadbdc5a238e6e271e2f5f68efd2a9977969e",
+    "published_at": "2026-12-16T11:47:30Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448...",
+    "tags": [
+      "governance",
+      "concentratordao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
+  },
+  {
+    "id": "snapshot_0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448d7b31b459ae5e234c",
+    "title": "🏛️ [sdCRV-Governance] [Housekeeping] The old xgov agents nominate the DAO agent of each chain as dao of the owner proxy.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448d7b31b459ae5e234c",
+    "published_at": "2026-12-16T11:40:25Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1546-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
+  },
+  {
+    "id": "snapshot_0x487c522ec321f9c8ce9934602327322e934a9799043cddd76a9eaa2e2ba73e08",
+    "title": "🏛️ [Mortise] Bench #1: the next addition to creator fee vaults",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/mortise.eth/proposal/0x487c522ec321f9c8ce9934602327322e934a9799043cddd76a9eaa2e2ba73e08",
+    "published_at": "2026-12-16T11:27:40Z",
+    "engagement": 2,
+    "summary": "A Pons v3 launch pays its creator fees to one address on record. With Mortise 0.8.0, that address can be a Mortise vault on Lock v2. A keeper on an ag...",
+    "tags": [
+      "governance",
+      "mortise.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
+  },
+  {
     "id": "snapshot_0xa54c4b0c0e915083002d949a9b1084f69674ccde67879f3d8069b514447516f5",
     "title": "🏛️ [Tracer] Appoint Puro.earth as an Authenticator for the CART Protocol",
     "platform": "snapshot",
@@ -14,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x19a12ee0563fb4e38635b472170d183c1ddcef0224fa273d4f2cc7d0015da6e8",
@@ -31,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x2eb6df3a76a86d06fb6f9fa1aa06455aa48ddc469579ccbf19865187b89ca2a5",
@@ -48,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0xf136f86b02e0e92a61718035b51a8c7f5f1f0f9a95f239a5d215f50dbcbd63a1",
@@ -65,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x05248efcfc107aba0d21e072e7edb9e516d1ac36b23839dc8342a5292269131c",
@@ -82,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0xf486cc53d485c5f868c63a1bcf0b1b7f328256eed48229ad357fe8f3c2ca67f1",
@@ -99,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
@@ -116,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
@@ -133,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x9fbab1aa2746e4df48678cfb22d51715fb1fa287d1dfe5658e6a57a4e707947e",
@@ -150,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x0e9aeb84487520eec76cb176b9b2b1fade3951a8940e790ba7b8ca3c2338e1e5",
@@ -167,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0xce9f67d0506c1899ed1ed8d2f6690604087b001e9d574587b06635764aff7329",
@@ -184,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0xe0c1b5dd56b60e670a5ce726f25a33d21e3a7590e28b24e54ca364af3783390c",
@@ -201,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x6c2af881fc079d490a5bcb3bc0224ba625c5473ba6639548e1241a8930afd078",
@@ -218,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x9215adea3bc9b2a153b9a092550ac52e4c1d1dbb479e2308928d8b8e39ac9a62",
@@ -235,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0x4d1c86c65be31be6932ebbb78630e11d585db68094d25add861e4c514d3ca35a",
@@ -252,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   },
   {
     "id": "snapshot_0xa0727e6b220c54bab581f3c7b5bf1ffe129d53e8f760b19463b0b147b35e3951",
@@ -269,74 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
-  },
-  {
-    "id": "snapshot_0x9d7a79a9efb8d81a240b75503c7763320a3b9410e3ea1e0fd86a032a1daca550",
-    "title": "🏛️ [DIA] GDP #019: December 2026 DAO Treasury Vote for 2027 and Staking Yield Adjustment",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/diadao.eth/proposal/0x9d7a79a9efb8d81a240b75503c7763320a3b9410e3ea1e0fd86a032a1daca550",
-    "published_at": "2026-12-12T14:00:18Z",
-    "engagement": 2,
-    "summary": "The annual treasury vote gives DIA the resources to keep building institutional-grade products as onchain finance matures. This year's proposal releas...",
-    "tags": [
-      "governance",
-      "diadao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
-  },
-  {
-    "id": "snapshot_0x082ddff1bfcdaad4a90e7e72f4ec256cf0d182610d6040155cdea317e8060590",
-    "title": "🏛️ [Threshold Network] TIP 113: Threshold Labs Operating Budget",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/threshold.eth/proposal/0x082ddff1bfcdaad4a90e7e72f4ec256cf0d182610d6040155cdea317e8060590",
-    "published_at": "2026-12-12T16:45:00Z",
-    "engagement": 3,
-    "summary": "# Summary  \nThis proposal funds Threshold Labs (tBTC’s core engineering team) and associated infrastructure. It asks token holders to approve two thin...",
-    "tags": [
-      "governance",
-      "threshold.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
-  },
-  {
-    "id": "snapshot_0xf58a7936744a9a0efcf8dcade504000d17a9fe874f9653603956514d25fbb740",
-    "title": "🏛️ [Threshold Network] TIP 112: tBTC Signer Set and Security Hardening",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/threshold.eth/proposal/0xf58a7936744a9a0efcf8dcade504000d17a9fe874f9653603956514d25fbb740",
-    "published_at": "2026-12-11T16:00:00Z",
-    "engagement": 3,
-    "summary": "# Summary\n\nThis proposal reduces and hardens tBTC’s signer set. It asks token holders to approve two things:\n\n1.  **A professional signer set** of 10 ...",
-    "tags": [
-      "governance",
-      "threshold.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
-  },
-  {
-    "id": "snapshot_0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d",
-    "title": "🏛️ [Lido] Adopt a New Purpose, Vision, and Mission for the Lido DAO",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0xb7eb7d9a72f95eec4d5c77b5900d16d401d641c307087a79523bd6d03864fd3d",
-    "published_at": "2026-12-14T16:04:00Z",
-    "engagement": 2,
-    "summary": "### Summary\n\nThis proposal seeks LDO holders' approval to update the Lido DAO's Purpose, Vision, and Mission to reflect a broader strategic direction ...",
-    "tags": [
-      "governance",
-      "lido-snapshot.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-16T00:58:21.853434Z"
+    "fetched_at": "2026-12-16T12:14:07.195597Z"
   }
 ]
