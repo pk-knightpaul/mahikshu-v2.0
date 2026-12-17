@@ -1,5 +1,42 @@
 [
   {
+    "id": "binance_5d3a1796b71749c28c7ab18857a3277a",
+    "title": "Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
+    "platform": "binance",
+    "content_type": "announcement",
+    "url": "https://www.binance.com/en/support/announcement/5d3a1796b71749c28c7ab18857a3277a",
+    "published_at": "2026-12-17T12:00:03.499000Z",
+    "engagement": 0,
+    "summary": "Binance announcement: Binance Convert and Buy/Sell Now Support Fiat to Fiat Transaction",
+    "tags": [
+      "fiat",
+      "to",
+      "binance",
+      "now"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.514737Z"
+  },
+  {
+    "id": "binance_1aad407bfd874d7fa1255c9a0edcf080",
+    "title": "Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-12-17)",
+    "platform": "binance",
+    "content_type": "announcement",
+    "url": "https://www.binance.com/en/support/announcement/1aad407bfd874d7fa1255c9a0edcf080",
+    "published_at": "2026-12-17T11:00:04.927000Z",
+    "engagement": 0,
+    "summary": "Binance announcement: Binance Alpha Trading Competition: Trade Zest Protocol (ZEST) and Share $200K Worth of Rewards (2026-12-17)",
+    "tags": [
+      "share",
+      "zest",
+      "binance",
+      "alpha",
+      "trade",
+      "worth",
+      "of"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.514759Z"
+  },
+  {
     "id": "binance_153bd4b97f3e4d22afb33df76924fa3a",
     "title": "Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)",
     "platform": "binance",
@@ -10,14 +47,14 @@
     "summary": "Binance announcement: Binance Alpha Trading Competition: Trade XnY (XNY) and Share $200K Worth of Rewards (2026-12-16)",
     "tags": [
       "share",
-      "worth",
-      "of",
-      "trade",
-      "alpha",
+      "xny",
       "binance",
-      "xny"
+      "alpha",
+      "trade",
+      "worth",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830548Z"
+    "fetched_at": "2026-12-17T16:22:43.514773Z"
   },
   {
     "id": "binance_225a35d894ca4daeb1babe2820064473",
@@ -29,15 +66,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-16)",
     "tags": [
-      "up",
-      "to",
       "new",
+      "up",
       "binance",
-      "earn",
+      "yield",
+      "to",
       "this",
-      "yield"
+      "earn"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830567Z"
+    "fetched_at": "2026-12-17T16:22:43.514793Z"
   },
   {
     "id": "binance_830529c225544fd793055a17c7cce514",
@@ -50,10 +87,10 @@
     "summary": "Binance announcement: Binance Portfolio Margin Account Conditional Order Service Maintenance (2026-12-16)",
     "tags": [
       "margin",
-      "order",
-      "binance"
+      "binance",
+      "order"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830575Z"
+    "fetched_at": "2026-12-17T16:22:43.514804Z"
   },
   {
     "id": "binance_5783ebdb1bdc47d8978997e5df727000",
@@ -65,13 +102,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-16)",
     "tags": [
-      "futures",
       "on",
       "size",
       "binance",
-      "tick"
+      "tick",
+      "futures"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830584Z"
+    "fetched_at": "2026-12-17T16:22:43.514817Z"
   },
   {
     "id": "binance_a5c5119fe99245e08d5903f1a9e3073c",
@@ -83,12 +120,12 @@
     "engagement": 0,
     "summary": "Binance announcement: Updated Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts Notice",
     "tags": [
-      "of",
       "notice",
-      "binance",
-      "amount"
+      "amount",
+      "of",
+      "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830590Z"
+    "fetched_at": "2026-12-17T16:22:43.514828Z"
   },
   {
     "id": "binance_838676f930e840e5b8cb5ad4632dd30d",
@@ -100,13 +137,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Notice of Updates on the Special Dividend Funding Amount of EWYUSDT, EWTUSDT and ARTYUSDT Perpetual Contracts",
     "tags": [
-      "notice",
-      "of",
       "on",
+      "notice",
+      "amount",
       "binance",
-      "amount"
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830598Z"
+    "fetched_at": "2026-12-17T16:22:43.514839Z"
   },
   {
     "id": "binance_24799231888c4dd8b7321d12d8caa82d",
@@ -118,17 +155,17 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support the Capital Gains Distribution of Direxion Daily MU Bull 2X Shares (MUU) via bStocks",
     "tags": [
+      "mu",
+      "daily",
+      "binance",
+      "gains",
       "bull",
       "muu",
       "shares",
-      "of",
       "via",
-      "daily",
-      "mu",
-      "binance",
-      "gains"
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830606Z"
+    "fetched_at": "2026-12-17T16:22:43.514858Z"
   },
   {
     "id": "binance_2f95ec976d9c465495502540e17aaf05",
@@ -141,12 +178,12 @@
     "summary": "Binance announcement: Binance Pay Brings QR Payments to Indonesia with a Limited-Time 10% Discount for Tourists!",
     "tags": [
       "brings",
-      "to",
+      "qr",
       "binance",
       "pay",
-      "qr"
+      "to"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830615Z"
+    "fetched_at": "2026-12-17T16:22:43.514874Z"
   },
   {
     "id": "binance_2f624db7b7af45299cc9701ff3697719",
@@ -159,20 +196,20 @@
     "summary": "Binance announcement: Binance Will Support the Capital Gains Distribution of iShares MSCI South Korea ETF (EWY), iShares MSCI Taiwan ETF (EWT), iShares Future AI & Tech ETF (ARTY) via bStocks",
     "tags": [
       "taiwan",
-      "of",
-      "tech",
-      "korea",
-      "future",
-      "via",
-      "ai",
-      "msci",
+      "arty",
       "etf",
+      "tech",
+      "msci",
+      "future",
       "binance",
-      "south",
       "gains",
-      "arty"
+      "ai",
+      "korea",
+      "via",
+      "of",
+      "south"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830627Z"
+    "fetched_at": "2026-12-17T16:22:43.514893Z"
   },
   {
     "id": "binance_6aa342d0fc094247b161cb8624824485",
@@ -184,27 +221,27 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support the Cash Dividend Distribution of Meta Platforms, Inc. (META), iShares MSCI South Korea ETF (EWY), iShares MSCI Brazil ETF (EWZ), iShares MSCI Brazil Small-Cap ETF (EWZS), iShares MSCI Taiwan ETF (EWT), iShares MSCI Japan ETF (EWJ), iShares Russell 2000 ETF (IWM), iShares Semiconductor ETF (SOXX), iShares Expanded Tech-Software Sector ETF (IGV), iShares Future AI & Tech ETF (ARTY), Salesforce, Inc. (CRM), and SPDR S&P 500 ETF Trust (SPY) via bStocks",
     "tags": [
-      "cash",
-      "meta",
-      "sector",
-      "korea",
-      "tech",
-      "via",
-      "binance",
-      "south",
-      "spy",
-      "msci",
-      "spdr",
+      "taiwan",
+      "etf",
       "trust",
       "brazil",
-      "taiwan",
+      "korea",
+      "spdr",
+      "cash",
+      "tech",
+      "spy",
       "of",
+      "sector",
       "japan",
+      "msci",
       "future",
+      "meta",
+      "binance",
       "ai",
-      "etf"
+      "via",
+      "south"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830651Z"
+    "fetched_at": "2026-12-17T16:22:43.514932Z"
   },
   {
     "id": "binance_c60cf576f4f84d258e62300547caf88b",
@@ -216,16 +253,16 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Alpha Trading Competition: Trade Saturn (STRN) and Share $200K Worth of Rewards (2026-12-10)",
     "tags": [
-      "share",
       "saturn",
-      "worth",
-      "of",
-      "trade",
-      "alpha",
+      "share",
+      "strn",
       "binance",
-      "strn"
+      "alpha",
+      "trade",
+      "worth",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830658Z"
+    "fetched_at": "2026-12-17T16:22:43.514945Z"
   },
   {
     "id": "binance_484d9e81efcb4ec79deebc7a6df90137",
@@ -237,15 +274,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Notice on ADR Fees for U.S. Stocks on Binance Stock Trading - November 2026",
     "tags": [
-      "notice",
       "on",
       "stock",
-      "stocks",
+      "notice",
+      "binance",
       "fees",
-      "adr",
-      "binance"
+      "stocks",
+      "adr"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830665Z"
+    "fetched_at": "2026-12-17T16:22:43.514957Z"
   },
   {
     "id": "binance_136f661ee4fa45d2992fafc8156ab8ef",
@@ -258,13 +295,13 @@
     "summary": "Binance announcement: Updates on Tick Size for Spot Trading Pairs (2026-12-17)",
     "tags": [
       "on",
+      "pairs",
+      "spot",
       "size",
       "binance",
-      "pairs",
-      "tick",
-      "spot"
+      "tick"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830671Z"
+    "fetched_at": "2026-12-17T16:22:43.514968Z"
   },
   {
     "id": "binance_c1772bbe1c894676848286c854ce89f8",
@@ -276,13 +313,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support Cypherpunk Technologies (CYPH) 1-for-10 Reverse Stock Split via bStocks",
     "tags": [
-      "via",
-      "stock",
       "binance",
-      "split",
-      "cyph"
+      "cyph",
+      "stock",
+      "via",
+      "split"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830676Z"
+    "fetched_at": "2026-12-17T16:22:43.514978Z"
   },
   {
     "id": "binance_d7a62e6433ef42158d4ada6648c3ba3d",
@@ -294,13 +331,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Futures Will Adjust The Contract Size of USDⓈ-Margined CYPHUSDT Perpetual Contract (2026-12-11)",
     "tags": [
-      "futures",
-      "of",
       "adjust",
       "size",
-      "binance"
+      "binance",
+      "futures",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830683Z"
+    "fetched_at": "2026-12-17T16:22:43.514990Z"
   },
   {
     "id": "binance_671d5b11675f446b871960f7423a8521",
@@ -312,15 +349,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Expands Cross-Border Transfers Across Africa with Send Money via Crypto",
     "tags": [
-      "money",
-      "via",
       "across",
       "crypto",
+      "africa",
       "binance",
-      "send",
-      "africa"
+      "money",
+      "via",
+      "send"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830690Z"
+    "fetched_at": "2026-12-17T16:22:43.515001Z"
   },
   {
     "id": "binance_f9f1ad60297c42bd8e01fe35ba4b536a",
@@ -332,15 +369,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-09)",
     "tags": [
-      "up",
-      "to",
       "new",
+      "up",
       "binance",
-      "earn",
+      "yield",
+      "to",
       "this",
-      "yield"
+      "earn"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830697Z"
+    "fetched_at": "2026-12-17T16:22:43.515015Z"
   },
   {
     "id": "binance_03177aaff93747d1ab3bcb61cfc45c13",
@@ -353,12 +390,12 @@
     "summary": "Binance announcement: Introducing Strategy Hub on Binance AI Pro",
     "tags": [
       "on",
-      "ai",
-      "hub",
+      "pro",
       "binance",
-      "pro"
+      "ai",
+      "hub"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830702Z"
+    "fetched_at": "2026-12-17T16:22:43.515024Z"
   },
   {
     "id": "binance_09f67956f86949e886ab5f0d56c70050",
@@ -370,13 +407,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-09)",
     "tags": [
-      "futures",
       "on",
       "size",
       "binance",
-      "tick"
+      "tick",
+      "futures"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830708Z"
+    "fetched_at": "2026-12-17T16:22:43.515034Z"
   },
   {
     "id": "binance_ff5b128950214e5bb78bc000f5c6cd44",
@@ -389,13 +426,13 @@
     "summary": "Binance announcement: Contract Size Adjustment Completion Time of USDⓈ-Margined SNXXUSDT Perpetual Contract Will Be Postponed (2026-12-08)",
     "tags": [
       "time",
-      "margin",
-      "of",
-      "be",
       "size",
-      "binance"
+      "binance",
+      "be",
+      "margin",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830715Z"
+    "fetched_at": "2026-12-17T16:22:43.515046Z"
   },
   {
     "id": "binance_7dbe82dfa015429dacd98dfb89954d94",
@@ -407,16 +444,16 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Earn Updates Featured ETF: Go Beyond Cash Management to Diversified Growth and More",
     "tags": [
-      "cash",
-      "to",
-      "more",
-      "binance",
-      "earn",
       "go",
       "growth",
+      "binance",
+      "more",
+      "to",
+      "earn",
+      "cash",
       "beyond"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830721Z"
+    "fetched_at": "2026-12-17T16:22:43.515058Z"
   },
   {
     "id": "binance_b22b2ee7892c40daa7033f7c9298955a",
@@ -431,7 +468,7 @@
       "plan",
       "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830727Z"
+    "fetched_at": "2026-12-17T16:22:43.515068Z"
   },
   {
     "id": "binance_a565007f5e9d42c28c4fd79608282b5a",
@@ -443,15 +480,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support the Cash Dividend Distribution of Alphabet Inc. (GOOGL), BitMine Immersion Technologies, Inc. (BMNR), Hewlett Packard Enterprise (HPE) and Taiwan Semiconductor Manufacturing Company Limited (TSM) via bStocks",
     "tags": [
-      "cash",
       "taiwan",
-      "of",
-      "via",
       "hpe",
       "binance",
-      "tsm"
+      "tsm",
+      "via",
+      "cash",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830737Z"
+    "fetched_at": "2026-12-17T16:22:43.515085Z"
   },
   {
     "id": "binance_54edde2b27e0413dafaa7048a7cd593d",
@@ -465,14 +502,14 @@
     "tags": [
       "enjoy",
       "on",
-      "fees",
-      "binance",
       "pairs",
-      "zero",
       "africa",
-      "usdc"
+      "usdc",
+      "binance",
+      "zero",
+      "fees"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830744Z"
+    "fetched_at": "2026-12-17T16:22:43.515097Z"
   },
   {
     "id": "binance_9d581e30913a49088a2548fc81ca66f0",
@@ -484,13 +521,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Updates on Tick Size for Multiple USDⓈ-M Perpetual Futures Contracts (2026-12-04)",
     "tags": [
-      "futures",
       "on",
       "size",
       "binance",
-      "tick"
+      "tick",
+      "futures"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830749Z"
+    "fetched_at": "2026-12-17T16:22:43.515107Z"
   },
   {
     "id": "binance_132fa53e22364ae894398952b56e779e",
@@ -502,17 +539,17 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support Tradr 2X Long SNDK ETF (SNXX) 1-for-8 Reverse Stock Split via bStocks",
     "tags": [
-      "sndk",
-      "via",
-      "long",
-      "stock",
-      "tradr",
       "etf",
       "snxx",
+      "sndk",
       "binance",
+      "long",
+      "tradr",
+      "stock",
+      "via",
       "split"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830756Z"
+    "fetched_at": "2026-12-17T16:22:43.515124Z"
   },
   {
     "id": "binance_5f2cc058fe394433a86dc8fd57dcafd9",
@@ -524,13 +561,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Futures Will Adjust The Contract Size of USDⓈ-Margined SNXXUSDT Perpetual Contract (2026-12-08)",
     "tags": [
-      "futures",
-      "of",
       "adjust",
       "size",
-      "binance"
+      "binance",
+      "futures",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830764Z"
+    "fetched_at": "2026-12-17T16:22:43.515135Z"
   },
   {
     "id": "binance_9b89d42e3f954eb9a42adb205becdae9",
@@ -542,15 +579,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-12-02)",
     "tags": [
-      "up",
-      "to",
       "new",
+      "up",
       "binance",
-      "earn",
+      "yield",
+      "to",
       "this",
-      "yield"
+      "earn"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830771Z"
+    "fetched_at": "2026-12-17T16:22:43.515151Z"
   },
   {
     "id": "binance_bdd7d1dc164844eeabcda225b709a9d1",
@@ -562,15 +599,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Important Updates on Funding Rate Calculation of TradFi Perpetual Contracts During Off-Hours Trading Period (2026-12-03)",
     "tags": [
-      "tradfi",
-      "of",
       "on",
-      "rate",
+      "tradfi",
       "binance",
+      "period",
       "during",
-      "period"
+      "rate",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830779Z"
+    "fetched_at": "2026-12-17T16:22:43.515162Z"
   },
   {
     "id": "binance_33e196efa0214de0a0e3274eae0f6567",
@@ -584,11 +621,11 @@
     "tags": [
       "on",
       "wallet",
-      "stocks",
+      "page",
       "binance",
-      "page"
+      "stocks"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830785Z"
+    "fetched_at": "2026-12-17T16:22:43.515172Z"
   },
   {
     "id": "binance_8942ca923eba46439382bc389f9d3667",
@@ -600,15 +637,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-12-04)",
     "tags": [
-      "ratio",
-      "margin",
       "on",
-      "cross",
-      "under",
+      "ratio",
       "binance",
-      "update"
+      "update",
+      "under",
+      "cross",
+      "margin"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830792Z"
+    "fetched_at": "2026-12-17T16:22:43.515185Z"
   },
   {
     "id": "binance_3db378a829204bf492a7461998d58f5f",
@@ -620,14 +657,14 @@
     "engagement": 0,
     "summary": "Binance announcement: Update on the Margin Tiers of USDⓈ-M Perpetual Contracts (2026-12-04)",
     "tags": [
-      "margin",
-      "of",
       "on",
+      "tiers",
       "binance",
       "update",
-      "tiers"
+      "margin",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830799Z"
+    "fetched_at": "2026-12-17T16:22:43.515198Z"
   },
   {
     "id": "binance_f12f6e530bb44008ade2e1b3b98a9506",
@@ -644,7 +681,7 @@
       "wallet",
       "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830804Z"
+    "fetched_at": "2026-12-17T16:22:43.515207Z"
   },
   {
     "id": "binance_a083ee130bf34f3cb36d00364a8e3351",
@@ -657,13 +694,13 @@
     "summary": "Binance announcement: Introducing RWA Earn: Explore Real-World Asset Yield Opportunities in Binance Wallet",
     "tags": [
       "asset",
-      "wallet",
-      "rwa",
-      "binance",
       "in",
-      "yield"
+      "wallet",
+      "binance",
+      "yield",
+      "rwa"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830811Z"
+    "fetched_at": "2026-12-17T16:22:43.515216Z"
   },
   {
     "id": "binance_bacc7186b9bf46889f081561d8d7ff22",
@@ -675,18 +712,18 @@
     "engagement": 0,
     "summary": "Binance announcement: From Wall Street to Hong Kong: Trade Hong Kong Stocks, ETFs and HK bStocks on Binance",
     "tags": [
+      "on",
+      "hong",
+      "hk",
+      "binance",
+      "street",
       "to",
       "trade",
-      "on",
-      "street",
-      "binance",
-      "wall",
       "kong",
       "etfs",
-      "hong",
-      "hk"
+      "wall"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830818Z"
+    "fetched_at": "2026-12-17T16:22:43.515229Z"
   },
   {
     "id": "binance_33056fdf133147dd9bcae473ad6623cc",
@@ -702,7 +739,7 @@
       "safu",
       "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830822Z"
+    "fetched_at": "2026-12-17T16:22:43.515256Z"
   },
   {
     "id": "binance_b3fb3864ae1743ce8a2c4eb3417e09f4",
@@ -714,19 +751,19 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support the Cash Dividend Distribution of SK hynix Inc. (SKHY), The Goldman Sachs Group, Inc (GS) and Zoom Communications, Inc. (ZM) via bStocks",
     "tags": [
-      "cash",
-      "gs",
-      "of",
-      "via",
       "sk",
       "binance",
+      "sachs",
       "zm",
       "zoom",
       "inc",
-      "sachs",
-      "hynix"
+      "hynix",
+      "gs",
+      "via",
+      "cash",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830831Z"
+    "fetched_at": "2026-12-17T16:22:43.515272Z"
   },
   {
     "id": "binance_2125a821be8f480b99d46c7c82b12958",
@@ -738,15 +775,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Support the Cash Dividend Distribution of The Wendy's Company (WEN), NVIDIA Corporation (NVDA), Qualcomm Incorporated (QCOM), PayPal Holdings, Inc. (PYPL), and Western Digital Corporation (WDC) via bStocks",
     "tags": [
-      "cash",
-      "of",
-      "via",
+      "nvidia",
       "paypal",
-      "wdc",
       "binance",
-      "nvidia"
+      "wdc",
+      "via",
+      "cash",
+      "of"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830842Z"
+    "fetched_at": "2026-12-17T16:22:43.515291Z"
   },
   {
     "id": "binance_95c463396a034f1ab3994814225e6d69",
@@ -761,7 +798,7 @@
       "work",
       "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830847Z"
+    "fetched_at": "2026-12-17T16:22:43.515299Z"
   },
   {
     "id": "binance_f772e3f5f17d4c6894947614ff8b82ef",
@@ -773,18 +810,18 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance VIP Status Match: Match Your VIP Status, Arrive One Tier Higher on Binance",
     "tags": [
-      "vip",
-      "one",
-      "tier",
-      "higher",
       "status",
-      "arrive",
+      "one",
       "on",
+      "your",
+      "arrive",
+      "vip",
+      "tier",
       "binance",
       "match",
-      "your"
+      "higher"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830854Z"
+    "fetched_at": "2026-12-17T16:22:43.515312Z"
   },
   {
     "id": "binance_44edf62f435a45ebb5dbc890f827e156",
@@ -796,11 +833,11 @@
     "engagement": 0,
     "summary": "Binance announcement: Important Updates on Dividend Adjustment Process of SKHYNIXUSDT and SKHYUSDT Perpetual Contracts",
     "tags": [
-      "of",
       "on",
+      "of",
       "binance"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830859Z"
+    "fetched_at": "2026-12-17T16:22:43.515323Z"
   },
   {
     "id": "binance_2b449d3743ee48e7b7a60d987a6a22d4",
@@ -812,16 +849,16 @@
     "engagement": 0,
     "summary": "Binance announcement: Introducing Gacha on Binance Wallet: Open Packs and Reveal Real, Graded Trading Cards",
     "tags": [
-      "gacha",
       "on",
+      "open",
+      "gacha",
+      "binance",
       "graded",
       "cards",
-      "open",
-      "binance",
-      "packs",
-      "reveal"
+      "reveal",
+      "packs"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830865Z"
+    "fetched_at": "2026-12-17T16:22:43.515333Z"
   },
   {
     "id": "binance_6560e458a39f4fd4b7bd29fb45e1ada0",
@@ -833,15 +870,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Earn Yield Arena: Earn Up to 35% APR With This Week’s New Limited-Time Offers! (2026-11-25)",
     "tags": [
-      "up",
-      "to",
       "new",
+      "up",
       "binance",
-      "earn",
+      "yield",
+      "to",
       "this",
-      "yield"
+      "earn"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830872Z"
+    "fetched_at": "2026-12-17T16:22:43.515347Z"
   },
   {
     "id": "binance_6c580eb861774e5aaf99d1736c8f582e",
@@ -853,13 +890,13 @@
     "engagement": 0,
     "summary": "Binance announcement: Introducing Lowered Binance U.S. Stock Trading Fees With VIP Tiers - 2026-11-25",
     "tags": [
+      "tiers",
       "vip",
-      "stock",
-      "fees",
       "binance",
-      "tiers"
+      "fees",
+      "stock"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830877Z"
+    "fetched_at": "2026-12-17T16:22:43.515357Z"
   },
   {
     "id": "binance_78b6f0bed8de4ce7be1583ce1c27b7cf",
@@ -871,15 +908,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Update on the Collateral Ratio Under Cross Margin and Portfolio Margin (2026-11-27)",
     "tags": [
-      "ratio",
-      "margin",
       "on",
-      "cross",
-      "under",
+      "ratio",
       "binance",
-      "update"
+      "update",
+      "under",
+      "cross",
+      "margin"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830883Z"
+    "fetched_at": "2026-12-17T16:22:43.515368Z"
   },
   {
     "id": "binance_2b1c265568194d4ebb1832002d818414",
@@ -891,15 +928,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Collaborates with Cboe to Bring Real-Time Market Benchmark Data to Users",
     "tags": [
-      "bring",
-      "to",
-      "users",
-      "cboe",
       "market",
       "binance",
-      "data"
+      "bring",
+      "to",
+      "cboe",
+      "data",
+      "users"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830889Z"
+    "fetched_at": "2026-12-17T16:22:43.515379Z"
   },
   {
     "id": "binance_d3aa0084d3854c3592600ac2dbda0ad6",
@@ -911,15 +948,15 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Futures Will End Last Price Protected Period on USDⓈ-Margined SNDKUSDT Perpetual Contract (2026-11-20)",
     "tags": [
-      "end",
-      "futures",
       "last",
       "price",
       "on",
       "binance",
-      "period"
+      "period",
+      "end",
+      "futures"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830895Z"
+    "fetched_at": "2026-12-17T16:22:43.515396Z"
   },
   {
     "id": "binance_1e39047366d44eeba508896a67314b4a",
@@ -931,56 +968,17 @@
     "engagement": 0,
     "summary": "Binance announcement: Binance Will Extend the Monitoring Tag to Include BANK, INIT, MITO, ONE, THE & ZIL, Remove the Seed Tag for MORPHO & HYPE on 2026-11-20",
     "tags": [
-      "hype",
       "remove",
-      "to",
       "on",
-      "seed",
-      "binance",
-      "tag",
+      "monitoring",
       "extend",
-      "morpho",
-      "monitoring"
-    ],
-    "fetched_at": "2026-12-17T09:29:47.830905Z"
-  },
-  {
-    "id": "binance_81348a552af64764b5b1e1fcfd136c45",
-    "title": "Early Completion of Contract Size Adjustment on USDⓈ-Margined SNDKUSDT Perpetual Contract (2026-11-20)",
-    "platform": "binance",
-    "content_type": "margin",
-    "url": "https://www.binance.com/en/support/announcement/81348a552af64764b5b1e1fcfd136c45",
-    "published_at": "2026-11-20T02:18:41.212000Z",
-    "engagement": 0,
-    "summary": "Binance announcement: Early Completion of Contract Size Adjustment on USDⓈ-Margined SNDKUSDT Perpetual Contract (2026-11-20)",
-    "tags": [
-      "margin",
-      "of",
-      "on",
-      "early",
-      "size",
-      "binance"
-    ],
-    "fetched_at": "2026-12-17T09:29:47.830913Z"
-  },
-  {
-    "id": "binance_f37d1230c2e542fbb1872fcde3ebf140",
-    "title": "Important Notice: Anthropic IPO xStocks Campaign on Binance Wallet - Update and Next Steps",
-    "platform": "binance",
-    "content_type": "announcement",
-    "url": "https://www.binance.com/en/support/announcement/f37d1230c2e542fbb1872fcde3ebf140",
-    "published_at": "2026-11-19T17:13:11.553000Z",
-    "engagement": 0,
-    "summary": "Binance announcement: Important Notice: Anthropic IPO xStocks Campaign on Binance Wallet - Update and Next Steps",
-    "tags": [
-      "steps",
-      "ipo",
-      "next",
-      "on",
-      "wallet",
+      "tag",
       "binance",
-      "update"
+      "seed",
+      "hype",
+      "to",
+      "morpho"
     ],
-    "fetched_at": "2026-12-17T09:29:47.830919Z"
+    "fetched_at": "2026-12-17T16:22:43.515411Z"
   }
 ]

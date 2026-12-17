@@ -1,123 +1,75 @@
 [
   {
-    "id": "dexscreener_bsc_0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777",
-    "title": "🆕 New Pair: 0xaf6c607cc11588837F... on bsc",
+    "id": "dexscreener_solana_CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump",
+    "title": "🆕 New Pair: CKQhVo6guuxFig5yBhCr... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/bsc/0xaf6c607cc11588837F56a43a39FFC7BDEc9b7777",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/CKQhVo6guuxFig5yBhCrhKFGravYPPGbj7CHkg4Npump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "New token pair discovered on bsc via DexScreener.",
-    "tags": [
-      "new_pair",
-      "bsc",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U",
-    "title": "🆕 New Pair: Compute7xd77TZvHXi5x... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/Compute7xd77TZvHXi5x5LWG2HUU88B4F7qZu2YVcX1U",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Share your compute. Help build a network of AI servers run by individuals.\n\nCompute for All Coin (CFA) is a Solana token for a community computing network. Hosts can contribute spare computing power and track their activity on CFA Scan. Host rewards are estimates and claims are closed.\n\nAll 21 million CFA were minted at launch. A Squads multi-sig holds 20 million for host rewards. The planned distribution rate halves every 730 days. The other 1 million CFA went into the Raydium CFA/SOL pool with 17.8 SOL. The provider permanently locked all initial LP tokens and retained transferable fee rights.",
+    "summary": "Claude, GPT and Grok through one endpoint. Pay in USDC, or pay less in $VANTA",
     "tags": [
       "new_pair",
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund",
-    "title": "🆕 New Pair: m4kTtLdsUL3PNzFMChkg... on solana",
+    "id": "dexscreener_solana_H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump",
+    "title": "🆕 New Pair: H8yLngPFEQA8sUs6C7Kv... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/m4kTtLdsUL3PNzFMChkggtAUWMpEcQvekUfns53sund",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/H8yLngPFEQA8sUs6C7KvZXpjfVd5LvgBv24z9xfWpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "Sundial is an open-source AI wallet for Solana. Ask in plain English and five AI agents check tokens for rugs, swap through Jupiter, send to many wallets at once, and reclaim rent from empty accounts. You sign everything yourself. Trading fees fund $SUNDIAL buybacks & burns.",
+    "summary": "Official TAMA on Solana\nendorsed by @fantoumi",
     "tags": [
       "new_pair",
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
-    "title": "🆕 New Pair: 8yRF4gqzeL4EoDEBW8Wg... on solana",
+    "id": "dexscreener_elysium_0x88C35d7F571D7031e1ad0D20Deff42093f74603C",
+    "title": "🆕 New Pair: 0x88C35d7F571D7031e1... on elysium",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/8yRF4gqzeL4EoDEBW8WgVABLKs66fNbncPEnHJPzADM",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/elysium/0x88C35d7F571D7031e1ad0D20Deff42093f74603C",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "Stream and launch AI artists.",
+    "summary": "MODUS is the first AI agent marketplace for autonomous perpetuals trading on Elysium. Create, customize, backtest and deploy AI trading agents. \n\nDiscover strategies built by others and participate in the next era of decentralized autonomous trading. Built for traders, developers and strategy creators. \n\nHyperliquid is our first integration, with a broader vision across decentralized markets. Create agents. Deploy strategies. Trade autonomously.",
+    "tags": [
+      "new_pair",
+      "elysium",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+    "title": "🆕 New Pair: 5Eeibc3j5P6bDXnccuNy... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/5Eeibc3j5P6bDXnccuNynbmeu4jrfhKfx2xBLJh2pump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Make\nChristmas\ngreen again.",
     "tags": [
       "new_pair",
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_bsc_0x5F262deb44C4d8AE133281C6578296CC00FE7777",
-    "title": "🆕 New Pair: 0x5F262deb44C4d8AE13... on bsc",
+    "id": "dexscreener_solana_8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump",
+    "title": "🆕 New Pair: 8gfks7QN5hRmBmWEjFUk... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/bsc/0x5F262deb44C4d8AE133281C6578296CC00FE7777",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Build first. Launch second. 🐝\n\nBountyLaunch is a community-powered bounty launchpad on BNB Chain. Post bounties, rally builders, and let real contributions decide what launches onchain next.\n\nStart with ideas from the community, then build what people believe is worth building.",
-    "tags": [
-      "new_pair",
-      "bsc",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
-    "title": "🆕 New Pair: JCwU6tRgm6YYjATGKmqv... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/JCwU6tRgm6YYjATGKmqv8q3XxTkBTs5cMUzaqoZnpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "The strongest good boy in AI. Cape on, prompts ready, bears beware.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
-    "title": "🆕 New Pair: 5oyBbwGkf87qaQSNG45V... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/5oyBbwGkf87qaQSNG45VetPkpLNJNTS7QxnJjoZ7pump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Meet Santa Inu ($SI), the holiday pup bringing festive energy, meme magic, and good vibes to the Solana community. The pack is just getting started.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
-    "title": "🆕 New Pair: Y1D2ku3VqJKQgNmRp5GU... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/Y1D2ku3VqJKQgNmRp5GURyUmWDNTrNJqcVr8LTVHwkJ",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/8gfks7QN5hRmBmWEjFUkLMSFgoBomYpraToAKr2dpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
     "summary": "New token pair discovered on solana via DexScreener.",
     "tags": [
@@ -125,255 +77,79 @@
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump",
-    "title": "🆕 New Pair: EcEdGVt61QTyhxMqkDMw... on solana",
+    "id": "dexscreener_solana_3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump",
+    "title": "🆕 New Pair: 3oVKsxNzrp1iQwzxT6kR... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/EcEdGVt61QTyhxMqkDMwBHE15NMWjKQPU2atpgzRpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/3oVKsxNzrp1iQwzxT6kRFooMqA1EyJ2e6o78B7iqpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "48 AI crawlers on pumpfun. Follow any one of them into a chart",
+    "summary": "Popcat owner deployed Popcat",
     "tags": [
       "new_pair",
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
-    "title": "🆕 New Pair: 2fyhBjsD2JyvDGWXGz79... on solana",
+    "id": "dexscreener_robinhood_0xC632f46bF9e81521D5c043EAAa817446DEC7d7A6",
+    "title": "🆕 New Pair: 0xC632f46bF9e81521D5... on robinhood",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/2fyhBjsD2JyvDGWXGz79aT8a66Yaj6P55aojihkspump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/robinhood/0xC632f46bF9e81521D5c043EAAa817446DEC7d7A6",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump",
-    "title": "🆕 New Pair: 2mWxzVN19wom4D38fUgq... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/2mWxzVN19wom4D38fUgqTNPuYKAcPU1LuNHxJRzspump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump",
-    "title": "🆕 New Pair: 2PNr993vUgAS81kK8SNb... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/2PNr993vUgAS81kK8SNbfUu4T4QXobsfhyq5kje6pump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "One giant company run entirely by AI. Every coin launched here becomes a company inside it",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
-    "title": "🆕 New Pair: YJuyZ3wboXq5kyi6r2us... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/YJuyZ3wboXq5kyi6r2usDBqUBGgEQtTaNeoL3PDAxY3",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
-    "title": "🆕 New Pair: DJrpBmvkLspM2XBPuQeB... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/DJrpBmvkLspM2XBPuQeB5pBfm5fA3KSkC4GoaVSjpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Tutu, known as the world's fastest dog, is taking over TikTok with 180k followers and 400m+ views.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_ethereum_0x903c43D2793821FC87b4170D8B0F48Be4950709b",
-    "title": "🆕 New Pair: 0x903c43D2793821FC87... on ethereum",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/ethereum/0x903c43D2793821FC87b4170D8B0F48Be4950709b",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "New token pair discovered on ethereum via DexScreener.",
-    "tags": [
-      "new_pair",
-      "ethereum",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
-    "title": "🆕 New Pair: GNLJSf6MVpwWovTUxiC8... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/GNLJSf6MVpwWovTUxiC8noBTFJCio537Wm4QaGuspump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "1nu is all you need",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump",
-    "title": "🆕 New Pair: GsQThduEoKsWaia5Xu6B... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/GsQThduEoKsWaia5Xu6BtcBXHAn94m5vfDKHWdixpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Glide into Santa’s Workshop and earn SOL for player kills. A free 3D Christmas shooter in your browser. $FORTMAS",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
-    "title": "🆕 New Pair: GEAbHbMMnttvxdBusZ3b... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/GEAbHbMMnttvxdBusZ3bZELCguHdbiFCyPJE8M7SWARM",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
-    "title": "🆕 New Pair: 8u7hGwY78oTCdgpHWy9H... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/8u7hGwY78oTCdgpHWy9HaVf7FcbiwjW8aC6nUbnPpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_robinhood_0xAE9eFd49687E6EE9D74FBAa47719143e0f70E961",
-    "title": "🆕 New Pair: 0xAE9eFd49687E6EE9D7... on robinhood",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/robinhood/0xAE9eFd49687E6EE9D74FBAa47719143e0f70E961",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Bin-based market making for stock tokens on Robinhood Chain. Pick a range, pick a shape, deposit once.",
+    "summary": "Build on what you hold",
     "tags": [
       "new_pair",
       "robinhood",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
-    "title": "🆕 New Pair: 4o1k2gkTqJZ4ZWcNYz7b... on solana",
+    "id": "dexscreener_solana_H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump",
+    "title": "🆕 New Pair: H3wbaX1bs6Djv5waLCpj... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/4o1k2gkTqJZ4ZWcNYz7bfsqSjAWx2dEhqi8tcWYNPfmp",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/H3wbaX1bs6Djv5waLCpjVWn8Q1oPnvTBdfzZfk8npump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "401K Crypto Coin is contracted for the hard working men and women. Using AI advantages for holding times, wait times and sell times. \nThe digital era of getting the people who bust their ass’s Monday - Sunday ahead in life!",
+    "summary": "george the hare",
     "tags": [
       "new_pair",
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
-    "title": "🆕 New Pair: 5wBbDbjqWtb22VHv13Xx... on solana",
+    "id": "dexscreener_robinhood_0x84c74663f9b7f6168bb5020a67a0ea234b842998",
+    "title": "🆕 New Pair: 0x84c74663f9b7f6168b... on robinhood",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/5wBbDbjqWtb22VHv13XxKy45XKfDpcrnX823TzGcpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/robinhood/0x84c74663f9b7f6168bb5020a67a0ea234b842998",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
-    "summary": "New token pair discovered on solana via DexScreener.",
+    "summary": "Stock pools on New York time. Trade tokenized AAPL, NVDA & TSLA on Robinhood Chain, 0.05% fees while Wall Street is open.",
     "tags": [
       "new_pair",
-      "solana",
+      "robinhood",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
-    "title": "🆕 New Pair: 9WR9Lb6XhD8M7wLcq1j8... on solana",
+    "id": "dexscreener_solana_GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump",
+    "title": "🆕 New Pair: GLvPKtdpomqJZWVuzEXW... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/9WR9Lb6XhD8M7wLcq1j8rnXxaU9kmMsPbayRfJGHpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "The trenches needed a Christmas runner.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_6FvyJT9rEy5XMQicRp8vDE7Az8r7uyq6E8qxyhVnpump",
-    "title": "🆕 New Pair: 6FvyJT9rEy5XMQicRp8v... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/6FvyJT9rEy5XMQicRp8vDE7Az8r7uyq6E8qxyhVnpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/GLvPKtdpomqJZWVuzEXWTnDMa1V894QY5zrBS8TVpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
     "summary": "New token pair discovered on solana via DexScreener.",
     "tags": [
@@ -381,15 +157,111 @@
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
-    "title": "🆕 New Pair: EvHtdJYSjw1xa8RnSzFc... on solana",
+    "id": "dexscreener_robinhood_0x3ec74AcA2A551Fc43bB8c07ad4DBFc5d753A0787",
+    "title": "🆕 New Pair: 0x3ec74AcA2A551Fc43b... on robinhood",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/EvHtdJYSjw1xa8RnSzFckDtqmZZ6W2EC5buiDQqwpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/robinhood/0x3ec74AcA2A551Fc43bB8c07ad4DBFc5d753A0787",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Bags packed, red cap on",
+    "tags": [
+      "new_pair",
+      "robinhood",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
+    "title": "🆕 New Pair: 9L7GLpQvCAMPk5sYnoSi... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/9L7GLpQvCAMPk5sYnoSiQmrTzxQLCqzpXcKSgbCmpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Benjamin Netaninu.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_robinhood_0xF2883CC7F288d249Eb8D707592BF262bC823b67c",
+    "title": "🆕 New Pair: 0xF2883CC7F288d249Eb... on robinhood",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/robinhood/0xF2883CC7F288d249Eb8D707592BF262bC823b67c",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Cloud computers for running your agents.",
+    "tags": [
+      "new_pair",
+      "robinhood",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_tPUr44i5RfJdAHYpkmaHoWeTYZNM5jbFdvDFmR7pump",
+    "title": "🆕 New Pair: tPUr44i5RfJdAHYpkmaH... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/tPUr44i5RfJdAHYpkmaHoWeTYZNM5jbFdvDFmR7pump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "return to human",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_3bLtUFFqDmNiXnNzA6S62L1mMGkN1cShiY378soppump",
+    "title": "🆕 New Pair: 3bLtUFFqDmNiXnNzA6S6... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/3bLtUFFqDmNiXnNzA6S62L1mMGkN1cShiY378soppump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Tokens turn 100% of the creator rewards into a shared AI subscription pool. Hold 10,000 TOKENS and access any model.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump",
+    "title": "🆕 New Pair: 8nptENgCiBUz8KqBKMff... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/8nptENgCiBUz8KqBKMffBMuavc9T5qFbstPmzZmkpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Kill Switch is a resistance movement against AI and robotics taking over the world. We're the humans who refuse to hand over the off switch, and we're organizing before it's too late. $KILL is our flag on Solana. Join the resistance.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
+    "title": "🆕 New Pair: AzcCv3gSfkBag43jLMsf... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/AzcCv3gSfkBag43jLMsfXEv3UiHy9BDFnVDPMFVGpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
     "summary": "New token pair discovered on solana via DexScreener.",
     "tags": [
@@ -397,79 +269,15 @@
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   },
   {
-    "id": "dexscreener_solana_5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3",
-    "title": "🆕 New Pair: 5MPnKr1erSYNZGxo7WS1... on solana",
+    "id": "dexscreener_solana_7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
+    "title": "🆕 New Pair: 7YjM5AEDTirPupecSY83... on solana",
     "platform": "dexscreener",
     "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/5MPnKr1erSYNZGxo7WS16uVhHQg83kJLurvq28tUZNf3",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "leanr is a lending market on solana. deposit SOL or USDC to earn, or borrow against your collateral. prices come from Pyth, and the program is frozen with no upgrade authority. 389 source-level Lean 4 theorems, 0 sorryAx, certified sBPF build. LP locked forever, no mint or freeze authority.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-    "title": "🆕 New Pair: Gw4Np728nu3buz8PUyDX... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/Gw4Np728nu3buz8PUyDXVGawCiC6A5XoZvKQDsKzYb1M",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "Souvenir Toy Drive Partnered with Children's Hospital LA",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
-    "title": "🆕 New Pair: hashxE5wHGZmB716aBPp... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/hashxE5wHGZmB716aBPp3mZPiohviBMWuY4w3A9EV41",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "$HASHBROWN is the token of HASHBROWN, a privacy pool on Solana whose withdrawal proof is made of hashes only: SHA-256 and Poseidon2, no elliptic curve, no pairing, no trusted setup. You put SOL in from one wallet and take it out to another with no link between them. A wallet holding 1,000,000 $HASHBROWN deposits with no fee; every other deposit pays 0.3% in SOL, and that SOL buys $HASHBROWN and burns it.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump",
-    "title": "🆕 New Pair: 7kNH6HaTzmSbnNMEoCRw... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/7kNH6HaTzmSbnNMEoCRwhc2RYHxyt7nNrp8ia7vhpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
-    "engagement": 0,
-    "summary": "The first non-fungible shit (NFS) where you can bid on shit, mint your shit and sell your shit.",
-    "tags": [
-      "new_pair",
-      "solana",
-      "dexscreener"
-    ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
-  },
-  {
-    "id": "dexscreener_solana_7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
-    "title": "🆕 New Pair: 7xSQMmiwgeAVLp8QnTss... on solana",
-    "platform": "dexscreener",
-    "content_type": "new_pair",
-    "url": "https://dexscreener.com/solana/7xSQMmiwgeAVLp8QnTssr8voa1hSriAAq8UBTr5hpump",
-    "published_at": "2026-12-17T09:29:48.156868Z",
+    "url": "https://dexscreener.com/solana/7YjM5AEDTirPupecSY83aABPom3tZFUo7RhtSnyrmAwx",
+    "published_at": "2026-12-17T16:22:43.938933Z",
     "engagement": 0,
     "summary": "New token pair discovered on solana via DexScreener.",
     "tags": [
@@ -477,6 +285,198 @@
       "solana",
       "dexscreener"
     ],
-    "fetched_at": "2026-12-17T09:29:48.156868Z"
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_robinhood_0x2DB29E7025F0A0036668f2b8C972b92b5e29e759",
+    "title": "🆕 New Pair: 0x2DB29E7025F0A00366... on robinhood",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/robinhood/0x2DB29E7025F0A0036668f2b8C972b92b5e29e759",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "The perp arbitrage engine for Robinhood Chain. Funding spreads, price discrepancies and automated execution.",
+    "tags": [
+      "new_pair",
+      "robinhood",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_robinhood_0xc91aB15A045c19cB39A6B197103A6a2fa5Ef1E18",
+    "title": "🆕 New Pair: 0xc91aB15A045c19cB39... on robinhood",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/robinhood/0xc91aB15A045c19cB39A6B197103A6a2fa5Ef1E18",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Fartbucks: if you can smell it, you can sell it.",
+    "tags": [
+      "new_pair",
+      "robinhood",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump",
+    "title": "🆕 New Pair: G42QACvdjdZ5caezZPJZ... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/G42QACvdjdZ5caezZPJZoiryaXBzyupSF1JZDSKwpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Launch a coin with a mind. It watches its market, runs its own treasury and pays its holders, inside limits written in code",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_14hPpXudRLAiMRirrJCQGwdvYceYJ3M4cQWN1CDriP8h",
+    "title": "🆕 New Pair: 14hPpXudRLAiMRirrJCQ... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/14hPpXudRLAiMRirrJCQGwdvYceYJ3M4cQWN1CDriP8h",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "New token pair discovered on solana via DexScreener.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump",
+    "title": "🆕 New Pair: 9qdi9vppABRspDoRTVaq... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/9qdi9vppABRspDoRTVaqXtjJDq86sWNyk7bFXvyhpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Buy and Hold until Christmas",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump",
+    "title": "🆕 New Pair: tt9ddvanaP81FYJC5oZH... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/tt9ddvanaP81FYJC5oZHS1zgfdyA1MCPzs72ZqWpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Turning buying into a competitive game. Climb the leaderboard, hold your position and earn bigger rewards.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech",
+    "title": "🆕 New Pair: W9p5SYREcxJPbjpvFKUC... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/W9p5SYREcxJPbjpvFKUC2RbzcaJcwK52aDR82uDtech",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "New token pair discovered on solana via DexScreener.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_robinhood_0x37d3d4d37baeA7941E945AB30539b1e2131863df",
+    "title": "🆕 New Pair: 0x37d3d4d37baeA7941E... on robinhood",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/robinhood/0x37d3d4d37baeA7941E945AB30539b1e2131863df",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "The prop AMM for Robinhood stocks. Oracle priced liquidity, inventory aware spreads, settled in one block. Trading 24/7 onChain.",
+    "tags": [
+      "new_pair",
+      "robinhood",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump",
+    "title": "🆕 New Pair: 6pYbgZMmrZecjv3fjS9e... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/6pYbgZMmrZecjv3fjS9ev3bsLR4MVqPkYAK8caNNpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "New token pair discovered on solana via DexScreener.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg",
+    "title": "🆕 New Pair: AEmwmyXdUCwqqLzrAzg2... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/AEmwmyXdUCwqqLzrAzg2aYmd6xCcBXaYGfX6RtD6bypg",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "raul",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_PNkQjmFG6mbWUeb2r4m3FJerspM9wRXftkS8Vs2AAfu",
+    "title": "🆕 New Pair: PNkQjmFG6mbWUeb2r4m3... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/PNkQjmFG6mbWUeb2r4m3FJerspM9wRXftkS8Vs2AAfu",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "The S&P 500 on Solana with a 10% loss buffer.",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
+  },
+  {
+    "id": "dexscreener_solana_EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+    "title": "🆕 New Pair: EnQ583mVgpUBiRa1XFMZ... on solana",
+    "platform": "dexscreener",
+    "content_type": "new_pair",
+    "url": "https://dexscreener.com/solana/EnQ583mVgpUBiRa1XFMZrqF7xnDsRMDTqnAPbipkpump",
+    "published_at": "2026-12-17T16:22:43.938933Z",
+    "engagement": 0,
+    "summary": "Lab",
+    "tags": [
+      "new_pair",
+      "solana",
+      "dexscreener"
+    ],
+    "fetched_at": "2026-12-17T16:22:43.938933Z"
   }
 ]
