@@ -1,5 +1,39 @@
 [
   {
+    "id": "snapshot_0x27279a388042af7643402e24138c4770eabc37bea0b30153453a8650ad796ce3",
+    "title": "🏛️ [sdFXN] Gauge vote FXN - 24/12/2026 - 6/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdfxn.eth/proposal/0x27279a388042af7643402e24138c4770eabc37bea0b30153453a8650ad796ce3",
+    "published_at": "2026-12-17T02:14:57Z",
+    "engagement": 37,
+    "summary": "Gauge vote for FXN inflation allocation.",
+    "tags": [
+      "governance",
+      "sdfxn.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
+  },
+  {
+    "id": "snapshot_0x3bdd1eaf3f8ac240abb4f5b74518a518708a724d76f76d63856d891ac27668aa",
+    "title": "🏛️ [sdYB] Gauge vote YB - 24/12/2026 - 6/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sd-yieldbasis.eth/proposal/0x3bdd1eaf3f8ac240abb4f5b74518a518708a724d76f76d63856d891ac27668aa",
+    "published_at": "2026-12-17T02:12:15Z",
+    "engagement": 4,
+    "summary": "Gauge vote for YB inflation allocation.",
+    "tags": [
+      "governance",
+      "sd-yieldbasis.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
+  },
+  {
     "id": "snapshot_0xafb1d39a52449812562625565705560a69948403c7e3277d97a5aa487fe72d14",
     "title": "🏛️ [Stake DAO FXS] Gauge vote FXS - 24/12/2026 - 6/1/2027",
     "platform": "snapshot",
@@ -14,7 +48,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x1493d7c7b7b5c2343aa31880beb7e170327adf16dddc8ff99a2c1181c7f7be47",
@@ -31,7 +65,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x72e4e7548a3d52465a366493835a8de9fd45bd6637a67cb076d4a56d4c2e1522",
@@ -48,7 +82,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x6a57e01314d5e5fbc9e48b9dd7c16c97ac4102845c62d49533ee8535cbf19721",
@@ -65,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0xc924280205fad1ac910887ef1dc086ed8675c59e3370d886d72d49a035352dbd",
@@ -82,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x5215356679c0bd5ee2dfd0722b5887ad2b02bf9cc6275c493fae6c3fbda356db",
@@ -99,7 +133,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
+  },
+  {
+    "id": "snapshot_0xa30b4fe347288136ce15847119015ec842a0d8f1b4fcd20288bc54775b5d8895",
+    "title": "🏛️ [Beets Gauge Votes] Beets Sonic gauge vote (Round 51)",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/beets-gauges.eth/proposal/0xa30b4fe347288136ce15847119015ec842a0d8f1b4fcd20288bc54775b5d8895",
+    "published_at": "2026-12-17T08:00:00Z",
+    "engagement": 5,
+    "summary": "This vote decides the distribution of 300000 BEETS to gauge emissions for the period of December 23rd 2026 to January 5th 2027.\n\nTo vote, distribute y...",
+    "tags": [
+      "governance",
+      "beets-gauges.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x3b5020daac391bb980f16ed82ad05b8eeda8deb2605c38c667cd9de7eef3fa8a",
@@ -116,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0xe8498eecae7f97b66e98fd76901dadbdc5a238e6e271e2f5f68efd2a9977969e",
@@ -133,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448d7b31b459ae5e234c",
@@ -150,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
@@ -167,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
@@ -184,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0xa54c4b0c0e915083002d949a9b1084f69674ccde67879f3d8069b514447516f5",
@@ -201,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x19a12ee0563fb4e38635b472170d183c1ddcef0224fa273d4f2cc7d0015da6e8",
@@ -218,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x2eb6df3a76a86d06fb6f9fa1aa06455aa48ddc469579ccbf19865187b89ca2a5",
@@ -235,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0xf136f86b02e0e92a61718035b51a8c7f5f1f0f9a95f239a5d215f50dbcbd63a1",
@@ -252,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x05248efcfc107aba0d21e072e7edb9e516d1ac36b23839dc8342a5292269131c",
@@ -269,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   },
   {
     "id": "snapshot_0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
@@ -286,57 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
-  },
-  {
-    "id": "snapshot_0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
-    "title": "🏛️ [Lido] 2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
-    "published_at": "2026-12-14T16:07:00Z",
-    "engagement": 2,
-    "summary": "### TL;DR\n\nThis [2027 Ecosystem Grant Request (“EGG”)](https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/1...",
-    "tags": [
-      "governance",
-      "lido-snapshot.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
-  },
-  {
-    "id": "snapshot_0x9fbab1aa2746e4df48678cfb22d51715fb1fa287d1dfe5658e6a57a4e707947e",
-    "title": "🏛️ [1inch Network] [1IP-108] Aqua Incubator: Reallocate Uncommitted Grant Funds to a Security Audit Pool",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/1inch.eth/proposal/0x9fbab1aa2746e4df48678cfb22d51715fb1fa287d1dfe5658e6a57a4e707947e",
-    "published_at": "2026-12-14T15:07:52Z",
-    "engagement": 3,
-    "summary": "# [1IP-XX] Aqua Incubator: Reallocate Uncommitted Grant Funds to a Security Audit Pool\n\n*Amendment to 1IP-93. Draft for forum discussion, prepared by ...",
-    "tags": [
-      "governance",
-      "1inch.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
-  },
-  {
-    "id": "snapshot_0x0e9aeb84487520eec76cb176b9b2b1fade3951a8940e790ba7b8ca3c2338e1e5",
-    "title": "🏛️ [Decentraland] Add the location -30,-24 to the Points of Interest",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/snapshot.dcl.eth/proposal/0x0e9aeb84487520eec76cb176b9b2b1fade3951a8940e790ba7b8ca3c2338e1e5",
-    "published_at": "2026-12-14T13:54:12Z",
-    "engagement": 3,
-    "summary": "> by 0x7d3009c10c1da229e0c63359d09b6a7cb245eb8f\n\n## Parcel -30,-24\n\n![Parcel -30,-24](https://api.decentraland.org/v1/parcels/-30/-24/map.png)\n\nShould...",
-    "tags": [
-      "governance",
-      "snapshot.dcl.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T02:07:52.304026Z"
+    "fetched_at": "2026-12-17T09:29:50.673890Z"
   }
 ]
