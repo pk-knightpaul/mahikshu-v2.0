@@ -1,5 +1,90 @@
 [
   {
+    "id": "snapshot_0xf748f68dd6718765a3a101e065cddefbd60ea2575260fd91f447ce5bd4b9bb9d",
+    "title": "🏛️ [AladdinDAO] [Curve] Ownership DAO Vote ID: 1547",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0xf748f68dd6718765a3a101e065cddefbd60ea2575260fd91f447ce5bd4b9bb9d",
+    "published_at": "2026-12-18T00:22:32Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve ownership DAO vote 1547.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1547-ownership\nConvex vote: https://www.convexfi...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
+  },
+  {
+    "id": "snapshot_0x70f59f5e7b3b55354b811a50fb172b411c68f9f0b55ab59f4a2c5ecf4c858c5d",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1547",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x70f59f5e7b3b55354b811a50fb172b411c68f9f0b55ab59f4a2c5ecf4c858c5d",
+    "published_at": "2026-12-18T00:17:18Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1547.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1547-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
+  },
+  {
+    "id": "snapshot_0x375863978f33b30950792481da0d64c194bbb0183f1291ca2e18fff20d8a3766",
+    "title": "🏛️ [Concentrator] [sdCRV] Set Twocrypto v3.1.0 as pool implementation 0 and TwocryptoMath v3.1.0 as the math implementation of the Ethereum TwoCrypto-NG factory. New pools only; existing pools and the factory's views implementation are unchanged.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x375863978f33b30950792481da0d64c194bbb0183f1291ca2e18fff20d8a3766",
+    "published_at": "2026-12-17T23:47:13Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x0adbcb287502f0c8b86bd5e689a258c52490dd5cf570a87...",
+    "tags": [
+      "governance",
+      "concentratordao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
+  },
+  {
+    "id": "snapshot_0x0adbcb287502f0c8b86bd5e689a258c52490dd5cf570a87ac0a353436fc9bf23",
+    "title": "🏛️ [sdCRV-Governance] Set Twocrypto v3.1.0 as pool implementation 0 and TwocryptoMath v3.1.0 as the math implementation of the Ethereum TwoCrypto-NG factory. New pools only; existing pools and the factory's views implementation are unchanged.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x0adbcb287502f0c8b86bd5e689a258c52490dd5cf570a87ac0a353436fc9bf23",
+    "published_at": "2026-12-17T23:23:17Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1547-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
+  },
+  {
+    "id": "snapshot_0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
+    "title": "🏛️ [Aavegotchi] **[POLL] Aavegotchi Stewardship Team Election - December 2026 - [RESUBMISSION]**",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aavegotchi-dao.eth/proposal/0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
+    "published_at": "2026-12-17T22:35:00Z",
+    "engagement": 3,
+    "summary": "*Resubmission after Voiding \nSetting aside  of Governance Item \"Poll - Aavegotchi Stewardship Team Election\" - according §1/BL.2 due to hyperlink malf...",
+    "tags": [
+      "governance",
+      "aavegotchi-dao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
+  },
+  {
     "id": "snapshot_0xbb69e646ab547f785b4c0f339750881f355dcdfb993aed18bb5c53e012702f56",
     "title": "🏛️ [Compound] Compound V3 Upgrades: Service Patch 2 and Partial Liquidations",
     "platform": "snapshot",
@@ -14,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x8c9e02a0378506b8c27c521b790a4c2135a3116364ad2a2aa13bff95b8096685",
@@ -31,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x27279a388042af7643402e24138c4770eabc37bea0b30153453a8650ad796ce3",
@@ -48,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x3bdd1eaf3f8ac240abb4f5b74518a518708a724d76f76d63856d891ac27668aa",
@@ -65,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0xafb1d39a52449812562625565705560a69948403c7e3277d97a5aa487fe72d14",
@@ -82,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x1493d7c7b7b5c2343aa31880beb7e170327adf16dddc8ff99a2c1181c7f7be47",
@@ -99,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x6a57e01314d5e5fbc9e48b9dd7c16c97ac4102845c62d49533ee8535cbf19721",
@@ -116,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0xc924280205fad1ac910887ef1dc086ed8675c59e3370d886d72d49a035352dbd",
@@ -133,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x5215356679c0bd5ee2dfd0722b5887ad2b02bf9cc6275c493fae6c3fbda356db",
@@ -150,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0xa30b4fe347288136ce15847119015ec842a0d8f1b4fcd20288bc54775b5d8895",
@@ -167,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x3b5020daac391bb980f16ed82ad05b8eeda8deb2605c38c667cd9de7eef3fa8a",
@@ -184,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0xe8498eecae7f97b66e98fd76901dadbdc5a238e6e271e2f5f68efd2a9977969e",
@@ -201,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x0ef299fcd920a1e2199c7479414361ccfd0f94582ba6448d7b31b459ae5e234c",
@@ -218,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
@@ -235,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   },
   {
     "id": "snapshot_0xe928120e03d540efa13cad5a04a0c0f70bc7b89f35238d3af3260c382ff7235e",
@@ -252,91 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
-  },
-  {
-    "id": "snapshot_0xa54c4b0c0e915083002d949a9b1084f69674ccde67879f3d8069b514447516f5",
-    "title": "🏛️ [Tracer] Appoint Puro.earth as an Authenticator for the CART Protocol",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/jointracer.eth/proposal/0xa54c4b0c0e915083002d949a9b1084f69674ccde67879f3d8069b514447516f5",
-    "published_at": "2026-12-15T18:47:22Z",
-    "engagement": 3,
-    "summary": "## Proposal\n\n**Should the Tracer DAO grant Puro.earth a non-transferable Authenticator license for the CART Protocol?**\n\nThe appointment would give pr...",
-    "tags": [
-      "governance",
-      "jointracer.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
-  },
-  {
-    "id": "snapshot_0x19a12ee0563fb4e38635b472170d183c1ddcef0224fa273d4f2cc7d0015da6e8",
-    "title": "🏛️ [1inch Network] [1IP-109] 1inch Public Policy & Regulatory Engagement Grant Proposal 2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/1inch.eth/proposal/0x19a12ee0563fb4e38635b472170d183c1ddcef0224fa273d4f2cc7d0015da6e8",
-    "published_at": "2026-12-15T12:05:32Z",
-    "engagement": 3,
-    "summary": "## Simple Summary\n\nLets Degensoft Ltd use the unspent balances of two earlier public policy grants, [1IP-85] and [1IP-97], capped at approx US$148,500...",
-    "tags": [
-      "governance",
-      "1inch.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
-  },
-  {
-    "id": "snapshot_0x2eb6df3a76a86d06fb6f9fa1aa06455aa48ddc469579ccbf19865187b89ca2a5",
-    "title": "🏛️ [Tokenlon] TIP 44: Tokenlon Core Contributors Grant（Tokenlon 核心贡献者资助计划）",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/tokenlon.eth/proposal/0x2eb6df3a76a86d06fb6f9fa1aa06455aa48ddc469579ccbf19865187b89ca2a5",
-    "published_at": "2026-12-15T07:05:10Z",
-    "engagement": 3,
-    "summary": "## Proposal Summary\n\nSince the incentive mechanisms under LON Tokenomics 1.0 ended on January 19, 2026, the Tokenlon core team has continued to keep t...",
-    "tags": [
-      "governance",
-      "tokenlon.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
-  },
-  {
-    "id": "snapshot_0xf136f86b02e0e92a61718035b51a8c7f5f1f0f9a95f239a5d215f50dbcbd63a1",
-    "title": "🏛️ [Symbiosis DAO] [SIP-61] Solana through Symbiosis",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/symbiosisdao.eth/proposal/0xf136f86b02e0e92a61718035b51a8c7f5f1f0f9a95f239a5d215f50dbcbd63a1",
-    "published_at": "2026-12-15T07:00:00Z",
-    "engagement": 2,
-    "summary": "# Context\nSolana is a high-performance Layer 1 blockchain designed for scalable decentralized applications. The network has developed into one of the ...",
-    "tags": [
-      "governance",
-      "symbiosisdao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
-  },
-  {
-    "id": "snapshot_0x05248efcfc107aba0d21e072e7edb9e516d1ac36b23839dc8342a5292269131c",
-    "title": "🏛️ [Plantswap] Proposal to move most PLANT rewards from the CAKE Vertical Garden to the PLANT Garden",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/plantswap.eth/proposal/0x05248efcfc107aba0d21e072e7edb9e516d1ac36b23839dc8342a5292269131c",
-    "published_at": "2026-12-15T01:08:26Z",
-    "engagement": 3,
-    "summary": "We propose moving the majority of the CAKE Vertical Garden’s PLANT reward allocation to the PLANT Garden. The CAKE Vertical Garden would keep a smalle...",
-    "tags": [
-      "governance",
-      "plantswap.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-17T21:01:25.122033Z"
+    "fetched_at": "2026-12-18T01:18:29.502301Z"
   }
 ]
