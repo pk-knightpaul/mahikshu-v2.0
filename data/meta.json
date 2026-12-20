@@ -1,14 +1,14 @@
 {
-  "last_updated": "2026-12-20T14:13:39.364551Z",
+  "last_updated": "2026-12-20T19:10:14.614698Z",
   "version": "2.0.0",
   "platforms_status": {
     "binance": "ok",
     "coingecko": "ok",
     "dexscreener": "ok",
     "news": "ok",
-    "defillama": "empty",
+    "defillama": "ok",
     "fear_greed": "ok",
     "snapshot": "ok"
   },
-  "total_opportunities": 6
+  "total_opportunities": 7
 }
