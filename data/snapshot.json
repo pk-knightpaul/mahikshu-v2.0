@@ -1,5 +1,226 @@
 [
   {
+    "id": "snapshot_0x18c243ec012652aef81fc9318d166576fe746e3697c4345534d5bea1a0e6478f",
+    "title": "🏛️ [HEGIC Holders] Wind down Hegic and distribute the treasury",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/hegicholders.eth/proposal/0x18c243ec012652aef81fc9318d166576fe746e3697c4345534d5bea1a0e6478f",
+    "published_at": "2026-12-21T21:01:24Z",
+    "engagement": 2,
+    "summary": "# Wind down Hegic and distribute the treasury\n\nTime to close Hegic and hand holders the treasury.\n\nThe treasury is estimated at **30,898 ETH**. That i...",
+    "tags": [
+      "governance",
+      "hegicholders.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0xfa8bebe092eec66a572e400df4c65740bfeec99ca8a99e89fdaabbee405747e1",
+    "title": "🏛️ [1inch Network] [1IP-110] Fund OpenZeppelin Security Audits for 2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/1inch.eth/proposal/0xfa8bebe092eec66a572e400df4c65740bfeec99ca8a99e89fdaabbee405747e1",
+    "published_at": "2026-12-21T21:33:19Z",
+    "engagement": 3,
+    "summary": "## **Simple Summary**\n\nApprove a budget of 350,000 aETHUSDC from the DAO Treasury for a new audit retainer with OpenZeppelin, which reserves audit cap...",
+    "tags": [
+      "governance",
+      "1inch.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x238cbff4a0294149d23bb63711c23fe36adfcb3274c8f0ca06176771faa850fc",
+    "title": "🏛️ [Concentrator] [sdCRV] As a precaution given tighter USD3 liquidity, raise the loan discount from 3.5% to 8%, raise the liquidation discount from 0.6% to 3% and lower the borrow cap from 2,500,000 to 1,000,000 frxUSD on Ethereum’s USD3/frxUSD LlamaLend V2 market.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x238cbff4a0294149d23bb63711c23fe36adfcb3274c8f0ca06176771faa850fc",
+    "published_at": "2026-12-21T19:47:28Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0xa24901b55dd19eaee636c5d74c67c8b6c2bd8e06b64c880...",
+    "tags": [
+      "governance",
+      "concentratordao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x4d241568c0a715b9070abc9bc8306583d3263d1551bada0f4563f32d6020f01f",
+    "title": "🏛️ [AladdinDAO] [Curve] Ownership DAO Vote ID: 1549",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x4d241568c0a715b9070abc9bc8306583d3263d1551bada0f4563f32d6020f01f",
+    "published_at": "2026-12-21T19:22:29Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve ownership DAO vote 1549.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1549-ownership\nConvex vote: https://www.convexfi...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x8004c0edd4b9a393a521c844bc2bfa6064220a182c3193383db3191e04abfdb4",
+    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1549",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x8004c0edd4b9a393a521c844bc2bfa6064220a182c3193383db3191e04abfdb4",
+    "published_at": "2026-12-21T19:17:17Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1549.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1549-ownership\nConvex vote: ...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0xa24901b55dd19eaee636c5d74c67c8b6c2bd8e06b64c88004bebc94ad6eb93a8",
+    "title": "🏛️ [sdCRV-Governance] As a precaution given tighter USD3 liquidity, raise the loan discount from 3.5% to 8%, raise the liquidation discount from 0.6% to 3% and lower the borrow cap from 2,500,000 to 1,000,000 frxUSD on Ethereum’s USD3/frxUSD LlamaLend V2 market.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xa24901b55dd19eaee636c5d74c67c8b6c2bd8e06b64c88004bebc94ad6eb93a8",
+    "published_at": "2026-12-21T18:48:58Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1549-OWNERSHIP",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x4e83d2a10c7c8935ab54a012e5bb32e0c325f9b21f8d64fde74527c359932f35",
+    "title": "🏛️ [Stake DAO] LMAP-7: Add stakedao-PYcrvUSD / USDC (91.5% LLTV) to the Stake DAO USDC High Yield vault",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/stakedao.eth/proposal/0x4e83d2a10c7c8935ab54a012e5bb32e0c325f9b21f8d64fde74527c359932f35",
+    "published_at": "2026-12-21T16:38:59Z",
+    "engagement": 3,
+    "summary": "*21 December 2026. Onchain figures read on 18 December 2026 unless stated; cap sizing quotes and pool balances read on 21 December 2026.*\n \n| | |\n| :-...",
+    "tags": [
+      "governance",
+      "stakedao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x46d72317de861a608309c7b69926396a984c02e26cd2ee269798b8c5d6d5b079",
+    "title": "🏛️ [Spark] [Ethereum] SparkLend - Remove LBTC/BTC and rETH/ETH from the Kill Switch Oracle",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0x46d72317de861a608309c7b69926396a984c02e26cd2ee269798b8c5d6d5b079",
+    "published_at": "2026-12-21T16:07:06Z",
+    "engagement": 3,
+    "summary": "# [Ethereum] SparkLend - Remove LBTC/BTC and rETH/ETH from the Kill Switch Oracle - December 21, 2026\n\nSpark's Operational Facilitator has placed a pr...",
+    "tags": [
+      "governance",
+      "sparkfi.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x097399fee1f06c4a08068afd4da3c83437a59660d6127e65866234ed527e1701",
+    "title": "🏛️ [Spark] [Ethereum] Spark Treasury - Spark Savings Treasury Adjustment",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sparkfi.eth/proposal/0x097399fee1f06c4a08068afd4da3c83437a59660d6127e65866234ed527e1701",
+    "published_at": "2026-12-21T16:05:19Z",
+    "engagement": 3,
+    "summary": "# [Ethereum] Spark Treasury - Spark Savings Treasury Adjustment - December 21, 2026\n\nSpark's Operational Facilitator has placed a proposal into the vo...",
+    "tags": [
+      "governance",
+      "sparkfi.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x23bfe498c069568eb05bf62a5a478826f9b9bfbe12b659afef3ab4f32c8cdd02",
+    "title": "🏛️ [sdFXN] [FIP-31] Changing the veFXN profit share from 75% to 50%",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdfxn.eth/proposal/0x23bfe498c069568eb05bf62a5a478826f9b9bfbe12b659afef3ab4f32c8cdd02",
+    "published_at": "2026-12-21T16:02:24Z",
+    "engagement": 2,
+    "summary": "### Summary\n\n  \n\nThis proposal asks veFXN holders to choose how protocol revenue is shared: 50% or 75%.\n\n  \n\nThe multisig lowered the share from 75% t...",
+    "tags": [
+      "governance",
+      "sdfxn.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111",
+    "title": "🏛️ [f(x) Protocol] [FIP-31] Changing the veFXN profit share from 75% to 50%",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/fxn.eth/proposal/0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111",
+    "published_at": "2026-12-21T15:56:33Z",
+    "engagement": 2,
+    "summary": "### Summary\n\n  \n\nThis proposal asks veFXN holders to choose how protocol revenue is shared: 50% or 75%.\n\n  \n\nThe multisig lowered the share from 75% t...",
+    "tags": [
+      "governance",
+      "fxn.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0xc929b719cbde755173615d2e6df484658b649936dd193a1bad364fa06a3f6f03",
+    "title": "🏛️ [Tracer] Burn 1% of the total TRCR supply",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/jointracer.eth/proposal/0xc929b719cbde755173615d2e6df484658b649936dd193a1bad364fa06a3f6f03",
+    "published_at": "2026-12-21T15:26:43Z",
+    "engagement": 3,
+    "summary": "# Proposal\n\nShould the Tracer DAO approve a one-time burn of **125,000,000 TRCR** on **1 January 2027**?\n\n# Why burn these tokens?\n\nThe Tracer Treasur...",
+    "tags": [
+      "governance",
+      "jointracer.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
+    "id": "snapshot_0x13658031eb689283f425244a1a444db809c822f90083950a3ac08171bcc4ae8b",
+    "title": "🏛️ [Symbiosis DAO] [SIP-62] Symbiosis: Discontinuing Support for Scroll",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/symbiosisdao.eth/proposal/0x13658031eb689283f425244a1a444db809c822f90083950a3ac08171bcc4ae8b",
+    "published_at": "2026-12-21T13:10:00Z",
+    "engagement": 2,
+    "summary": "# Context\nScroll is an Ethereum Layer 2 network originally designed to support EVM-compatible smart contracts and decentralized applications.\n\nIn Dece...",
+    "tags": [
+      "governance",
+      "symbiosisdao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
+  },
+  {
     "id": "snapshot_0xe785280e0bdda970a241dd4d35f28dd60ebeeb084d60899aba5c9cbbe79dcb47",
     "title": "🏛️ [PikuDAO] Proposal 54 -  Reallocate Treasury Liquidity from Curve frxUSD/USP Pool to Morini CarryTradeUSDTRYLeverage Vault",
     "platform": "snapshot",
@@ -14,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0x5362466a0a13b51db94a81e422702541707bb6908c0ca6012ab1301de1c8b29b",
@@ -31,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0x374c459042212fb31a6b3d581f6db0e4c223221da195d28b56ff8499acc5459e",
@@ -48,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0xe768c7734a723fe694f5e3a7499e934848f758ae2233787f2c180b2e8e3dcacf",
@@ -65,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0x5ce915da115fc5b3e78a2e98a322e6e618524ef18d3e0d76b5ec5b18102d360a",
@@ -82,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0x90c8afb8faf3415448f48355d6b4926adc23528d9507f40bba8e82e65fee238f",
@@ -99,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   },
   {
     "id": "snapshot_0x58ff927a2a71e8577dfe28f1979ed76939cac775fc74de2624ea550bca0f8ca0",
@@ -116,227 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x34a86a07d07a705f9dd93bd96e39bff36221b05bd16126ea27605d59eda690c2",
-    "title": "🏛️ [stake.link Governing Council] SLURP 67 | FY2027 stake.link DAO Budget Proposal",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/council.stakedotlink.eth/proposal/0x34a86a07d07a705f9dd93bd96e39bff36221b05bd16126ea27605d59eda690c2",
-    "published_at": "2026-12-19T07:41:26Z",
-    "engagement": 2,
-    "summary": "Abstract\nThis proposal renews the structured annual discretionary budget for the stake.link DAO, first introduced in 2025 and continued through FY2026...",
-    "tags": [
-      "governance",
-      "council.stakedotlink.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x6be602eaf72a85a9dbf5440a4236156f424b7267314b7fc7a4f11738568e2a15",
-    "title": "🏛️ [stake.link Governing Council] SLURP-66-A | Community Representative Compensation & Budget",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/council.stakedotlink.eth/proposal/0x6be602eaf72a85a9dbf5440a4236156f424b7267314b7fc7a4f11738568e2a15",
-    "published_at": "2026-12-19T07:34:16Z",
-    "engagement": 2,
-    "summary": "Summary/Objective\nThis proposal revises SLURP-66 based on the community discussion it generated. Starting with Epoch 7 (January 2027), it proposes to:...",
-    "tags": [
-      "governance",
-      "council.stakedotlink.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x31a671300bea9fbed34b7689e577b70de8b6130d6f7f8a96822d4461b1aa952a",
-    "title": "🏛️ [Telcoin Platform Council] TELIP: Capitalizing the Telcoin Association",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/telcoinplatformcouncil.eth/proposal/0x31a671300bea9fbed34b7689e577b70de8b6130d6f7f8a96822d4461b1aa952a",
-    "published_at": "2026-12-19T00:51:26Z",
-    "engagement": 3,
-    "summary": "Authors: The Telcoin Association\n\n**Attention: This is a 5 day vote as permitted in our constitution.**\n\n# **1. Summary**\nTelcoin Network is live. It ...",
-    "tags": [
-      "governance",
-      "telcoinplatformcouncil.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x97fbbf6a43492e890cdd1ae0d40c9397bb46c5bf00a2a7f12613681410e7cd04",
-    "title": "🏛️ [Aave DAO] [ARFC] Deploy remoteGSM for GHO on X Layer",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aavedao.eth/proposal/0x97fbbf6a43492e890cdd1ae0d40c9397bb46c5bf00a2a7f12613681410e7cd04",
-    "published_at": "2026-12-19T18:36:08Z",
-    "engagement": 3,
-    "summary": "title: [ARFC] Deploy remoteGSM for GHO on X Layer\nauthor: @TokenLogic\ncreated: 2025-09-26\n\n---\n\n## Summary  \n\nThis ARFC proposes deploying an instance...",
-    "tags": [
-      "governance",
-      "aavedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
-    "title": "🏛️ [Aavegotchi] **[POLL] Aavegotchi Stewardship Team Election - December 2026 - [RESUBMISSION]**",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aavegotchi-dao.eth/proposal/0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
-    "published_at": "2026-12-17T22:35:00Z",
-    "engagement": 3,
-    "summary": "*Resubmission after Voiding \nSetting aside  of Governance Item \"Poll - Aavegotchi Stewardship Team Election\" - according §1/BL.2 due to hyperlink malf...",
-    "tags": [
-      "governance",
-      "aavegotchi-dao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x27279a388042af7643402e24138c4770eabc37bea0b30153453a8650ad796ce3",
-    "title": "🏛️ [sdFXN] Gauge vote FXN - 24/12/2026 - 6/1/2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdfxn.eth/proposal/0x27279a388042af7643402e24138c4770eabc37bea0b30153453a8650ad796ce3",
-    "published_at": "2026-12-17T02:14:57Z",
-    "engagement": 37,
-    "summary": "Gauge vote for FXN inflation allocation.",
-    "tags": [
-      "governance",
-      "sdfxn.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x3bdd1eaf3f8ac240abb4f5b74518a518708a724d76f76d63856d891ac27668aa",
-    "title": "🏛️ [sdYB] Gauge vote YB - 24/12/2026 - 6/1/2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sd-yieldbasis.eth/proposal/0x3bdd1eaf3f8ac240abb4f5b74518a518708a724d76f76d63856d891ac27668aa",
-    "published_at": "2026-12-17T02:12:15Z",
-    "engagement": 4,
-    "summary": "Gauge vote for YB inflation allocation.",
-    "tags": [
-      "governance",
-      "sd-yieldbasis.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0xafb1d39a52449812562625565705560a69948403c7e3277d97a5aa487fe72d14",
-    "title": "🏛️ [Stake DAO FXS] Gauge vote FXS - 24/12/2026 - 6/1/2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdfxs.eth/proposal/0xafb1d39a52449812562625565705560a69948403c7e3277d97a5aa487fe72d14",
-    "published_at": "2026-12-17T02:02:34Z",
-    "engagement": 121,
-    "summary": "Gauge vote for FXS inflation allocation.",
-    "tags": [
-      "governance",
-      "sdfxs.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x1493d7c7b7b5c2343aa31880beb7e170327adf16dddc8ff99a2c1181c7f7be47",
-    "title": "🏛️ [Stake DAO CRV] Gauge vote CRV - 24/12/2026 - 6/1/2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdcrv.eth/proposal/0x1493d7c7b7b5c2343aa31880beb7e170327adf16dddc8ff99a2c1181c7f7be47",
-    "published_at": "2026-12-17T02:00:46Z",
-    "engagement": 711,
-    "summary": "Gauge vote for CRV inflation allocation.",
-    "tags": [
-      "governance",
-      "sdcrv.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0xa30b4fe347288136ce15847119015ec842a0d8f1b4fcd20288bc54775b5d8895",
-    "title": "🏛️ [Beets Gauge Votes] Beets Sonic gauge vote (Round 51)",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/beets-gauges.eth/proposal/0xa30b4fe347288136ce15847119015ec842a0d8f1b4fcd20288bc54775b5d8895",
-    "published_at": "2026-12-17T08:00:00Z",
-    "engagement": 5,
-    "summary": "This vote decides the distribution of 300000 BEETS to gauge emissions for the period of December 23rd 2026 to January 5th 2027.\n\nTo vote, distribute y...",
-    "tags": [
-      "governance",
-      "beets-gauges.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
-    "title": "🏛️ [Mira Network] What should Sterling build next?",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/miranetwork.eth/proposal/0x919ffca686035394b31b0256d732384551858344fe58992ad5d028ced25bcb50",
-    "published_at": "2026-12-16T12:32:05Z",
-    "engagement": 3,
-    "summary": "## Summary\nMIRA holders decide what Sterling builds next. The feature with the most votes is the next one the team ships.\n\n## Why we're doing this\nMir...",
-    "tags": [
-      "governance",
-      "miranetwork.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
-    "title": "🏛️ [Lido] GOOSE-4: Lido DAO Goals for 2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x000e4db1b664d86e6e09aa5fc728e7bece3c416873f3567a60179bf430ec2529",
-    "published_at": "2026-12-14T16:09:00Z",
-    "engagement": 2,
-    "summary": "### Summary\n\nGOOSE (Guided Open Objective Setting Exercise) is a [framework](https://research.lido.fi/t/the-guided-open-objective-setting-exercise-goo...",
-    "tags": [
-      "governance",
-      "lido-snapshot.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
-  },
-  {
-    "id": "snapshot_0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
-    "title": "🏛️ [Lido] 2027 Ecosystem Grant Request (EGG): Executing GOOSE-4",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/lido-snapshot.eth/proposal/0x6b5edfbf6fc7ce76d202a755fa67ffda951ac9079d73a36fb4df89ac5c76c86d",
-    "published_at": "2026-12-14T16:07:00Z",
-    "engagement": 2,
-    "summary": "### TL;DR\n\nThis [2027 Ecosystem Grant Request (“EGG”)](https://research.lido.fi/t/2027-ecosystem-grant-request-egg-of-35m-baseline-executing-goose-4/1...",
-    "tags": [
-      "governance",
-      "lido-snapshot.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-21T12:50:48.164981Z"
+    "fetched_at": "2026-12-21T21:35:10.882303Z"
   }
 ]
