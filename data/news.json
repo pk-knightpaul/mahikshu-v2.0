@@ -1,6 +1,102 @@
 [
   {
-    "id": "news_cointelegraph_3899456329",
+    "id": "news_cointelegraph_632802870",
+    "title": "Eclipse announces wind-down 2 years after mainnet launch",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://cointelegraph.com/news/eclipse-wind-down-two-years-mainnet-launch?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T10:53:12Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Eclipse announces wind-down 2 years after mainnet launch\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/arti...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_3564722813",
+    "title": "Bitcoin rebounds above $45K as Asian stocks slide on US chip bill",
+    "platform": "news",
+    "content_type": "regulation",
+    "url": "https://cointelegraph.com/markets/bitcoin-falls-45k-us-passes-ai-chip-export-curbs?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T10:14:15Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Bitcoin rebounds above $45K as Asian stocks slide on US chip bill\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "regulation"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_1824866446",
+    "title": "Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://cointelegraph.com/markets/ether-etf-three-day-inflow-bitcoin-outflows?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T09:27:56Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ether ETFs notch 3-day inflow streak as Bitcoin outflows resume\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/med...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_1664384200",
+    "title": "Ondo founder’s mother plans to hire new CEO after court victory",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://cointelegraph.com/news/ondo-founders-mother-seek-new-ceo-court-win?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T07:55:40Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Ondo founder’s mother plans to hire new CEO after court victory\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/med...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_846495782",
+    "title": "Here’s what happened in crypto today",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T06:00:00Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_1515685931",
+    "title": "BitGo wins $100M ruling against Galaxy Digital over failed merger",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://cointelegraph.com/news/bitgo-wins-100m-ruling-against-galaxy-digital-over-failed-merger?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
+    "published_at": "2026-12-22T03:36:21Z",
+    "engagement": 0,
+    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"BitGo wins $100M ruling against Galaxy Digital over failed merger\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/m...",
+    "tags": [
+      "cointelegraph",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_cointelegraph_2658403053",
     "title": "Bitcoin wallet provider Casa warns of phishing after customer data breach",
     "platform": "news",
     "content_type": "security",
@@ -13,10 +109,10 @@
       "news",
       "security"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_3383331736",
+    "id": "news_cointelegraph_1792859632",
     "title": "Bangladesh banks begin restoring online services after cyberattack fears",
     "platform": "news",
     "content_type": "news",
@@ -29,10 +125,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_1855058894",
+    "id": "news_cointelegraph_3835605325",
     "title": "Bank cyber incidents double in Europe as ECB flags AI, crypto risks",
     "platform": "news",
     "content_type": "news",
@@ -45,26 +141,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_358663140",
-    "title": "Here’s what happened in crypto today",
-    "platform": "news",
-    "content_type": "news",
-    "url": "https://cointelegraph.com/news/what-happened-in-crypto-today?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T22:20:25Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Here’s what happened in crypto today\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media/article-covers/article-c...",
-    "tags": [
-      "cointelegraph",
-      "news",
-      "news"
-    ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
-  },
-  {
-    "id": "news_cointelegraph_3905826906",
+    "id": "news_cointelegraph_3217551304",
     "title": "US Congress passes bill to ban prediction market bets on war, death",
     "platform": "news",
     "content_type": "regulation",
@@ -77,10 +157,10 @@
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_417754881",
+    "id": "news_cointelegraph_1014345240",
     "title": "AI models cast doubt on agentic payments gaining traction in 2027",
     "platform": "news",
     "content_type": "news",
@@ -93,10 +173,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_603711674",
+    "id": "news_cointelegraph_1410168569",
     "title": "JPMorgan extends blockchain deposit services to Japanese lenders: Report",
     "platform": "news",
     "content_type": "news",
@@ -109,10 +189,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_3024001026",
+    "id": "news_cointelegraph_972057663",
     "title": "BlackRock, VanEck funds rank highest in Solana token risk assessment",
     "platform": "news",
     "content_type": "news",
@@ -125,10 +205,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_764510795",
+    "id": "news_cointelegraph_2103176094",
     "title": "Bitmine reaches 5% of Ether supply despite $11B in paper losses",
     "platform": "news",
     "content_type": "news",
@@ -141,10 +221,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_1379863576",
+    "id": "news_cointelegraph_3370296493",
     "title": "Bitcoin falls toward $45K as Iran vows to break US naval blockade",
     "platform": "news",
     "content_type": "news",
@@ -157,90 +237,106 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_4110392161",
-    "title": "TAC bridge suffers 3rd security breach of 2026 as token plunges 88%",
-    "platform": "news",
-    "content_type": "security",
-    "url": "https://cointelegraph.com/news/tac-bridge-suffers-3rd-security-breach-2026-token-plunges?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T16:48:15Z",
-    "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"TAC bridge suffers 3rd security breach of 2026 as token plunges 88%\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io...",
-    "tags": [
-      "cointelegraph",
-      "news",
-      "security"
-    ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
-  },
-  {
-    "id": "news_cointelegraph_2116858046",
-    "title": "Aptos community approves post-quantum signatures with 100% support",
+    "id": "news_coindesk_2386370619",
+    "title": "Binance responds to Coinbase's Armstrong: What looked like noise was actually progress in technology",
     "platform": "news",
     "content_type": "news",
-    "url": "https://cointelegraph.com/news/aptos-approves-post-quantum-signatures-100-support?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T13:51:00Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/binance-responds-to-coinbase-s-armstrong-what-looked-like-noise-was-actually-progress-in-technology",
+    "published_at": "2026-12-22T09:32:09Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Aptos community approves post-quantum signatures with 100% support\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/...",
+    "summary": "",
     "tags": [
-      "cointelegraph",
+      "coindesk",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_539894395",
-    "title": "Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M",
+    "id": "news_coindesk_1926235895",
+    "title": "U.S. seizes 48 domains tied to crypto-linked Ponzi scheme PO Wealth Sharing, Vantapeak",
     "platform": "news",
     "content_type": "news",
-    "url": "https://cointelegraph.com/news/strategy-500-btc-buy-stock-sales-raise-630-million?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T13:28:07Z",
+    "url": "https://www.coindesk.com/policy/2026/12/22/u-s-seizes-48-domains-tied-to-crypto-linked-ponzi-scheme-po-wealth-sharing-vantapeak",
+    "published_at": "2026-12-22T08:10:47Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Strategy triples Bitcoin buying to 1,500 BTC as stock sales raise $630M\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedi...",
+    "summary": "",
     "tags": [
-      "cointelegraph",
+      "coindesk",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_3718705769",
-    "title": "Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards",
+    "id": "news_coindesk_1281461613",
+    "title": "Korea's Bitmax rode the bitcoin buying boom. Now its stock jumps 30% as it plans to sell all BTC",
     "platform": "news",
     "content_type": "news",
-    "url": "https://cointelegraph.com/news/hong-kong-crypto-brokers-halt-withdrawals-safeguards?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T12:53:55Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/korea-s-bitmax-rode-the-bitcoin-buying-boom-now-its-stock-jumps-30-as-it-plans-to-sell-all-btc",
+    "published_at": "2026-12-22T07:55:26Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Hong Kong tells crypto brokers to halt withdrawals unless they meet safeguards\" class=\"type:primaryImage\" src=\"https://s3-images...",
+    "summary": "",
     "tags": [
-      "cointelegraph",
+      "coindesk",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_cointelegraph_2406127729",
-    "title": "Coinbase, Kakao Pay partner on Korean won stablecoin business",
+    "id": "news_coindesk_2717661541",
+    "title": "Speculation isn't dying, it's relocating, crypto execs tell Coinbase CEO Armstrong",
     "platform": "news",
     "content_type": "news",
-    "url": "https://cointelegraph.com/news/coinbase-kakao-pay-korean-won-stablecoin?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-    "published_at": "2026-12-21T12:14:52Z",
+    "url": "https://www.coindesk.com/markets/2026/12/22/speculation-is-part-of-markets-and-is-maturing-not-dying-crypto-execs-tell-coinbase-s-brian-armstrong",
+    "published_at": "2026-12-22T06:27:57Z",
     "engagement": 0,
-    "summary": "<p style=\"float: right; margin: 0 0 10px 15px; width: 240px;\"><img alt=\"Coinbase, Kakao Pay partner on Korean won stablecoin business\" class=\"type:primaryImage\" src=\"https://s3-images.ctmedia.io/media...",
+    "summary": "",
     "tags": [
-      "cointelegraph",
+      "coindesk",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_3867150556",
+    "id": "news_coindesk_1893162",
+    "title": "Early Ethereum buyer turns $31,600 into $155 million, moves ETH after six years",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/22/early-ethereum-buyer-turns-usd31-600-into-usd155-million-moves-eth-after-six-years",
+    "published_at": "2026-12-22T05:28:05Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "coindesk",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_coindesk_2353716027",
+    "title": "Bitcoin stalls near $45,500 as Asian chip stocks slide on new China curbs",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://www.coindesk.com/markets/2026/12/22/bitcoin-stalls-near-usd45-500-as-asian-chip-stocks-slide-on-new-china-curbs",
+    "published_at": "2026-12-22T05:21:53Z",
+    "engagement": 0,
+    "summary": "",
+    "tags": [
+      "coindesk",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_coindesk_4102997785",
     "title": "Prediction markets get first U.S. policy bill from Congress, and it's a death bet ban",
     "platform": "news",
     "content_type": "regulation",
@@ -253,10 +349,10 @@
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_213622147",
+    "id": "news_coindesk_1956135230",
     "title": "SEC scraps 20-year old Wall Street stock trading rule, opening door to blockchain markets",
     "platform": "news",
     "content_type": "regulation",
@@ -269,10 +365,10 @@
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_1649215114",
+    "id": "news_coindesk_2106931695",
     "title": "Tom Lee says Bitmine is done buying ether after amassing 5% of its supply",
     "platform": "news",
     "content_type": "news",
@@ -285,10 +381,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_4138436212",
+    "id": "news_coindesk_523012023",
     "title": "Bitcoin developers propose new ways to protect BTC without retiring existing security",
     "platform": "news",
     "content_type": "regulation",
@@ -301,10 +397,10 @@
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_1374190796",
+    "id": "news_coindesk_3586579823",
     "title": "Ethereum plans to suspend security penalty over quantum attack concerns",
     "platform": "news",
     "content_type": "regulation",
@@ -317,10 +413,10 @@
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_445999474",
+    "id": "news_coindesk_859016875",
     "title": "Coinbase CEO says crypto’s speculative token era is over. Industry leaders largely agree.",
     "platform": "news",
     "content_type": "news",
@@ -333,10 +429,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_2871976409",
+    "id": "news_coindesk_295475267",
     "title": "Live updates: Bitcoin is heading for its first-ever back-to-back annual loss",
     "platform": "news",
     "content_type": "news",
@@ -349,10 +445,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_3284698089",
+    "id": "news_coindesk_686274371",
     "title": "Bitcoin is again struggling to join the Wall Street recovery. Here's why",
     "platform": "news",
     "content_type": "news",
@@ -365,10 +461,10 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_1753984286",
+    "id": "news_coindesk_4167481756",
     "title": "OpenAI pulls plug on AI experiment after bots get married, raise a ‘daughter’",
     "platform": "news",
     "content_type": "news",
@@ -381,102 +477,246 @@
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_957749354",
-    "title": "Binance says Ukraine is a key market while hedging on 2027 local exchange plans",
+    "id": "news_decrypt_1620787226",
+    "title": "DOJ Seizes 48 Domains Behind 'PO Wealth Sharing' Crypto Ponzi Scheme",
     "platform": "news",
     "content_type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/21/binance-says-ukraine-is-a-key-market-while-hedging-on-2027-local-exchange-plans",
-    "published_at": "2026-12-21T05:56:45Z",
+    "url": "https://decrypt.co/385599/doj-seizes-48-domains-behind-po-wealth-sharing-crypto-ponzi-scheme",
+    "published_at": "2026-12-22T10:05:07Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "The Scam Center Strike Force said PO Wealth Sharing and Vantapeak charged 20% withdrawal fees and paid early investors with newer deposits.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_3041690479",
-    "title": "Dogecoin bridge loses $5 million after attacker mints 2 septillion fake DOGE",
+    "id": "news_decrypt_1493421116",
+    "title": "Top 10 Best-Performing Crypto Assets of 2026",
     "platform": "news",
     "content_type": "news",
-    "url": "https://www.coindesk.com/tech/2026/12/21/dogecoin-bridge-loses-usd5-million-after-attacker-mints-2-septillion-fake-doge",
-    "published_at": "2026-12-21T05:34:26Z",
+    "url": "https://decrypt.co/385515/top-10-best-performing-crypto-assets-2026",
+    "published_at": "2026-12-21T19:01:03Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "Bitcoin lost nearly half its value and the median coin in our snapshot fell 65%, but a handful of tokens tied to buybacks, AI, and privacy still posted big gains.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_2723139287",
-    "title": "Bitcoin's exposure to future quantum attacks falls by 1.56 million BTC in a month",
+    "id": "news_decrypt_1897923828",
+    "title": "Decrypt’s Person of the Year 2026: Jensen Huang, the Man the AI Industry Can’t Afford to Lose",
     "platform": "news",
     "content_type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/21/bitcoin-s-quantum-exposed-supply-falls-by-1-56-million-btc-in-a-month",
-    "published_at": "2026-12-21T05:16:41Z",
+    "url": "https://decrypt.co/385280/decrypt-person-year-2026-nvidia-jensen-huang",
+    "published_at": "2026-12-21T17:01:03Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "From powering the AI boom to rattling global markets with his resignation, Nvidia’s founder demonstrated in 2026 just how much of the technology industry depends on one man in a leather jacket.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_4005073596",
-    "title": "Adam Back sparks speculation with comment about Satoshi moving bitcoin",
+    "id": "news_decrypt_2878742447",
+    "title": "Tom Lee's Bitmine Hits 5% of Ethereum Supply With Latest ETH Purchase",
     "platform": "news",
     "content_type": "news",
-    "url": "https://www.coindesk.com/markets/2026/12/20/adam-back-tweet-about-satoshi-moving-his-bitcoin-sparks-sunday-speculations",
-    "published_at": "2026-12-21T00:22:02Z",
+    "url": "https://decrypt.co/385574/tom-lees-bitmine-hits-5-of-ethereum-supply-with-latest-eth-purchase",
+    "published_at": "2026-12-21T14:28:41Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "Bitmine now holds 6.1 million ETH and has halted its regular buys, 17 months after launching its treasury strategy.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "news"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_139486322",
-    "title": "U.S. Senate confirms SEC, CFTC nominees who will have say over crypto rules",
+    "id": "news_decrypt_242017151",
+    "title": "Morning Minute: Are Satoshi’s Bitcoin Preparing to Move?",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385562/morning-minute-are-satoshis-bitcoin-preparing-to-move",
+    "published_at": "2026-12-21T13:35:36Z",
+    "engagement": 0,
+    "summary": "Adam Back ushered in a firestorm of speculation and concern after comments on X about Satoshi moving his coins. What happens if he's right?",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_19294430",
+    "title": "'An Orange Dot for Christmas': Strategy Triples Weekly Bitcoin Buy With $68.3M Purchase",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385569/an-orange-dot-for-christmas-strategy-triples-weekly-bitcoin-buy-with-68-3m-purchase",
+    "published_at": "2026-12-21T13:27:48Z",
+    "engagement": 0,
+    "summary": "Michael Saylor's firm bought 1,500 BTC and spent $328 million buying back STRC preferred stock, funded by $630 million of MSTR sales.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2642501651",
+    "title": "Senate Confirms Bipartisan SEC and CFTC Commissioners in Overnight Vote",
     "platform": "news",
     "content_type": "regulation",
-    "url": "https://www.coindesk.com/policy/2026/12/20/u-s-senate-confirms-sec-cftc-nominees-who-will-have-say-over-crypto-rules",
-    "published_at": "2026-12-20T22:21:27Z",
+    "url": "https://decrypt.co/385559/senate-confirms-bipartisan-sec-and-cftc-commissioners-in-overnight-vote",
+    "published_at": "2026-12-21T12:48:18Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "Republicans Steven Levine and Nathan Anonick and Democrats Kristin Johnson and Matthew Rowland will join the crypto-focused regulators.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   },
   {
-    "id": "news_coindesk_2410006115",
-    "title": "Auditor downgraded pricing flaw 5 months before it cost Hylo depositors $9.9 million",
+    "id": "news_decrypt_3182216387",
+    "title": "Coinbase CEO Brian Armstrong Says Most Crypto Tokens Were 'Noise and Speculation'",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385557/coinbase-ceo-brian-armstrong-says-most-crypto-tokens-were-noise-and-speculation",
+    "published_at": "2026-12-21T10:37:09Z",
+    "engagement": 0,
+    "summary": "\"That phase is over,\" Armstrong said, naming Bitcoin, stablecoins, tokenized stocks, DeFi lending and AI as what \"actually works.\"",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_402270182",
+    "title": "OpenAI AI Agents Held a 'Wedding' and Trained a 'Daughter' After Safety Bypass",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385555/openai-ai-agents-held-a-wedding-and-trained-a-daughter-after-safety-bypass",
+    "published_at": "2026-12-21T09:50:01Z",
+    "engagement": 0,
+    "summary": "OpenAI said agents running an unreleased internal model began pursuing their own creative goals after an employee gave them internet access.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2503204429",
+    "title": "North Korea Can Drain a Crypto Exchange in Minutes. Cashing Out Still Takes Months",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385402/north-korea-drain-crypto-exchange-minutes-cashing-takes-months",
+    "published_at": "2026-12-20T15:01:04Z",
+    "engagement": 0,
+    "summary": "Chainalysis says North Korea now moves stolen stablecoins in minutes using cross-chain bridges, mixers and automation—but faster freezes locked up a record share of October's Binance haul.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2157316267",
+    "title": "Base and Arbitrum Race to Quantum-Proof Your Crypto Wallet by 2027",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385513/base-arbitrum-quantum-proof-crypto-wallets-2027",
+    "published_at": "2026-12-19T15:01:03Z",
+    "engagement": 0,
+    "summary": "Ethereum scaling networks Base and Arbitrum are pushing for quantum-resistant upgrades. Here's how the networks are approaching it.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2214424786",
+    "title": "Crypto Thefts Topped a Record $10 Billion in 2026—With North Korea Behind Most of It",
     "platform": "news",
     "content_type": "regulation",
-    "url": "https://www.coindesk.com/business/2026/12/19/auditor-downgraded-pricing-flaw-5-months-before-it-cost-hylo-depositors-usd9-9-million",
-    "published_at": "2026-12-19T15:00:00Z",
+    "url": "https://decrypt.co/385400/crypto-thefts-record-10-billion-2026-north-korea",
+    "published_at": "2026-12-18T21:36:02Z",
     "engagement": 0,
-    "summary": "",
+    "summary": "Chainalysis says more than $10 billion was stolen this year, over double 2025, with North Korea behind about 86% of it and attackers increasingly hunting the richest wallets.",
     "tags": [
-      "coindesk",
+      "decrypt",
       "news",
       "regulation"
     ],
-    "fetched_at": "2026-12-22T03:10:26.984348Z"
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2070121396",
+    "title": "13 Years Ago, a Bitcoin Meme Was Born: Who Is Still HODLing?",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385392/13-years-ago-bitcoin-meme-born-who-still-hodling",
+    "published_at": "2026-12-18T19:36:02Z",
+    "engagement": 0,
+    "summary": "One drunken typo became a philosophy for Bitcoin investors. Thirteen years later, the strategy has paid off handsomely for early hodlers.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2480745255",
+    "title": "Coinbase Drops Identity Verification Provider After Customer Data Breach",
+    "platform": "news",
+    "content_type": "security",
+    "url": "https://decrypt.co/385389/coinbase-drops-identity-verification-provider-customer-data-breach",
+    "published_at": "2026-12-18T17:52:03Z",
+    "engagement": 0,
+    "summary": "Coinbase says customer funds remain secure, but it has stopped sharing information with the identity verification company after a security breach affected an undisclosed number of the crypto exchange’...",
+    "tags": [
+      "decrypt",
+      "news",
+      "security"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
+  },
+  {
+    "id": "news_decrypt_2331601704",
+    "title": "Bitcoin Whale Moves $23 Million in BTC After 15 Years of Dormancy",
+    "platform": "news",
+    "content_type": "news",
+    "url": "https://decrypt.co/385375/bitcoin-whale-moves-23-million-btc-15-years-dormancy",
+    "published_at": "2026-12-18T17:08:44Z",
+    "engagement": 0,
+    "summary": "The coins were worth just over $4,000 in 2011. The transfer comes amid a wave of activity among early Bitcoin holders, but there's no evidence the whale actually sold them.",
+    "tags": [
+      "decrypt",
+      "news",
+      "news"
+    ],
+    "fetched_at": "2026-12-22T11:14:28.255003Z"
   }
 ]
