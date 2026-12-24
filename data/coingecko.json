@@ -1,115 +1,19 @@
 [
   {
-    "id": "coingecko_trending_official-trump",
-    "title": "🔥 Trending: Official Trump (TRUMP)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/official-trump",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 120,
-    "summary": "Official Trump is currently trending on CoinGecko. Market cap rank: #120",
-    "tags": [
-      "trending",
-      "trump",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
     "id": "coingecko_trending_venice-token",
     "title": "🔥 Trending: Venice Token (VVV)",
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/venice-token",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 49,
-    "summary": "Venice Token is currently trending on CoinGecko. Market cap rank: #49",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 47,
+    "summary": "Venice Token is currently trending on CoinGecko. Market cap rank: #47",
     "tags": [
       "trending",
       "vvv",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_ondo-finance",
-    "title": "🔥 Trending: Ondo (ONDO)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ondo-finance",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 72,
-    "summary": "Ondo is currently trending on CoinGecko. Market cap rank: #72",
-    "tags": [
-      "trending",
-      "ondo",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_zcash",
-    "title": "🔥 Trending: Zcash (ZEC)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/zcash",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 11,
-    "summary": "Zcash is currently trending on CoinGecko. Market cap rank: #11",
-    "tags": [
-      "trending",
-      "zec",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_world-liberty-financial",
-    "title": "🔥 Trending: World Liberty Financial (WLFI)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/world-liberty-financial",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 154,
-    "summary": "World Liberty Financial is currently trending on CoinGecko. Market cap rank: #154",
-    "tags": [
-      "trending",
-      "wlfi",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_solana",
-    "title": "🔥 Trending: Solana (SOL)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/solana",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 7,
-    "summary": "Solana is currently trending on CoinGecko. Market cap rank: #7",
-    "tags": [
-      "trending",
-      "sol",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_algorand",
-    "title": "🔥 Trending: Algorand (ALGO)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/algorand",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 65,
-    "summary": "Algorand is currently trending on CoinGecko. Market cap rank: #65",
-    "tags": [
-      "trending",
-      "algo",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
     "id": "coingecko_trending_hyperliquid",
@@ -117,7 +21,7 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/hyperliquid",
-    "published_at": "2026-12-24T01:15:43.138877Z",
+    "published_at": "2026-12-24T08:34:10.106984Z",
     "engagement": 10,
     "summary": "Hyperliquid is currently trending on CoinGecko. Market cap rank: #10",
     "tags": [
@@ -125,55 +29,119 @@
       "hype",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
-    "id": "coingecko_trending_starknet",
-    "title": "🔥 Trending: Starknet (STRK)",
+    "id": "coingecko_trending_bitcoin",
+    "title": "🔥 Trending: Bitcoin (BTC)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/starknet",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 100,
-    "summary": "Starknet is currently trending on CoinGecko. Market cap rank: #100",
+    "url": "https://www.coingecko.com/en/coins/bitcoin",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 1,
+    "summary": "Bitcoin is currently trending on CoinGecko. Market cap rank: #1",
     "tags": [
       "trending",
-      "strk",
+      "btc",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
-    "id": "coingecko_trending_pearl-2",
-    "title": "🔥 Trending: Pearl (PEARL)",
+    "id": "coingecko_trending_ondo-finance",
+    "title": "🔥 Trending: Ondo (ONDO)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pearl-2",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 84,
-    "summary": "Pearl is currently trending on CoinGecko. Market cap rank: #84",
+    "url": "https://www.coingecko.com/en/coins/ondo-finance",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 70,
+    "summary": "Ondo is currently trending on CoinGecko. Market cap rank: #70",
     "tags": [
       "trending",
-      "pearl",
+      "ondo",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
-    "id": "coingecko_trending_lighter",
-    "title": "🔥 Trending: Lighter (LIT)",
+    "id": "coingecko_trending_uniswap",
+    "title": "🔥 Trending: Uniswap (UNI)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/lighter",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 87,
-    "summary": "Lighter is currently trending on CoinGecko. Market cap rank: #87",
+    "url": "https://www.coingecko.com/en/coins/uniswap",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 28,
+    "summary": "Uniswap is currently trending on CoinGecko. Market cap rank: #28",
     "tags": [
       "trending",
-      "lit",
+      "uni",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_hedera-hashgraph",
+    "title": "🔥 Trending: Hedera (HBAR)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/hedera-hashgraph",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 38,
+    "summary": "Hedera is currently trending on CoinGecko. Market cap rank: #38",
+    "tags": [
+      "trending",
+      "hbar",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_initia",
+    "title": "🔥 Trending: Initia (INIT)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/initia",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 332,
+    "summary": "Initia is currently trending on CoinGecko. Market cap rank: #332",
+    "tags": [
+      "trending",
+      "init",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_canton-network",
+    "title": "🔥 Trending: Canton (CC)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/canton-network",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 24,
+    "summary": "Canton is currently trending on CoinGecko. Market cap rank: #24",
+    "tags": [
+      "trending",
+      "cc",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_pepe",
+    "title": "🔥 Trending: Pepe (PEPE)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/pepe",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 48,
+    "summary": "Pepe is currently trending on CoinGecko. Market cap rank: #48",
+    "tags": [
+      "trending",
+      "pepe",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
     "id": "coingecko_trending_surplus-intelligence",
@@ -181,15 +149,79 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/surplus-intelligence",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 517,
-    "summary": "Surplus intelligence is currently trending on CoinGecko. Market cap rank: #517",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 498,
+    "summary": "Surplus intelligence is currently trending on CoinGecko. Market cap rank: #498",
     "tags": [
       "trending",
       "surplus",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_aave",
+    "title": "🔥 Trending: Aave (AAVE)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/aave",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 53,
+    "summary": "Aave is currently trending on CoinGecko. Market cap rank: #53",
+    "tags": [
+      "trending",
+      "aave",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_monero",
+    "title": "🔥 Trending: Monero (XMR)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/monero",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 15,
+    "summary": "Monero is currently trending on CoinGecko. Market cap rank: #15",
+    "tags": [
+      "trending",
+      "xmr",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_optimism",
+    "title": "🔥 Trending: Optimism (OP)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/optimism",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 174,
+    "summary": "Optimism is currently trending on CoinGecko. Market cap rank: #174",
+    "tags": [
+      "trending",
+      "op",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
+  },
+  {
+    "id": "coingecko_trending_stellar",
+    "title": "🔥 Trending: Stellar (XLM)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/stellar",
+    "published_at": "2026-12-24T08:34:10.106984Z",
+    "engagement": 21,
+    "summary": "Stellar is currently trending on CoinGecko. Market cap rank: #21",
+    "tags": [
+      "trending",
+      "xlm",
+      "coingecko"
+    ],
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   },
   {
     "id": "coingecko_trending_ethereum",
@@ -197,7 +229,7 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/ethereum",
-    "published_at": "2026-12-24T01:15:43.138877Z",
+    "published_at": "2026-12-24T08:34:10.106984Z",
     "engagement": 2,
     "summary": "Ethereum is currently trending on CoinGecko. Market cap rank: #2",
     "tags": [
@@ -205,38 +237,6 @@
       "eth",
       "coingecko"
     ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_polkadot",
-    "title": "🔥 Trending: Polkadot (DOT)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/polkadot",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 67,
-    "summary": "Polkadot is currently trending on CoinGecko. Market cap rank: #67",
-    "tags": [
-      "trending",
-      "dot",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
-  },
-  {
-    "id": "coingecko_trending_ripple",
-    "title": "🔥 Trending: XRP (XRP)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ripple",
-    "published_at": "2026-12-24T01:15:43.138877Z",
-    "engagement": 6,
-    "summary": "XRP is currently trending on CoinGecko. Market cap rank: #6",
-    "tags": [
-      "trending",
-      "xrp",
-      "coingecko"
-    ],
-    "fetched_at": "2026-12-24T01:15:43.138877Z"
+    "fetched_at": "2026-12-24T08:34:10.106984Z"
   }
 ]

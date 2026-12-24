@@ -1,5 +1,56 @@
 [
   {
+    "id": "snapshot_0x4e7563eade806175ff9d27a7f3452a4de0226c9cdb940a82ac1985b3e548666a",
+    "title": "🏛️ [CLever] [FXN] [FIP-31] Changing the veFXN profit share from 75% to 50%",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x4e7563eade806175ff9d27a7f3452a4de0226c9cdb940a82ac1985b3e548666a",
+    "published_at": "2026-12-24T05:17:02Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Convex f(x) Protocol DAO proposal 0: [FIP-31] Changing the veFXN profit share from 75% to 50%.\n\n- **yes** (Yap on fxn.et...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
+  },
+  {
+    "id": "snapshot_0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0",
+    "title": "🏛️ [Telcoin Platform Council] TIP: Capitalizing the Telcoin Association",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/telcoinplatformcouncil.eth/proposal/0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0",
+    "published_at": "2026-12-24T02:46:53Z",
+    "engagement": 3,
+    "summary": "(Parker Spann, an officer of Telcoin Inc. and a voting member of the Platform Council, has disclosed a potential conflict of interest and will abstain...",
+    "tags": [
+      "governance",
+      "telcoinplatformcouncil.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
+  },
+  {
+    "id": "snapshot_0x5cddb5d0cf1f6a22ff0da283f8b9776f48a29ad69a0a4fb96eb12f46f4d76b48",
+    "title": "🏛️ [Telcoin Treasury Council] TELIP: Capitalizing the Telcoin Association",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/telcointreasurycouncil.eth/proposal/0x5cddb5d0cf1f6a22ff0da283f8b9776f48a29ad69a0a4fb96eb12f46f4d76b48",
+    "published_at": "2026-12-24T02:26:57Z",
+    "engagement": 3,
+    "summary": "Authors: The Telcoin Association\n\n**Attention: This is a 5 day vote as permitted in our constitution.**\n\n# **1. Summary**\nTelcoin Network is live. It ...",
+    "tags": [
+      "governance",
+      "telcointreasurycouncil.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
+  },
+  {
     "id": "snapshot_0x979e19606d53ea954d9b9e62bd2e9b2ea8de6179d65c2f25260750cba4c78be5",
     "title": "🏛️ [Kleros] KIP-92: Snapshot Proposal Rights Framework",
     "platform": "snapshot",
@@ -14,7 +65,24 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
+  },
+  {
+    "id": "snapshot_0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4",
+    "title": "🏛️ [SafeDAO] [SEP 57] Add Webacy to the Safenet Aegis Sentinel set",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/safe.eth/proposal/0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4",
+    "published_at": "2026-12-24T07:19:11Z",
+    "engagement": 3,
+    "summary": "**Authors** — Safe Ecosystem Foundation (SEF), represented by the Foundation Council\n\n**Created** — 2026-12-16\n\n## Abstract\n\nSEF proposes that SafeDAO...",
+    "tags": [
+      "governance",
+      "safe.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0xb3d1057f6d99d6204d090e2d278cd831a6a6fb2a1b6dc78572de9d9bcb583b81",
@@ -31,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0xef3c14820300aa4f7e740955df1c2f88952587eef3e2c4096e4786cebc9cbec0",
@@ -48,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x6a64088ef6b9eafab4f592ae03561ce45ff74f8559736a70c65200de462be854",
@@ -65,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x246c963a8ae8d0a53703e4c8416a700f763c924411e14c2b44d5ff5c54bbe255",
@@ -82,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0xe2db30b8ca73c228cb173adcbf74bba14a33ed51d0ec0329f21774392d65d046",
@@ -99,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0xe894b5f35717a8486f0368d232af711b1dbe266de192e3b246794182217fd3e5",
@@ -116,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x7701e335d27abe9af3064d867fd4d98b72703d2efdb6fb8bcccc68d3a43b6534",
@@ -133,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x2eefb11c65420f300b61e03bdb75a1bcd231e9778815bb0907a7221698bc35bb",
@@ -150,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x241cb2a64b85ec8aebd85610f28ec04cd6aed03235745c3bad4d3862481ebc9b",
@@ -167,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x4867d8f72bdd6ff46c660a78ed94fe1694ed7d8ff895e0cfd84446a65bbde610",
@@ -184,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x2a5a9e86320320e0c8ed122a8fc07389ca45925427ae9f1388a31beebea27fd9",
@@ -201,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x43c87c6cf108d197a150dbf979a234ced9307dfb2920d2a6dfb8364ca23320fa",
@@ -218,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x18c243ec012652aef81fc9318d166576fe746e3697c4345534d5bea1a0e6478f",
@@ -235,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0xfa8bebe092eec66a572e400df4c65740bfeec99ca8a99e89fdaabbee405747e1",
@@ -252,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   },
   {
     "id": "snapshot_0x238cbff4a0294149d23bb63711c23fe36adfcb3274c8f0ca06176771faa850fc",
@@ -269,74 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
-  },
-  {
-    "id": "snapshot_0x4d241568c0a715b9070abc9bc8306583d3263d1551bada0f4563f32d6020f01f",
-    "title": "🏛️ [AladdinDAO] [Curve] Ownership DAO Vote ID: 1549",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x4d241568c0a715b9070abc9bc8306583d3263d1551bada0f4563f32d6020f01f",
-    "published_at": "2026-12-21T19:22:29Z",
-    "engagement": 2,
-    "summary": "Mirror of Curve ownership DAO vote 1549.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1549-ownership\nConvex vote: https://www.convexfi...",
-    "tags": [
-      "governance",
-      "aladdindao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
-  },
-  {
-    "id": "snapshot_0x8004c0edd4b9a393a521c844bc2bfa6064220a182c3193383db3191e04abfdb4",
-    "title": "🏛️ [CLever] [Curve] Ownership DAO Vote ID: 1549",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/veclev.eth/proposal/0x8004c0edd4b9a393a521c844bc2bfa6064220a182c3193383db3191e04abfdb4",
-    "published_at": "2026-12-21T19:17:17Z",
-    "engagement": 2,
-    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve ownership DAO vote 1549.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/1549-ownership\nConvex vote: ...",
-    "tags": [
-      "governance",
-      "veclev.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
-  },
-  {
-    "id": "snapshot_0xa24901b55dd19eaee636c5d74c67c8b6c2bd8e06b64c88004bebc94ad6eb93a8",
-    "title": "🏛️ [sdCRV-Governance] As a precaution given tighter USD3 liquidity, raise the loan discount from 3.5% to 8%, raise the liquidation discount from 0.6% to 3% and lower the borrow cap from 2,500,000 to 1,000,000 frxUSD on Ethereum’s USD3/frxUSD LlamaLend V2 market.",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xa24901b55dd19eaee636c5d74c67c8b6c2bd8e06b64c88004bebc94ad6eb93a8",
-    "published_at": "2026-12-21T18:48:58Z",
-    "engagement": 2,
-    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/1549-OWNERSHIP",
-    "tags": [
-      "governance",
-      "sdcrv-gov.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
-  },
-  {
-    "id": "snapshot_0x4e83d2a10c7c8935ab54a012e5bb32e0c325f9b21f8d64fde74527c359932f35",
-    "title": "🏛️ [Stake DAO] LMAP-7: Add stakedao-PYcrvUSD / USDC (91.5% LLTV) to the Stake DAO USDC High Yield vault",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/stakedao.eth/proposal/0x4e83d2a10c7c8935ab54a012e5bb32e0c325f9b21f8d64fde74527c359932f35",
-    "published_at": "2026-12-21T16:38:59Z",
-    "engagement": 3,
-    "summary": "*21 December 2026. Onchain figures read on 18 December 2026 unless stated; cap sizing quotes and pool balances read on 21 December 2026.*\n \n| | |\n| :-...",
-    "tags": [
-      "governance",
-      "stakedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-24T01:15:46.389633Z"
+    "fetched_at": "2026-12-24T08:34:12.533515Z"
   }
 ]
