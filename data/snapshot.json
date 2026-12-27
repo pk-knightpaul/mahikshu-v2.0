@@ -1,342 +1,342 @@
 [
   {
-    "id": "snapshot_0x76eb434d5c3128a9d7566b3379cb4b6dba34525edeb3a123af73eeb8cef8fb97",
-    "title": "🏛️ [Pancake Squad Nft] ZeroFI Node",
+    "id": "snapshot_0x2353c7259b36779e87cc59fd75caa2250b4bf2bd87dd638323834f7f3d4529f3",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 108",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/psqnft.eth/proposal/0x76eb434d5c3128a9d7566b3379cb4b6dba34525edeb3a123af73eeb8cef8fb97",
-    "published_at": "2026-12-27T12:31:53Z",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x2353c7259b36779e87cc59fd75caa2250b4bf2bd87dd638323834f7f3d4529f3",
+    "published_at": "2026-12-27T23:22:20Z",
     "engagement": 2,
-    "summary": "SquadSwap DAO Proposal: Acquire 1,000,000 ZFI and Run a ZeroFi Node\n\nSummary\nThis proposal asks the DAO to use part of SquadSwap’s unused treasury to ...",
+    "summary": "Mirror of Curve parameter DAO vote 108.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/108-parameter\nConvex vote: https://www.convexfina...",
     "tags": [
       "governance",
-      "psqnft.eth",
+      "aladdindao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x4ba0d0a4e66ad4656e998e566d92fe2d6f22399b8332fe2decb9986f0fdcaae3",
-    "title": "🏛️ [Falcon Finance] Unlock Distribution Framework (Continuation of FIP-2)",
+    "id": "snapshot_0xa91756d4eb71a368e93175515b015082549505b7dd2337dc7c49dfb010af691a",
+    "title": "🏛️ [CLever] [Curve] Parameter DAO Vote ID: 108",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/ffgov.eth/proposal/0x4ba0d0a4e66ad4656e998e566d92fe2d6f22399b8332fe2decb9986f0fdcaae3",
-    "published_at": "2026-12-25T22:26:04Z",
-    "engagement": 3,
-    "summary": "# Proposal Summary\n\nFollowing the restructuring approved under FIP-2, the FF Foundation proposes to confirm the remaining distribution details for Tea...",
-    "tags": [
-      "governance",
-      "ffgov.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x9eb0ac9e3f80b1e9827f9a46698cc04e04fc4fa0bbf0497da9f1f4f3a649f56d",
-    "title": "🏛️ [HEGIC Holders] Take your share or stay with Hegic",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/hegicholders.eth/proposal/0x9eb0ac9e3f80b1e9827f9a46698cc04e04fc4fa0bbf0497da9f1f4f3a649f56d",
-    "published_at": "2026-12-25T00:28:44Z",
-    "engagement": 3,
-    "summary": "# Take your share or stay with Hegic\n\nTreasury value at the time of this proposal: **30,751.91 ETH** — **0.00006036 ETH per eligible HEGIC** — before ...",
-    "tags": [
-      "governance",
-      "hegicholders.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0xee13e0f5a63742d4970c4bfecb3ff5dec81da312ae07b6f08357f10c6fcf2b9d",
-    "title": "🏛️ [Hummingbot] [HGP-92] Open Source Hummingbot V3",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/hbot.eth/proposal/0xee13e0f5a63742d4970c4bfecb3ff5dec81da312ae07b6f08357f10c6fcf2b9d",
-    "published_at": "2026-12-24T22:26:55Z",
-    "engagement": 3,
-    "summary": "## Summary\n\nI propose that the Hummingbot Foundation grant Botcamp, Inc. a license to the Hummingbot trademark, social media accounts and domains, and...",
-    "tags": [
-      "governance",
-      "hbot.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x921dd079bae77bf1e4fbaf028fc59d3850ae3558dc0bc559e6967538aec5391b",
-    "title": "🏛️ [Magpie] MIP #104 - Determine Magpie’s Stance on Penpie’s PIP #29",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/magpiexyz.eth/proposal/0x921dd079bae77bf1e4fbaf028fc59d3850ae3558dc0bc559e6967538aec5391b",
-    "published_at": "2026-12-24T20:15:00Z",
-    "engagement": 3,
-    "summary": "## Abstract\n\nThis proposal seeks to determine Magpie’s stance on Penpie’s PIP #29, which proposes extending the implementation timeline of PIP #28 and...",
-    "tags": [
-      "governance",
-      "magpiexyz.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x527b406b086fe5cebbab35cd3c181acfb66dfec95db0fab9534cec67997d006b",
-    "title": "🏛️ [League of Lils] 1004: Return the leftover Prop 331 ETH from Optimism",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/leagueoflils.eth/proposal/0x527b406b086fe5cebbab35cd3c181acfb66dfec95db0fab9534cec67997d006b",
-    "published_at": "2026-12-24T16:16:12Z",
-    "engagement": 3,
-    "summary": "**View proposal:** https://lilnouns.wtf/vote/nouns/1004",
-    "tags": [
-      "governance",
-      "leagueoflils.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x2c66f0db05a521655d5205a2ff0e3b7f448df74f81d1f59ca7aaa175cbb91032",
-    "title": "🏛️ [Penpie] PIP #29 – Extending the Deadlines for Implementing PIP #28",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/penpiexyz.eth/proposal/0x2c66f0db05a521655d5205a2ff0e3b7f448df74f81d1f59ca7aaa175cbb91032",
-    "published_at": "2026-12-24T15:45:00Z",
-    "engagement": 3,
-    "summary": "## Summary\n\nPIP #28, approved on 25 November 2026, gave the settlement with Pendle a single deadline: if closing has not been completed by 31 December...",
-    "tags": [
-      "governance",
-      "penpiexyz.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0xb54c563c9f94fcbf41f1b486ee689dfba388119a14b043fb2a2f7d5618d627b6",
-    "title": "🏛️ [Telcoin Platform Council] TELIP: Strategic Investment in Telcoin Inc",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/telcoinplatformcouncil.eth/proposal/0xb54c563c9f94fcbf41f1b486ee689dfba388119a14b043fb2a2f7d5618d627b6",
-    "published_at": "2026-12-24T10:29:48Z",
-    "engagement": 3,
-    "summary": "(Parker Spann, an officer of Telcoin Inc. and a voting member of the Platform Council, has disclosed a potential conflict of interest and will abstain...",
-    "tags": [
-      "governance",
-      "telcoinplatformcouncil.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0",
-    "title": "🏛️ [Telcoin Platform Council] TIP: Capitalizing the Telcoin Association",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/telcoinplatformcouncil.eth/proposal/0x31d5a66c3ef3df3bba4eb1a820b76d20f023b8a3636c816d69bf39d4f8c326c0",
-    "published_at": "2026-12-24T02:46:53Z",
-    "engagement": 3,
-    "summary": "(Parker Spann, an officer of Telcoin Inc. and a voting member of the Platform Council, has disclosed a potential conflict of interest and will abstain...",
-    "tags": [
-      "governance",
-      "telcoinplatformcouncil.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x979e19606d53ea954d9b9e62bd2e9b2ea8de6179d65c2f25260750cba4c78be5",
-    "title": "🏛️ [Kleros] KIP-92: Snapshot Proposal Rights Framework",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/kleros.eth/proposal/0x979e19606d53ea954d9b9e62bd2e9b2ea8de6179d65c2f25260750cba4c78be5",
-    "published_at": "2026-12-23T15:48:37Z",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0xa91756d4eb71a368e93175515b015082549505b7dd2337dc7c49dfb010af691a",
+    "published_at": "2026-12-27T23:17:32Z",
     "engagement": 2,
-    "summary": "#### Author: n1c01a5\n\n## Abstract\n\nThis proposal defines explicit, verifiable criteria for who holds the right to publish proposals on the Kleros Snap...",
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve parameter DAO vote 108.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/108-parameter\nConvex vote: ht...",
     "tags": [
       "governance",
-      "kleros.eth",
+      "veclev.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4",
-    "title": "🏛️ [SafeDAO] [SEP 57] Add Webacy to the Safenet Aegis Sentinel set",
+    "id": "snapshot_0x00606382a484b3a585065e478b822e4d65167187df87649687a722c7df275ca8",
+    "title": "🏛️ [CLever] [Curve] Parameter DAO Vote ID: 107",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/safe.eth/proposal/0x1e255e7a628a58fc0c46b914eb0efde9fd9384abcb9689d1426c28c0fb90c1e4",
-    "published_at": "2026-12-24T07:19:11Z",
-    "engagement": 3,
-    "summary": "**Authors** — Safe Ecosystem Foundation (SEF), represented by the Foundation Council\n\n**Created** — 2026-12-16\n\n## Abstract\n\nSEF proposes that SafeDAO...",
-    "tags": [
-      "governance",
-      "safe.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0xe894b5f35717a8486f0368d232af711b1dbe266de192e3b246794182217fd3e5",
-    "title": "🏛️ [ Starknet] Do you support Starknet L1's approach to consensus and finality?",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/starknet.eth/proposal/0xe894b5f35717a8486f0368d232af711b1dbe266de192e3b246794182217fd3e5",
-    "published_at": "2026-12-22T15:35:22Z",
-    "engagement": 3,
-    "summary": "This poll asks for the community's view on the consensus and finality design proposed for Starknet L1.\n\nIn short, the proposal is:\n\n-   Starknet L1 us...",
-    "tags": [
-      "governance",
-      "starknet.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0x7701e335d27abe9af3064d867fd4d98b72703d2efdb6fb8bcccc68d3a43b6534",
-    "title": "🏛️ [ssv.network] [DIP-62] ETH Network Fee Recalculation, Deviation Check Revision, and Fixed SSV Network Fee",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/mainnet.ssvnetwork.eth/proposal/0x7701e335d27abe9af3064d867fd4d98b72703d2efdb6fb8bcccc68d3a43b6534",
-    "published_at": "2026-12-22T11:05:00Z",
-    "engagement": 3,
-    "summary": "## Proposal Summary\n\nIf this proposal were to pass, the ssv.network DAO Multi-Sig Committee (hereinafter: “MC”) will make a one-time recalculation of ...",
-    "tags": [
-      "governance",
-      "mainnet.ssvnetwork.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
-  },
-  {
-    "id": "snapshot_0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111",
-    "title": "🏛️ [f(x) Protocol] [FIP-31] Changing the veFXN profit share from 75% to 50%",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/fxn.eth/proposal/0xcdd1a60b39aafe83568180ae41a9983a0b0db1e595baab88f1ba080581f3b111",
-    "published_at": "2026-12-21T15:56:33Z",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x00606382a484b3a585065e478b822e4d65167187df87649687a722c7df275ca8",
+    "published_at": "2026-12-27T23:17:31Z",
     "engagement": 2,
-    "summary": "### Summary\n\n  \n\nThis proposal asks veFXN holders to choose how protocol revenue is shared: 50% or 75%.\n\n  \n\nThe multisig lowered the share from 75% t...",
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve parameter DAO vote 107.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/107-parameter\nConvex vote: ht...",
     "tags": [
       "governance",
-      "fxn.eth",
+      "veclev.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x5362466a0a13b51db94a81e422702541707bb6908c0ca6012ab1301de1c8b29b",
-    "title": "🏛️ [WLTH] Proposal: Attempt to sell tNRG (HDRN) shares now or hold through the Nasdaq delisting assessment period",
+    "id": "snapshot_0xe245258ab683906e2ff8b2ee251fa7c252a1cc01dbeec9badd28f7109aad56c2",
+    "title": "🏛️ [CLever] [Curve] Parameter DAO Vote ID: 106",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/common-wealth.eth/proposal/0x5362466a0a13b51db94a81e422702541707bb6908c0ca6012ab1301de1c8b29b",
-    "published_at": "2026-12-21T10:27:29Z",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0xe245258ab683906e2ff8b2ee251fa7c252a1cc01dbeec9badd28f7109aad56c2",
+    "published_at": "2026-12-27T23:17:30Z",
     "engagement": 2,
-    "summary": "This is a one-off vote for tNRG Slice holders to decide whether WLTH should try to sell the Hadron Energy (HDRN) position now, or hold through the Nas...",
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve parameter DAO vote 106.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/106-parameter\nConvex vote: ht...",
     "tags": [
       "governance",
-      "common-wealth.eth",
+      "veclev.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x34a86a07d07a705f9dd93bd96e39bff36221b05bd16126ea27605d59eda690c2",
-    "title": "🏛️ [stake.link Governing Council] SLURP 67 | FY2027 stake.link DAO Budget Proposal",
+    "id": "snapshot_0xfd2140542b656429512f498b294ee5330cacbc08b95bd8864e90181cf3be8cbf",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, apply 3/3: apply the committed parameters on 32 factory pools. Executable once commit vote 3/3 has run and 3 days have passed.",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/council.stakedotlink.eth/proposal/0x34a86a07d07a705f9dd93bd96e39bff36221b05bd16126ea27605d59eda690c2",
-    "published_at": "2026-12-19T07:41:26Z",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0xfd2140542b656429512f498b294ee5330cacbc08b95bd8864e90181cf3be8cbf",
+    "published_at": "2026-12-27T22:47:34Z",
     "engagement": 2,
-    "summary": "Abstract\nThis proposal renews the structured annual discretionary budget for the stake.link DAO, first introduced in 2025 and continued through FY2026...",
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x3422e661f6198f858bc8da778a1ccf071e827ce64501229...",
     "tags": [
       "governance",
-      "council.stakedotlink.eth",
+      "concentratordao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x6be602eaf72a85a9dbf5440a4236156f424b7267314b7fc7a4f11738568e2a15",
-    "title": "🏛️ [stake.link Governing Council] SLURP-66-A | Community Representative Compensation & Budget",
+    "id": "snapshot_0x06ba593582d730e653ab51bbb278f056fe041bac7dff7716098758ea8a2b6e09",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, apply 2/3: apply the committed parameters on 33 factory pools. Executable once commit vote 2/3 has run and 3 days have passed.",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/council.stakedotlink.eth/proposal/0x6be602eaf72a85a9dbf5440a4236156f424b7267314b7fc7a4f11738568e2a15",
-    "published_at": "2026-12-19T07:34:16Z",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x06ba593582d730e653ab51bbb278f056fe041bac7dff7716098758ea8a2b6e09",
+    "published_at": "2026-12-27T22:47:33Z",
     "engagement": 2,
-    "summary": "Summary/Objective\nThis proposal revises SLURP-66 based on the community discussion it generated. Starting with Epoch 7 (January 2027), it proposes to:...",
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x02a5585e9c408a5b633b0c5f15c4372098e8ee8da18a36a...",
     "tags": [
       "governance",
-      "council.stakedotlink.eth",
+      "concentratordao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
-    "title": "🏛️ [Aavegotchi] **[POLL] Aavegotchi Stewardship Team Election - December 2026 - [RESUBMISSION]**",
+    "id": "snapshot_0x3eee63af3efc7dd74ca65bb62d886cac731f7b9be36c7ec7efd007766796da8a",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, commit 3/3: set allowed_extra_profit and adjustment_step on 35 pools so that price_scale stops moving. Swaps, deposits and withdrawals keep working. Response to the last_prices manipulation of 26 Dec 2026.",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/aavegotchi-dao.eth/proposal/0x0ea0450bf7d5a9ed3a8b16de6a11847325ad6e4c9d2f1ea82a3a1d14958b16f3",
-    "published_at": "2026-12-17T22:35:00Z",
-    "engagement": 3,
-    "summary": "*Resubmission after Voiding \nSetting aside  of Governance Item \"Poll - Aavegotchi Stewardship Team Election\" - according §1/BL.2 due to hyperlink malf...",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x3eee63af3efc7dd74ca65bb62d886cac731f7b9be36c7ec7efd007766796da8a",
+    "published_at": "2026-12-27T22:47:32Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0xd194b179eb3ddd8b1e9eebb65c35872d204ecb9d5534298...",
     "tags": [
       "governance",
-      "aavegotchi-dao.eth",
+      "concentratordao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0x25eaec75ee87826e40bd6318be9f1082c16f0d34f3d80162fe6096206a273074",
-    "title": "🏛️ [Litho Dao] Transparent and Tamper Proof Digital Voting Platform",
+    "id": "snapshot_0x09d3778cd0469005422e8bfadc409defd919a6a89428dd708b6f5824ad7d934a",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, commit 2/3: set allowed_extra_profit and adjustment_step on 35 pools so that price_scale stops moving. Swaps, deposits and withdrawals keep working. Response to the last_prices manipulation of 26 Dec 2026.",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/lithodao.eth/proposal/0x25eaec75ee87826e40bd6318be9f1082c16f0d34f3d80162fe6096206a273074",
-    "published_at": "2026-01-24T04:46:02Z",
-    "engagement": 4,
-    "summary": "This project introduces a blockchain powered voting solution that prioritizes security, transparency, and resilience. By operating entirely on chain a...",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x09d3778cd0469005422e8bfadc409defd919a6a89428dd708b6f5824ad7d934a",
+    "published_at": "2026-12-27T22:47:31Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x050d3577af63155261a67de4d783143e9e877fd186950b6...",
     "tags": [
       "governance",
-      "lithodao.eth",
+      "concentratordao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   },
   {
-    "id": "snapshot_0xd6a011f9b3dbd7021519a1dea2984f841e61da6a52476a3ca75fb7f872497015",
-    "title": "🏛️ [Litho Dao] Decentralized and Trustless Blockchain Voting Framework",
+    "id": "snapshot_0x6cb3439f183f1e1aa5bf48595bce3d24125c428204e78f6e17bc9ae8f1afc162",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, apply 1/3: apply the committed parameters on 27 factory pools. Executable once commit vote 1/3 has run and 3 days have passed.",
     "platform": "snapshot",
     "content_type": "governance",
-    "url": "https://snapshot.org/#/lithodao.eth/proposal/0xd6a011f9b3dbd7021519a1dea2984f841e61da6a52476a3ca75fb7f872497015",
-    "published_at": "2026-01-22T18:04:41Z",
-    "engagement": 4,
-    "summary": "The project is designed to establish a decentralized voting system built directly on the blockchain, removing reliance on centralized authorities and ...",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0x6cb3439f183f1e1aa5bf48595bce3d24125c428204e78f6e17bc9ae8f1afc162",
+    "published_at": "2026-12-27T22:47:30Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x7c1dd8bb20bb60913279cfc36017c8368470891b3a0c223...",
     "tags": [
       "governance",
-      "lithodao.eth",
+      "concentratordao.eth",
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-27T19:31:21.682485Z"
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0xb448f7a35d63df5bf8b6eb1551d56373ec51183ec72863a1aaf3ed757041aff5",
+    "title": "🏛️ [Concentrator] [sdCRV] Soft-pause old crypto pools, commit 1/3: set allowed_extra_profit and adjustment_step on 30 pools so that price_scale stops moving. Swaps, deposits and withdrawals keep working. Response to the last_prices manipulation of 26 Dec 2026.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/concentratordao.eth/proposal/0xb448f7a35d63df5bf8b6eb1551d56373ec51183ec72863a1aaf3ed757041aff5",
+    "published_at": "2026-12-27T22:47:28Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% asdCRV\n\nMirror of sdCRV governance vote: https://snapshot.org/#/s:sdcrv-gov.eth/proposal/0x3d0503ee64a339c24740a861c99408dc505e34cb71a8e69...",
+    "tags": [
+      "governance",
+      "concentratordao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x3422e661f6198f858bc8da778a1ccf071e827ce64501229a5e5fb6ec8309c192",
+    "title": "🏛️ [sdCRV-Governance] Soft-pause old crypto pools, apply 3/3: apply the committed parameters on 32 factory pools. Executable once commit vote 3/3 has run and 3 days have passed.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x3422e661f6198f858bc8da778a1ccf071e827ce64501229a5e5fb6ec8309c192",
+    "published_at": "2026-12-27T22:36:02Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/108-PARAMETER",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x050d3577af63155261a67de4d783143e9e877fd186950b6e3480e06714f8dce6",
+    "title": "🏛️ [sdCRV-Governance] Soft-pause old crypto pools, commit 2/3: set allowed_extra_profit and adjustment_step on 35 pools so that price_scale stops moving. Swaps, deposits and withdrawals keep working. Response to the last_prices manipulation of 26 Dec 2026.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x050d3577af63155261a67de4d783143e9e877fd186950b6e3480e06714f8dce6",
+    "published_at": "2026-12-27T22:22:44Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/105-PARAMETER",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0xd194b179eb3ddd8b1e9eebb65c35872d204ecb9d55342980dc85fad6aabe379b",
+    "title": "🏛️ [sdCRV-Governance] Soft-pause old crypto pools, commit 3/3: set allowed_extra_profit and adjustment_step on 35 pools so that price_scale stops moving. Swaps, deposits and withdrawals keep working. Response to the last_prices manipulation of 26 Dec 2026.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0xd194b179eb3ddd8b1e9eebb65c35872d204ecb9d55342980dc85fad6aabe379b",
+    "published_at": "2026-12-27T22:22:43Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/106-PARAMETER",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x02a5585e9c408a5b633b0c5f15c4372098e8ee8da18a36a8d50a757bae93d028",
+    "title": "🏛️ [sdCRV-Governance] Soft-pause old crypto pools, apply 2/3: apply the committed parameters on 33 factory pools. Executable once commit vote 2/3 has run and 3 days have passed.",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv-gov.eth/proposal/0x02a5585e9c408a5b633b0c5f15c4372098e8ee8da18a36a8d50a757bae93d028",
+    "published_at": "2026-12-27T22:22:42Z",
+    "engagement": 2,
+    "summary": "View more on https://curve.finance/dao/#/ethereum/proposals/107-PARAMETER",
+    "tags": [
+      "governance",
+      "sdcrv-gov.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x4390f5b031c6eaef02dcc53e48025aa2b20148b7ce9cd14bc52e2ca01995373d",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 107",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x4390f5b031c6eaef02dcc53e48025aa2b20148b7ce9cd14bc52e2ca01995373d",
+    "published_at": "2026-12-27T22:22:08Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve parameter DAO vote 107.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/107-parameter\nConvex vote: https://www.convexfina...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x3b9905cde1ebee2c516f7b258a98593b76aeffe88c6063362a295acd1289b322",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 106",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x3b9905cde1ebee2c516f7b258a98593b76aeffe88c6063362a295acd1289b322",
+    "published_at": "2026-12-27T22:22:07Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve parameter DAO vote 106.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/106-parameter\nConvex vote: https://www.convexfina...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0xfc6d1a5a8f9b28e83d2cbbe139da0909be87c96b4e1ff503e6c867ad02d1c300",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 105",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0xfc6d1a5a8f9b28e83d2cbbe139da0909be87c96b4e1ff503e6c867ad02d1c300",
+    "published_at": "2026-12-27T22:22:06Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve parameter DAO vote 105.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/105-parameter\nConvex vote: https://www.convexfina...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x9e34e52114193a18247b5876c983aa72a827d0eb75814b201c3fa3695e5dd736",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 104",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x9e34e52114193a18247b5876c983aa72a827d0eb75814b201c3fa3695e5dd736",
+    "published_at": "2026-12-27T22:22:05Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve parameter DAO vote 104.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/104-parameter\nConvex vote: https://www.convexfina...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x8864dd8b0346f54339291b778b184293857cc90b3ab19c536891b481b26ecddf",
+    "title": "🏛️ [AladdinDAO] [Curve] Parameter DAO Vote ID: 103",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/aladdindao.eth/proposal/0x8864dd8b0346f54339291b778b184293857cc90b3ab19c536891b481b26ecddf",
+    "published_at": "2026-12-27T22:22:03Z",
+    "engagement": 2,
+    "summary": "Mirror of Curve parameter DAO vote 103.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/103-parameter\nConvex vote: https://www.convexfina...",
+    "tags": [
+      "governance",
+      "aladdindao.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
+  },
+  {
+    "id": "snapshot_0x8d789b7ed7e7361b1251435d68dfd132f7792e10a4b973e0e08dfd102efea251",
+    "title": "🏛️ [CLever] [Curve] Parameter DAO Vote ID: 105",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/veclev.eth/proposal/0x8d789b7ed7e7361b1251435d68dfd132f7792e10a4b973e0e08dfd102efea251",
+    "published_at": "2026-12-27T22:17:47Z",
+    "engagement": 2,
+    "summary": "Quorum: 10% veCLEV\n\nMirror of Curve parameter DAO vote 105.\nCurve vote: https://www.curve.finance/dao/ethereum/proposals/105-parameter\nConvex vote: ht...",
+    "tags": [
+      "governance",
+      "veclev.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-27T23:37:10.117525Z"
   }
 ]
