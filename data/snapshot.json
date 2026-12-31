@@ -1,5 +1,90 @@
 [
   {
+    "id": "snapshot_0xdf93f34ed9737433ba59df2b943eb66c5cca5313c4f5b0bd93b5f30e89d53428",
+    "title": "🏛️ [Decentraland] Add the location -140,97 to the Points of Interest",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/snapshot.dcl.eth/proposal/0xdf93f34ed9737433ba59df2b943eb66c5cca5313c4f5b0bd93b5f30e89d53428",
+    "published_at": "2026-12-31T05:44:53Z",
+    "engagement": 3,
+    "summary": "> by 0x9dab43bc15bd29cfe3030ca1b7edb3eeb9f3b6c1 (Mods)\n\n##  NEONS By: Argent\n\n![ NEONS By: Argent](https://api.decentraland.org/v1/parcels/-140/97/map...",
+    "tags": [
+      "governance",
+      "snapshot.dcl.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
+  },
+  {
+    "id": "snapshot_0xe55d2b504ce8eef76ec3e35dc72d22a5d1947b062617e60451d7aa87c1513361",
+    "title": "🏛️ [sdFXN] Gauge vote FXN - 7/1/2027 - 20/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdfxn.eth/proposal/0xe55d2b504ce8eef76ec3e35dc72d22a5d1947b062617e60451d7aa87c1513361",
+    "published_at": "2026-12-31T02:14:17Z",
+    "engagement": 36,
+    "summary": "Gauge vote for FXN inflation allocation.",
+    "tags": [
+      "governance",
+      "sdfxn.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
+  },
+  {
+    "id": "snapshot_0x97dbd6ab78c8548447a176f3a4f2a8403220811e3e19a866588a3d314ebd2e7e",
+    "title": "🏛️ [sdYB] Gauge vote YB - 7/1/2027 - 20/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sd-yieldbasis.eth/proposal/0x97dbd6ab78c8548447a176f3a4f2a8403220811e3e19a866588a3d314ebd2e7e",
+    "published_at": "2026-12-31T02:12:00Z",
+    "engagement": 4,
+    "summary": "Gauge vote for YB inflation allocation.",
+    "tags": [
+      "governance",
+      "sd-yieldbasis.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
+  },
+  {
+    "id": "snapshot_0x763a7aac95889ef81a938cf0af6106bfc95ab8e172e6bc723ef5fbb7f563f225",
+    "title": "🏛️ [Stake DAO FXS] Gauge vote FXS - 7/1/2027 - 20/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdfxs.eth/proposal/0x763a7aac95889ef81a938cf0af6106bfc95ab8e172e6bc723ef5fbb7f563f225",
+    "published_at": "2026-12-31T02:02:45Z",
+    "engagement": 121,
+    "summary": "Gauge vote for FXS inflation allocation.",
+    "tags": [
+      "governance",
+      "sdfxs.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
+  },
+  {
+    "id": "snapshot_0x45193742cab6ff02511ed849d6c73dfa408f1514bdfeb614fbc27e64daa3acdc",
+    "title": "🏛️ [Stake DAO CRV] Gauge vote CRV - 7/1/2027 - 20/1/2027",
+    "platform": "snapshot",
+    "content_type": "governance",
+    "url": "https://snapshot.org/#/sdcrv.eth/proposal/0x45193742cab6ff02511ed849d6c73dfa408f1514bdfeb614fbc27e64daa3acdc",
+    "published_at": "2026-12-31T02:01:07Z",
+    "engagement": 722,
+    "summary": "Gauge vote for CRV inflation allocation.",
+    "tags": [
+      "governance",
+      "sdcrv.eth",
+      "snapshot",
+      "active"
+    ],
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
+  },
+  {
     "id": "snapshot_0x58840ec0393fc065425bacd0e7237310bcfd32ad0b4e73dff564352fbf830852",
     "title": "🏛️ [Decentraland] Add the location -38,-108 to the Points of Interest",
     "platform": "snapshot",
@@ -14,7 +99,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x0e25a1cfb0d812797be698d522ce14c956117165a58ed214abf51882a3402e17",
@@ -31,7 +116,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x9ec35ce8b8347b572bec2b6d9f970403d5b87fc469fb62e65145b2ed81a110c5",
@@ -48,7 +133,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x8f7f261710ed587d81e61a0e975009b1b7a222a1d98745df72cbb106f070ac75",
@@ -65,7 +150,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0xd5f191caa50867dc231b42fd4bd056ccd2a49981629f2c41856a77ce33acf3c8",
@@ -82,7 +167,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x6e2ab56c19679c77065a3fd7e624396290c5e6da75f87964c6b447f026ca72b9",
@@ -99,7 +184,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x33588750e41c73800e579cc40a671a192a39ff0ebb46f2de53581e75a56907c8",
@@ -116,7 +201,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x9ffe097d086f00b5ee2619b1c1afef4ed2f18c587dc3fab38dfc4c79fa6e66d5",
@@ -133,7 +218,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x826d30b5842ee376c8b83ebdee482ae12f60de9f0427ee9cffcd4ef7bb6aeb55",
@@ -150,7 +235,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0xefcdbd3e00e9c2fd349017c0b2811cb952eb4d05fd7fd20658e4149453b3dafe",
@@ -167,7 +252,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x68c1103525b114060a3f0c40031156f9af30b000b745d74ac3bb63910e267e4f",
@@ -184,7 +269,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0xb2e1b7c9b2b6c0e3151de301ef3fc84edf72b6caf4895c35b3f9e72de9d53e74",
@@ -201,7 +286,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x3b4cd0be73f6dc6b875ec739f1decc0d268f1c53ce016f9c1d385637ca5527a5",
@@ -218,7 +303,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x8379aa99e2e6ad342c1b78c5fe6c65dcef74966620f9f2e61fa4ba1687041de6",
@@ -235,7 +320,7 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   },
   {
     "id": "snapshot_0x394f3829603877e02b3e5303adf4551353394e07312a0033d4bd64235fed48a4",
@@ -252,91 +337,6 @@
       "snapshot",
       "active"
     ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
-  },
-  {
-    "id": "snapshot_0xfcce88c36eb32a5f4ed865948398928212514dbdd0bfd1544b9d67e0098cfbd5",
-    "title": "🏛️ [Friends With Benefits] FWB H1 2027 Proposal",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/friendswithbenefits.eth/proposal/0xfcce88c36eb32a5f4ed865948398928212514dbdd0bfd1544b9d67e0098cfbd5",
-    "published_at": "2026-12-28T21:25:00Z",
-    "engagement": 3,
-    "summary": "**Discussion period** · December 21–28, 2026  \n**Voting period** · December 28, 2026–January 3, 2027\n\nWe’re asking members to approve the following si...",
-    "tags": [
-      "governance",
-      "friendswithbenefits.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
-  },
-  {
-    "id": "snapshot_0x5dfba8f9b5da17f034a6a4e1919762c55a022c455fcf2b567728f297d7de43ab",
-    "title": "🏛️ [Aave DAO] [ARFC] Legacy Aave Versions and Fork Support Policy",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/aavedao.eth/proposal/0x5dfba8f9b5da17f034a6a4e1919762c55a022c455fcf2b567728f297d7de43ab",
-    "published_at": "2026-12-29T17:09:22Z",
-    "engagement": 3,
-    "summary": "Title: [ARFC] Legacy Aave Versions and Fork Support Policy\nAuthor: @AaveLabs\nDate: 2026-12-28\n\n***\n\n## Summary\n\nThis proposal seeks to have the Aave D...",
-    "tags": [
-      "governance",
-      "aavedao.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
-  },
-  {
-    "id": "snapshot_0x1e1911df887dc7cf3bc2c917357a010f9e8636b9ff0b7e6d0ec64191147f5f7c",
-    "title": "🏛️ [Sodax] SIP-1 SODAX Governance Rules",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/sodaxcouncil.eth/proposal/0x1e1911df887dc7cf3bc2c917357a010f9e8636b9ff0b7e6d0ec64191147f5f7c",
-    "published_at": "2026-12-29T09:05:39Z",
-    "engagement": 3,
-    "summary": "This proposal sets up how SODAX Governance makes decisions: where holders vote, who administers the vote, and the thresholds a proposal must meet to p...",
-    "tags": [
-      "governance",
-      "sodaxcouncil.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
-  },
-  {
-    "id": "snapshot_0x3338cf632059f2620659a52274f5e5e1354297803306bb0be0cc08f2ef51def2",
-    "title": "🏛️ [Raptor] [Treasury Management] - Cash Management for January 2027",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/raptorchain.eth/proposal/0x3338cf632059f2620659a52274f5e5e1354297803306bb0be0cc08f2ef51def2",
-    "published_at": "2026-12-28T07:34:06Z",
-    "engagement": 9,
-    "summary": "## Intro\nThis proposal relates to the management of our treasury's stablecoin income over January 2027.\n\n## Description\nSince our treasury regularly r...",
-    "tags": [
-      "governance",
-      "raptorchain.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
-  },
-  {
-    "id": "snapshot_0x0ad3fdb6e25452174d8a30629c91e017abb642f8afa890bdcfb49916fcb896b5",
-    "title": "🏛️ [Beets] Beets Budget 2027 Q1",
-    "platform": "snapshot",
-    "content_type": "governance",
-    "url": "https://snapshot.org/#/beets.eth/proposal/0x0ad3fdb6e25452174d8a30629c91e017abb642f8afa890bdcfb49916fcb896b5",
-    "published_at": "2026-12-27T20:00:00Z",
-    "engagement": 3,
-    "summary": "## Beets Budget 2027 Q1\nBeets is operating based on a quarterly budget system designed to provide governance-controlled flexibility, allowing the prot...",
-    "tags": [
-      "governance",
-      "beets.eth",
-      "snapshot",
-      "active"
-    ],
-    "fetched_at": "2026-12-31T00:56:56.583675Z"
+    "fetched_at": "2026-12-31T07:51:51.066001Z"
   }
 ]
