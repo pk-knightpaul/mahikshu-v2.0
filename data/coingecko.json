@@ -1,75 +1,11 @@
 [
   {
-    "id": "coingecko_trending_official-trump",
-    "title": "🔥 Trending: Official Trump (TRUMP)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/official-trump",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 124,
-    "summary": "Official Trump is currently trending on CoinGecko. Market cap rank: #124",
-    "tags": [
-      "trending",
-      "trump",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_magma-finance",
-    "title": "🔥 Trending: Magma Finance (MAGMA)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/magma-finance",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 78,
-    "summary": "Magma Finance is currently trending on CoinGecko. Market cap rank: #78",
-    "tags": [
-      "trending",
-      "magma",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_venice-token",
-    "title": "🔥 Trending: Venice Token (VVV)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/venice-token",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 39,
-    "summary": "Venice Token is currently trending on CoinGecko. Market cap rank: #39",
-    "tags": [
-      "trending",
-      "vvv",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_quant-network",
-    "title": "🔥 Trending: Quant (QNT)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/quant-network",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 41,
-    "summary": "Quant is currently trending on CoinGecko. Market cap rank: #41",
-    "tags": [
-      "trending",
-      "qnt",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
     "id": "coingecko_trending_bitcoin",
     "title": "🔥 Trending: Bitcoin (BTC)",
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/bitcoin",
-    "published_at": "2027-01-01T20:44:37.636478Z",
+    "published_at": "2027-01-02T01:52:48.699681Z",
     "engagement": 1,
     "summary": "Bitcoin is currently trending on CoinGecko. Market cap rank: #1",
     "tags": [
@@ -77,151 +13,71 @@
       "btc",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   },
   {
-    "id": "coingecko_trending_ethena",
-    "title": "🔥 Trending: Ethena (ENA)",
+    "id": "coingecko_trending_starknet",
+    "title": "🔥 Trending: Starknet (STRK)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ethena",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 45,
-    "summary": "Ethena is currently trending on CoinGecko. Market cap rank: #45",
+    "url": "https://www.coingecko.com/en/coins/starknet",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 86,
+    "summary": "Starknet is currently trending on CoinGecko. Market cap rank: #86",
     "tags": [
       "trending",
-      "ena",
+      "strk",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   },
   {
-    "id": "coingecko_trending_bittensor",
-    "title": "🔥 Trending: Bittensor (TAO)",
+    "id": "coingecko_trending_zcash",
+    "title": "🔥 Trending: Zcash (ZEC)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/bittensor",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 44,
-    "summary": "Bittensor is currently trending on CoinGecko. Market cap rank: #44",
+    "url": "https://www.coingecko.com/en/coins/zcash",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 10,
+    "summary": "Zcash is currently trending on CoinGecko. Market cap rank: #10",
     "tags": [
       "trending",
-      "tao",
+      "zec",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   },
   {
-    "id": "coingecko_trending_ethereum",
-    "title": "🔥 Trending: Ethereum (ETH)",
+    "id": "coingecko_trending_venice-token",
+    "title": "🔥 Trending: Venice Token (VVV)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ethereum",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 2,
-    "summary": "Ethereum is currently trending on CoinGecko. Market cap rank: #2",
+    "url": "https://www.coingecko.com/en/coins/venice-token",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 42,
+    "summary": "Venice Token is currently trending on CoinGecko. Market cap rank: #42",
     "tags": [
       "trending",
-      "eth",
+      "vvv",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   },
   {
-    "id": "coingecko_trending_lighter",
-    "title": "🔥 Trending: Lighter (LIT)",
+    "id": "coingecko_trending_near",
+    "title": "🔥 Trending: NEAR Protocol (NEAR)",
     "platform": "coingecko",
     "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/lighter",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 84,
-    "summary": "Lighter is currently trending on CoinGecko. Market cap rank: #84",
+    "url": "https://www.coingecko.com/en/coins/near",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 24,
+    "summary": "NEAR Protocol is currently trending on CoinGecko. Market cap rank: #24",
     "tags": [
       "trending",
-      "lit",
+      "near",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_aero",
-    "title": "🔥 Trending: Aero (AERO)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/aero",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 113,
-    "summary": "Aero is currently trending on CoinGecko. Market cap rank: #113",
-    "tags": [
-      "trending",
-      "aero",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_pump-fun",
-    "title": "🔥 Trending: Pump.fun (PUMP)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/pump-fun",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 55,
-    "summary": "Pump.fun is currently trending on CoinGecko. Market cap rank: #55",
-    "tags": [
-      "trending",
-      "pump",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_vechain",
-    "title": "🔥 Trending: VeChain (VET)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/vechain",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 110,
-    "summary": "VeChain is currently trending on CoinGecko. Market cap rank: #110",
-    "tags": [
-      "trending",
-      "vet",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_ripple",
-    "title": "🔥 Trending: XRP (XRP)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/ripple",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 6,
-    "summary": "XRP is currently trending on CoinGecko. Market cap rank: #6",
-    "tags": [
-      "trending",
-      "xrp",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
-  },
-  {
-    "id": "coingecko_trending_chainlink",
-    "title": "🔥 Trending: Chainlink (LINK)",
-    "platform": "coingecko",
-    "content_type": "trending",
-    "url": "https://www.coingecko.com/en/coins/chainlink",
-    "published_at": "2027-01-01T20:44:37.636478Z",
-    "engagement": 17,
-    "summary": "Chainlink is currently trending on CoinGecko. Market cap rank: #17",
-    "tags": [
-      "trending",
-      "link",
-      "coingecko"
-    ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   },
   {
     "id": "coingecko_trending_sui",
@@ -229,7 +85,7 @@
     "platform": "coingecko",
     "content_type": "trending",
     "url": "https://www.coingecko.com/en/coins/sui",
-    "published_at": "2027-01-01T20:44:37.636478Z",
+    "published_at": "2027-01-02T01:52:48.699681Z",
     "engagement": 36,
     "summary": "Sui is currently trending on CoinGecko. Market cap rank: #36",
     "tags": [
@@ -237,6 +93,150 @@
       "sui",
       "coingecko"
     ],
-    "fetched_at": "2027-01-01T20:44:37.636478Z"
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_chainlink",
+    "title": "🔥 Trending: Chainlink (LINK)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/chainlink",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 17,
+    "summary": "Chainlink is currently trending on CoinGecko. Market cap rank: #17",
+    "tags": [
+      "trending",
+      "link",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_ethereum",
+    "title": "🔥 Trending: Ethereum (ETH)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/ethereum",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 2,
+    "summary": "Ethereum is currently trending on CoinGecko. Market cap rank: #2",
+    "tags": [
+      "trending",
+      "eth",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_bittensor",
+    "title": "🔥 Trending: Bittensor (TAO)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/bittensor",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 44,
+    "summary": "Bittensor is currently trending on CoinGecko. Market cap rank: #44",
+    "tags": [
+      "trending",
+      "tao",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_official-trump",
+    "title": "🔥 Trending: Official Trump (TRUMP)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/official-trump",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 125,
+    "summary": "Official Trump is currently trending on CoinGecko. Market cap rank: #125",
+    "tags": [
+      "trending",
+      "trump",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_solana",
+    "title": "🔥 Trending: Solana (SOL)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/solana",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 7,
+    "summary": "Solana is currently trending on CoinGecko. Market cap rank: #7",
+    "tags": [
+      "trending",
+      "sol",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_hyperliquid",
+    "title": "🔥 Trending: Hyperliquid (HYPE)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/hyperliquid",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 11,
+    "summary": "Hyperliquid is currently trending on CoinGecko. Market cap rank: #11",
+    "tags": [
+      "trending",
+      "hype",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_lighter",
+    "title": "🔥 Trending: Lighter (LIT)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/lighter",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 83,
+    "summary": "Lighter is currently trending on CoinGecko. Market cap rank: #83",
+    "tags": [
+      "trending",
+      "lit",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_internet-computer",
+    "title": "🔥 Trending: Internet Computer (ICP)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/internet-computer",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 70,
+    "summary": "Internet Computer is currently trending on CoinGecko. Market cap rank: #70",
+    "tags": [
+      "trending",
+      "icp",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
+  },
+  {
+    "id": "coingecko_trending_pump-fun",
+    "title": "🔥 Trending: Pump.fun (PUMP)",
+    "platform": "coingecko",
+    "content_type": "trending",
+    "url": "https://www.coingecko.com/en/coins/pump-fun",
+    "published_at": "2027-01-02T01:52:48.699681Z",
+    "engagement": 56,
+    "summary": "Pump.fun is currently trending on CoinGecko. Market cap rank: #56",
+    "tags": [
+      "trending",
+      "pump",
+      "coingecko"
+    ],
+    "fetched_at": "2027-01-02T01:52:48.699681Z"
   }
 ]
